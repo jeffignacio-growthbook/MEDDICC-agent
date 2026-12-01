@@ -1,7 +1,7 @@
 {
   "company": "Marketing Team Meetings",
   "slug": "marketing-team-meetings",
-  "last_etl_date": "2026-11-24T10:33:16.301996",
+  "last_etl_date": "2026-12-01T16:49:33.705005",
   "calls": [
     {
       "id": "01KGAQX200F3FCHJMSYE898TZD",
@@ -467,6 +467,17 @@
       "date": "2026-11-23",
       "duration_minutes": 60.29999923706055,
       "summary": "# Marketing Team Meetings\nDate: 2026-11-23 | Duration: 60.29999923706055m\n\n## Summary\nThe team prioritized external distribution to help AI agents discover, trust, and use GrowthBook resources, emphasizing free feature flagging, developer workflows, and third-party channels such as Dev.to, Reddit, JavaScript Weekly, and developer communities. Alyssa owns Dev.to outreach, while Jeremy may support Reddit and other opportunities; channel activity will be reviewed on Monday. G2 review work continues, including administrator access and relationship-based requests. Elyse will return the contextual bandit to the live-demo version and test new copy, visuals, or presenter headshots, while the team compares GA4 and Plausible because GA4 covers roughly one-third of users. The newsletter reached 56–60 recipients, prompting tests of expert commentary, stronger calls to action, and improved placement visibility. Context OS now supports CTA recommendations, product-fact consistency, blog publishing, PR knowledge, and Webflow updates, with manual review retained for publishing.\n\n## Keywords\nAgent distribution, Feature flagging, Context OS, Newsletter growth, Contextual bandits, Webflow automation\n\n## Action Items\n**Alyssa Nicoll**\nCoordinate distribution of agent feature-flagging launch (06:20)\nLead Dev.to distribution effort (16:42)\nAudit promotional placements (31:05)\nAsk Lindsay for promotional inventory (32:07)\n\n**Jack Virag**\nRecord distribution channel outreach results (15:35)\n\n**Emmy Sharp**\nAdd Jack Virag to G2 administration (16:17)\nProvide Context OS walkthrough (27:30)\nAdd newsletter calls to action to blog content (33:00)\n\n**Elyse Fox**\nStop contextual-bandit website banner test (20:18)\nRun next website banner experiment (22:18)\nInvestigate Plausible integration requirements (22:58)\nTry Context OS workflow (53:27)",
+      "organizer": "ashley@growthbook.io",
+      "participants": 9,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M84H54MZK9N82YYKXPRVMFS1",
+      "source": "fireflies",
+      "title": "Marketing Team Meetings",
+      "date": "2026-11-30",
+      "duration_minutes": 44,
+      "summary": "# Marketing Team Meetings\nDate: 2026-11-30 | Duration: 44m\n\n## Summary\nThe team favored Plausible as the standard analytics platform, while Scott Bailey investigated exports, experiment-exposure joins, warehouse integration, and whether enterprise access is required. Security content was identified as a major Q1 opportunity, alongside an experiment-decision article and expanded developer distribution, although launch content showed limited early traction. Elyse Fox is reviewing Pro pricing, usage, competitive positioning, Managed Warehouse packaging, and Free-plan promotion because the current seat-based model can support heavy experimentation without enterprise conversion. Product work includes gaming and sports-betting demos, warehouse-specific pages, a Thursday live-demo refresh, and possible MCP-led demonstrations. Chris Newton is advancing Snowflake partnership discussions, while AWS co-selling remains blocked after six months of technical review. Operational priorities include HubSpot deduplication, CMS comparison-page migration, Gem Ops cleanup, G2 ownership, Free-plan feature discovery, and developer-event outreach.\n\n## Keywords\nPlausible analytics, Experiment exposure data, Managed Warehouse, Pro pricing, Feature flag distribution, Partner marketing\n\n## Action Items\n**Scott Bailey**\nInvestigate Plausible business plan and API exports (05:17)\nValidate Plausible and GrowthBook data joins (06:54)\nExpand Fly demo environment (15:58)\nCreate warehouse-specific GrowthBook pages (16:29)\nSend Fly demo details to Jack (17:47)\nUpdate live demo environment (20:42)\n\n**Jack Virag**\nAsk Luke and Bryce for perspectives (11:13)\nProvide Plausible performance numbers (19:22)\nBegin migrating comparison pages (22:55)\nUpdate Gem Ops maintenance and permissions (22:55)\nProgress marketing articles (23:30)\n\n**Jacqueline Thomson**\nComplete HubSpot deduplication work (13:11)\n\n**Elyse Fox**\nAnalyse Pro account usage and pricing (14:25)\n\n**Alyssa Nicoll**\nPrepare Thursday live demo (20:00)\n\n**Emmy Sharp**\nContinue free-plan experience work (25:39)\nReview personal Gem Ops command centre (27:12)\n\n**Chris Newton**\nImplement inbound email routing and account scoring (28:24)\nFollow up on Snowflake partner discussions (28:24)\nAdvance AWS technical review (30:04)",
       "organizer": "ashley@growthbook.io",
       "participants": 9,
       "summary_quality": "good"

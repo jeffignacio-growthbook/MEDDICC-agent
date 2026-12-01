@@ -1,7 +1,7 @@
 {
   "company": "jemmy",
   "slug": "jemmy",
-  "last_etl_date": "2026-11-24T10:33:16.297711",
+  "last_etl_date": "2026-12-01T16:49:33.703978",
   "calls": [
     {
       "id": "01M50KRESEEN9ESRNX9Z2GVSJA",
@@ -54,6 +54,17 @@
       "date": "2026-11-23",
       "duration_minutes": 38.91999816894531,
       "summary": "# jemmy\nDate: 2026-11-23 | Duration: 38.91999816894531m\n\n## Summary\nThe team discussed strengthening support security messaging by clarifying customer-data access, opt-in requirements, and related blog and marketing updates. An August discovery session with Emmy will identify customer-information gaps and potential initiatives, while customer-health scoring will be explored to target happy customers for G2 reviews. The CAPA chatbot website is being prepared, with pricing responses requiring review. Publishing priorities include finalizing Natasha’s support-article edits, adding technical context, publishing it as a blog post, and redesigning two Daniel sales articles with comic-style flowcharts while preserving rebrand flexibility. G2 permissions remain uncertain; Emmy is checking access and Jack can provide copy. Comparison pages are nearly ready for CMS migration, with Yusuf’s demonstration available, but the Webflow preview is failing. The team plans to retain rich text, tables, and at-a-glance sections and create a channel with Karen and Yusuf. Growth work includes Uplift CTAs, UGC feasibility research, better Pro upgrade visibility, and newsletter improvements using blog content, human quotes, and no newsletter-only material.\n\n## Keywords\nCMS comparison pages, CAPA chatbot, G2 reviews, Customer health metrics, UGC programme, Newsletter strategy\n\n## Action Items\n**Emmy Sharp**\n- Hold one-on-one with August (00:00)\n- Review support messaging (00:55)\n- Ask August about customer metrics (01:14)\n- Deploy CAPA chatbot (01:58)\n- Confirm G2 permissions (03:27)\n- Set up shared Slack channel (17:12)\n- Add uplift CTAs (24:20)\n- Continue chatbot work (24:20)\n- Investigate UGC programme (24:20)\n- Update G2 outreach emails (25:48)\n- Examine Pro plan features (25:48)\n- Refine newsletter value proposition (29:38)\n\n**Jack Virag**\n- Help Alyssa with G2 work (03:11)\n- Add technical support details (03:43)\n- Publish Natasha’s support article (03:43)\n- Publish Daniel’s sales articles (04:13)\n- Remake sales flowcharts (04:13)\n- Encode CMS comparison skill (14:10)\n- Publish CMS comparison skill (14:10)\n- Migrate comparison pages (14:42)\n- Coordinate CMS implementation (14:42)",
+      "organizer": "jack@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M8J05XQX5GTVY556WVDBTKNC",
+      "source": "fireflies",
+      "title": "jemmy",
+      "date": "2026-11-30",
+      "duration_minutes": 32.459999084472656,
+      "summary": "# jemmy\nDate: 2026-11-30 | Duration: 32.459999084472656m\n\n## Summary\nThe team reviewed a custom FAQ page, noting that the FAQ collection and existing links remain unchanged while a broader sitewide code bug is under urgent review by Hein, with QA still pending. Marketing operations updates included completed content-database automation for location lists, funnel stages, and biweekly updates; increased visibility for Jack Ops skills; an ongoing GitHub organization migration; and outdated G2 profile categorization fields. CTA planning focused on overhauling the destination list, selectively evaluating 15 pages identified through automation, and testing buyer-journey next steps in articles. The CMS migration is the primary project, followed by rewritten content using reviewed introductions and battle cards. Q1 planning centers on security and AI agents, with possible layout changes, expanded dashboards, custom views, and search-intent tracking. The team also discussed guardrails for AI adoption, uncertainty around the AI product stance, and prioritizing marketing for coding agents while keeping human marketing important.\n\n## Keywords\nCMS migration, CTA strategy, Jack Ops, Q1 planning, AI product strategy, G2 profile\n\n## Action Items\n**Emmy Sharp**\nPost marketing-channel update (02:30)\nRefresh CTA destination list (04:49)\nTest CTA-selection skill (06:46)\nDevelop Q1 goal ideas (10:08)\n\n**Jack Virag**\nMigrate GitHub repository (03:34)\nNotify Emmy of migration (03:34)\nAsk Ashley for PLG clarification (08:33)\nDraft Q1 vision (10:08)\nDiscuss Q1 strategy with Emmy (10:08)\nInvestigate Jeremy’s AI position (21:07)",
       "organizer": "jack@growthbook.io",
       "participants": 2,
       "summary_quality": "good"

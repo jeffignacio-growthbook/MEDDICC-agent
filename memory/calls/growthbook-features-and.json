@@ -1,0 +1,18 @@
+{
+  "company": "Growthbook Features and",
+  "slug": "growthbook-features-and",
+  "last_etl_date": "2026-12-01T16:49:33.703674",
+  "calls": [
+    {
+      "id": "01M8K3ADS52HZDXNV0ZPAQNHCE",
+      "source": "fireflies",
+      "title": "Growthbook Features and Pricing Discussion for Pro and Enterprise Version",
+      "date": "2026-12-01",
+      "duration_minutes": 33.90999984741211,
+      "summary": "# Growthbook Features and Pricing Discussion for Pro and Enterprise Version\nDate: 2026-12-01 | Duration: 33.90999984741211m\n\n## Summary\nBigBasket has validated a GrowthBook open-source proof of concept and is considering self-hosted deployment because its existing internal experimentation tool has limited analytics and self-hosting avoids GrowthBook usage-based charges. Priority capabilities include p-values, statistical significance, frequentist and Bayesian testing, CUPED pre-post analysis, multi-armed bandits, contextual bandits, and holdouts. BigBasket already uses Trino for event and fact-table storage and AWS QuickSight for dashboards, so it mainly needs GrowthBook experimentation analytics layered onto its existing infrastructure. Pro pricing was stated as $40 per seat monthly, including 2 million events per month, with additional event forwarding at $30 per million events. Enterprise self-hosted pricing starts at a $30,000 platform fee plus $1,000 per user annually; 20–30 users were estimated at approximately $50,000–$60,000 annually. BigBasket requested 50-, 100-, and 200-seat proposals, references from Indian companies, and demonstrations of bandits, contextual bandits, and holdouts. GrowthBook will review discounts, procurement through AWS Marketplace, quarterly billing, references, and follow-up materials.\n\n## Keywords\nGrowthBook Enterprise, Self-hosted experimentation, Multi-armed bandits, CUPED analysis, Statistical significance, Usage-based pricing\n\n## Action Items\n**Dan Wathne**\nPrepare BigBasket pricing options (28:18)\nConfirm Indian customer references (29:22)\nConfirm quarterly billing (29:53)\nExplore incentive pricing (30:30)\nSchedule pricing review call (31:10)\nFind enterprise demonstration material (31:58)",
+      "organizer": "dan@growthbook.io",
+      "participants": 9,
+      "summary_quality": "good"
+    }
+  ]
+}

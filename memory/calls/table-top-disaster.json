@@ -1,0 +1,18 @@
+{
+  "company": "Table top Disaster",
+  "slug": "table-top-disaster",
+  "last_etl_date": "2026-12-01T16:49:33.706480",
+  "calls": [
+    {
+      "id": "01M8HQRGP0XVT8DF2CR065R8SB",
+      "source": "fireflies",
+      "title": "Table top Disaster recovery exercise",
+      "date": "2026-11-30",
+      "duration_minutes": 34,
+      "summary": "# Table top Disaster recovery exercise\nDate: 2026-11-30 | Duration: 34m\n\n## Summary\nThe exercise examined a stolen Mongo credential scenario in which attackers delete features and saved groups before issuing a ransom note. The team reviewed detection through customer reports, caching behavior in Fastly and SDKs, credential scope, log review, and immediate containment through blocking users, rotating keys, restricting database writes, freezing Fastly, and stopping outgoing updates. A full database wipe was treated as material data loss; feature revisions might support only partial recovery because they do not contain every setting. Backups are stored separately in S3 US East 1 and run multiple times daily, but restoration has not been sufficiently practiced. Customer notification may be required, while reduced-PII tables, regional key separation, and stronger HIPAA checks could limit exposure. Follow-up actions include confirming Fastly lockdown and cache-busting controls, evaluating webhook shutdown, considering read-only or login controls, and having the Platform team run an equivalent exercise.\n\n## Keywords\nDisaster recovery, Credential compromise, MongoDB backups, Fastly caching, PII protection, Incident-response runbooks\n\n## Action Items\n**Unassigned**\nDocument Fastly access ownership (09:02)\nRotate compromised credential (10:12)\nRestrict MongoDB write access (10:12)\nPractise restoring backups (13:02)\nEvaluate separate backup location (13:45)\nDefine emergency read-only mode (20:37)\n\n**Bryce Fitzsimons**\nVerify backup storage (12:59)\nInvestigate Fastly lockdown (19:14)\nInvestigate webhook disabling (19:57)\n\n**Platform team**\nDocument incident-response runbooks (21:00)\nConduct disaster-recovery exercise (21:25)\n\n**Andy White**\nCheck global webhook controls (20:17)\n\n**Guy Langford-lee**\nCreate disaster-recovery document (23:55)",
+      "organizer": "guy@growthbook.io",
+      "participants": 4,
+      "summary_quality": "good"
+    }
+  ]
+}

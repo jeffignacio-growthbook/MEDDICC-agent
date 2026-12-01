@@ -1,0 +1,18 @@
+{
+  "company": "Gandi & GrowthBook",
+  "slug": "gandi-growthbook",
+  "last_etl_date": "2026-12-01T16:49:33.708237",
+  "calls": [
+    {
+      "id": "01M89WAZ8F6HDZPGYGVFWC7TBN",
+      "source": "fireflies",
+      "title": "Gandi & GrowthBook | Technical Call",
+      "date": "2026-11-30",
+      "duration_minutes": 48,
+      "summary": "# Gandi & GrowthBook | Technical Call\nDate: 2026-11-30 | Duration: 48m\n\n## Summary\nThe discussion covered GrowthBook experiment setup, including stable IDs, Piano visitor IDs, experimental key allocation, consistent variants, and anonymous-to-authenticated identity mapping through Piano and Gandi IDs. Cookie-based, server-side, and edge-worker deployment options were considered for cookie and cookie-less websites. The proposed data architecture requires exposure and identity join tables, while the existing warehouse remains central for exposure events, business metrics, conversions, and revenue analysis. Funnel measurement across user steps was recommended. Self-hosting was preferred through a GrowthBook instance using Docker blue-green deployment and MongoDB, keeping the dashboard and business data within Gandi’s architecture. Implementation was estimated at roughly fifteen SDK lines, one engineer, and several hours to one week. Bayesian statistics were preferred, though frequentist methods remained under consideration. Commercially, Pro does not support self-hosting, Enterprise does, but its scope exceeds current needs. Pricing and support scope were under review, with approval targeted for the end of January and one or two seats expected.\n\n## Keywords\nGrowthBook self-hosting, Experiment user allocation, Piano visitor ID, Data warehouse integration, A/B testing, Enterprise pricing\n\n## Action Items\n**Rémy Marin**\nSend implementation one-pager (26:14)\n\n**Mikael Lothode**\nProvide warehouse access (19:22)\nCreate warehouse structures (26:14)\nDiscuss GrowthBook plans (31:00)\nConfirm GrowthBook seats (36:23)\n\n**Marcel Geldner**\nSend meeting recap (37:36)\nPrepare commercial offer (37:36)",
+      "organizer": "marcel@growthbook.io",
+      "participants": 5,
+      "summary_quality": "good"
+    }
+  ]
+}

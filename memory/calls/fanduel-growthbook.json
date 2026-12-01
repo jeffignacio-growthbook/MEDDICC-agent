@@ -1,0 +1,18 @@
+{
+  "company": "FanDuel + GrowthBook",
+  "slug": "fanduel-growthbook",
+  "last_etl_date": "2026-12-01T16:49:33.703810",
+  "calls": [
+    {
+      "id": "01M855DEQZGSX816WR81XC3Q91",
+      "source": "fireflies",
+      "title": "FanDuel + GrowthBook",
+      "date": "2026-11-30",
+      "duration_minutes": 37,
+      "summary": "# FanDuel + GrowthBook\nDate: 2026-11-30 | Duration: 37m\n\n## Summary\nFanDuel is developing a centralized experimentation service owned by the data team and intended to support Casino, Sportsbook, Racing, DFS, and other products. Personalization across approximately 10 million active customers is expected to increase experiment volume, making faster design, analysis, monitoring, coordination, and rollout decisions important. Around 700 experiments from the past two years could provide historical learning for hypotheses, experiment arms, durations, metrics, and guardrails, but relevant context is fragmented across Slack, Confluence, Jira, GitHub, and Amplitude. GrowthBook demonstrated agentic workflows for brainstorming, design, feature flags, targeting, launch, analysis, and historical experiment reuse. FanDuel prefers human approval initially, with defined guardrails and experiment packages before considering autonomous execution. GrowthBook’s open-source, self-hosted model fits FanDuel’s internal security preference. The proposed next step is a side-by-side prototype using a historical or upcoming experiment, with deeper evaluation potentially occurring in Q1.\n\n## Keywords\nExperimentation automation, Feature flags, Agentic workflows, Personalisation, Historical experiment analysis, Warehouse-native analytics\n\n## Action Items\n**Mike Mathews II**\nSet up GrowthBook evaluation instance (30:40)\nBuild organisational support (30:40)\nPlan GrowthBook evaluation (36:12)\n\n**Logan Bates**\nProvide enterprise access key (35:08)\n\n**Christian Liebenow**\nProvision enterprise GrowthBook trial (35:25)",
+      "organizer": "christian@growthbook.io",
+      "participants": 7,
+      "summary_quality": "good"
+    }
+  ]
+}

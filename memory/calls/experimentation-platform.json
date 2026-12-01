@@ -1,7 +1,7 @@
 {
   "company": "Experimentation Platform",
   "slug": "experimentation-platform",
-  "last_etl_date": "2026-11-19T08:09:43.866215",
+  "last_etl_date": "2026-12-01T16:49:33.704233",
   "calls": [
     {
       "id": "01M7J9Z07XYPMFQZBZBWADRHTA",
@@ -12,6 +12,17 @@
       "summary": "# Growthbook Demo (Experimentation Platform)\nDate: 2026-11-18 | Duration: 52m\n\n## Summary\nThe discussion evaluated GrowthBook’s fit for Genius experimentation, including warehouse-native analysis, feature flags, SDKs, APIs, transparent SQL, reusable experiment templates, targeting, namespaces, guardrail metrics, controlled rollouts, and customizable reporting. Genius aims to reduce reliance on Excel and assess scalable setup, analysis, reporting, and programmatic workflows. GrowthBook described support for Genius’s Rust, Spark, and Python environments, existing event pipeline, managed ClickHouse, and edge delivery. Legend’s deployment had more than 100 experiments and feature flags, while Covers signup experimentation increased conversion from 0.14% to 0.94%, with one content-gating approach producing a reported 19x increase for blocked users. About 16 tests ran in roughly 15 days through agent-assisted workflows connected to GrowthBook and other tools. Genius will assess Bat Vision, dynamic creative optimization, fan graph and audience use cases, and app experimentation. An enterprise trial and proof of concept were proposed, with Chelsea and Christian coordinating follow-up and Greg offering reusable workflow assets.\n\n## Keywords\nWarehouse-native experimentation, Feature flags, Edge experimentation, GrowthBook MCP, Dynamic creative optimisation, Human-in-the-loop experimentation\n\n## Action Items\n**Christian Liebenow**\nSet up Enterprise trial (36:26)\n\n**Gregory Phipps**\nShare experimentation repository (48:30)\n\n**Chelsea**\nReview GrowthBook materials (49:59)\nAssess applications across Genius Sports teams (49:59)\nCoordinate internal review (49:59)\nContact GrowthBook with feedback (49:59)\nProvide team access to GrowthBook (50:28)\nDefine GrowthBook proof of concept (50:28)",
       "organizer": "chris@growthbook.io",
       "participants": 9,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M855DER046MX29TGVK4D5G7W",
+      "source": "fireflies",
+      "title": "Experimentation Platform - Growthbook - Platform topics",
+      "date": "2026-11-30",
+      "duration_minutes": 41.380001068115234,
+      "summary": "# Experimentation Platform - Growthbook - Platform topics\nDate: 2026-11-30 | Duration: 41.380001068115234m\n\n## Summary\nGrowthBook was presented as a warehouse-native, self-hostable experimentation platform founded in 2020 by Graham McNicoll and his team, with modular architecture and local or remote evaluation. Local SDK evaluation is common, while remote evaluation can support cross-platform consistency and initial-load requirements; resilient JSON payload delivery can use networks, CDNs, baked-in files, or other sources. Deterministic identifiers and sticky bucketing help preserve assignments, including during ramp changes, while cross-device continuity requires shared server-side state or remote evaluation. Targeting can use uploaded user lists, runtime attributes, exposure metadata, and custom SQL, with layered filtering and dimensions for analysis. Organizations, projects, teams, permissions, SCIM synchronization, and SDK connections support governance and platform isolation. Namespaces and holdouts help prevent overlapping exposure. Open issues include project structure, attribute availability, governance, cross-platform identity, and local-evaluation consistency. Additional sessions are planned, with the data platform session next and unresolved topics reserved for follow-up.\n\n## Keywords\nFeature flagging, Local evaluation, Remote evaluation, Sticky bucketing, Experiment governance, Mutual exclusion\n\n## Action Items\n**Christian Liebenow**\nAddress evaluation topics (39:04)\nProvide answers to outstanding questions (39:04)\nPrepare discussion materials (39:04)",
+      "organizer": "chris@growthbook.io",
+      "participants": 10,
       "summary_quality": "good"
     }
   ]

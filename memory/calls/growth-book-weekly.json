@@ -1,7 +1,7 @@
 {
   "company": "Growth Book Weekly",
   "slug": "growth-book-weekly",
-  "last_etl_date": "2026-11-24T10:33:16.307072",
+  "last_etl_date": "2026-12-01T16:49:33.707049",
   "calls": [
     {
       "id": "01KFXSR394CVCHJ1HKJKM5HSTE",
@@ -528,6 +528,17 @@
       "summary": "# Growth Book Weekly Meeting\nDate: 2026-11-23 | Duration: 15.229999542236328m\n\n## Summary\nSales bookings reached $200K, including Jake S.’s first deal: a $65K, five-seat contract with a Hong Kong-based company that converts images into 3D online images. December 31 was positioned as the prospect year-end, with January reserved for additional growth. The Q4 pipeline supports 2.5–3x growth excluding Anthropic, based on a prior Q4 baseline of $900K, while an Anthropic renewal could support more than 3x total growth. GrowthBook gained strategic exposure at a 150-person European conference in Texel, though attendees often misunderstood its support for server-side, client-side, and app-side testing. Marketing launched the Java SDKs and newest TypeScript SDK while responding to the Optimizely security incident. Security concerns are increasingly important to buyers, with penetration testing, visual-editor protections, dependency monitoring, and SOC 2 work underway. Approximately three full-time engineers support ongoing security efforts, and additional updates are expected within one to two weeks.\n\n## Keywords\nSales pipeline, Anthropic renewal, Conversion optimisation, European conference, SOC 2, Client-side security\n\n## Action Items\n**Ryan McGurk**\n- Execute active sales opportunities (01:43)\n\n**Jeremy Dorn**\n- Complete penetration test (09:02)\n- Harden visual editor (09:02)\n- Monitor dependencies and threats (09:36)",
       "organizer": "graham@growthbook.io",
       "participants": 40,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M82VCD6Q301RH2PMYVP9J12A",
+      "source": "fireflies",
+      "title": "Growth Book Weekly Meeting",
+      "date": "2026-11-30",
+      "duration_minutes": 19.600000381469727,
+      "summary": "# Growth Book Weekly Meeting\nDate: 2026-11-30 | Duration: 19.600000381469727m\n\n## Summary\nSales forecasts were modestly higher, with Ryan McGurk scheduled to review them with the sales team, while marketing focused on Reinvent week and a November investor update remained planned for the following week pending one more data point. A penetration test produced 89 findings, mostly minor, with no major issue identified; engineering is prioritizing remediation, platform hardening, phishing awareness, and possible automated security checks. Product updates included refreshed detail-page styling, clearer serving logic, inline SDK editing, right-rail details, and approval workflows. Incremental metric updates now run only the queries needed to refresh newly added metrics, producing an approximate 50% speed improvement in production, although results vary by metric cost. Anthropic experimentation work continues, with faster result visibility and improved breakdowns expected to be shared more broadly the following week.\n\n## Keywords\nSecurity hardening, Penetration testing, Feature flags, Experiment metrics, Anthropic experimentation, Investor update\n\n## Action Items\n**Ryan McGurk**\nReview updated forecast (00:11)\n\n**Engineering team**\nHarden GrowthBook platform (01:18)\n\n**Adriel Vieira**\nReview Cursor security reviewer availability (03:18)\n\n**Luke Sonnet**\nShare experiment UI updates (10:38)\n\n**Jeremy Dorn**\nPrepare November investor update materials (11:43)",
+      "organizer": "graham@growthbook.io",
+      "participants": 49,
       "summary_quality": "good"
     }
   ]

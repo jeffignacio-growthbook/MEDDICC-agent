@@ -1,7 +1,7 @@
 {
   "company": "Bonial & GrowthBook",
   "slug": "bonial-growthbook",
-  "last_etl_date": "2026-11-17T08:40:23.070248",
+  "last_etl_date": "2026-12-01T16:49:33.703310",
   "calls": [
     {
       "id": "01M3KGWWGARD21EFTAZRTQ04G0",
@@ -65,6 +65,17 @@
       "date": "2026-11-16",
       "duration_minutes": 32,
       "summary": "# Bonial & GrowthBook | Sync\nDate: 2026-11-16 | Duration: 32m\n\n## Summary\nCommercially, an NDA was selected for a two-week POC to avoid a bureaucratic agreement, while the order form still requires procurement routing under Marcel’s ownership. The DPA remains with the legal team for review, and the annual contract was deferred because the broader scope is still uncertain. POC priorities include feature experimentation, flagging guidance, SDK integration, and focused enablement sessions for web and mobile teams. Tara shared SDK questions, Stefan starts SDK work tomorrow, and the POC needs clearer tasks and guidelines. January is the implementation target, with experiments and an SDK release planned for February. GrowthBook will become the default, new Optimize experiments are prohibited, and a two-month transition buffer is planned. Existing experiments need review with fallback logic, while migration examples from Statsig and LaunchDarkly were requested. The GrowthBook setup will be redesigned across iOS, Android, and Web, prioritizing active apps over legacy brands. Fevzi will provide current-setup bullets, Rémy will propose organization, and customer success and Slack support will continue after the POC.\n\n## Keywords\nPOC contracting, NDA and DPA, Feature flagging, Experimentation setup, Optimize migration, SDK implementation\n\n## Action Items\n**Fevzi Kahraman**\nConfirm Bonial procurement requirement (03:14)\nShare platform structure (20:31)\n\n**Marcel Geldner**\nProvide NDA to Bonial (04:03)\nSend order form (17:59)\nInvestigate customer migrations (18:35)\n\n**Rémy Marin**\nCoordinate technical sessions (12:51)\nSend setup information (22:27)\n\n**Unassigned**\nBegin PLC integration (18:57)",
+      "organizer": "marcel@growthbook.io",
+      "participants": 3,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M89G92Q8H8QYK5A9J0D0CSMR",
+      "source": "fireflies",
+      "title": "Bonial & GrowthBook | POC Read-out",
+      "date": "2026-12-01",
+      "duration_minutes": 36.31999969482422,
+      "summary": "# Bonial & GrowthBook | POC Read-out\nDate: 2026-12-01 | Duration: 36.31999969482422m\n\n## Summary\nMobile SDK integration for iOS and Android was successful, with caching requiring follow-up, while web integration completed smoothly using an MCP connector and tested feature variations. Data integration is largely functional, with events reaching the data warehouse, although pipeline alignment remains. The solution has no major blockers, but one stakeholder remains skeptical. Technical priorities include stable exposure IDs, consent handling, event-tracking alignment, and standardized production and staging environments with shared IDs. Training is requested for product managers, engineers, and data analysts, with twenty seats planned and topics covering targeting, rollouts, exposure results, and testing. Event forwarder pricing, legal review, and procurement clarification remain open. Ireland is planned for usage, while the United States supported the PoC. Deal closure is targeted this year, with a possible mid-January start, post-sales implementation support, and a planned progression toward a data-led experimentation culture.\n\n## Keywords\nGrowthBook SDK integration, Experimentation culture, Event forwarding, Consent management, Feature flags, A/B testing\n\n## Action Items\n**Rémy Marin**\nDiscuss training needs (09:47)\nReview POC configuration (25:19)\n\n**Fevzi Kahraman**\nOutline product-manager training (11:19)\nSignal procurement continuation (24:41)\n\n**Marcel Geldner**\nConfirm Event Forwarder pricing (16:33)\nPrepare experimentation presentation (27:11)\nClarify POC open topics (34:20)",
       "organizer": "marcel@growthbook.io",
       "participants": 3,
       "summary_quality": "good"
