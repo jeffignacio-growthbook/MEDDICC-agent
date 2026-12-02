@@ -1,0 +1,18 @@
+{
+  "company": "results UX design",
+  "slug": "results-ux-design",
+  "last_etl_date": "2026-12-02T22:13:31.658013",
+  "calls": [
+    {
+      "id": "01M8VQ2K621NV292BD7N8EEHG2",
+      "source": "fireflies",
+      "title": "results UX design jam",
+      "date": "2026-12-02",
+      "duration_minutes": 31.770000457763672,
+      "summary": "# results UX design jam\nDate: 2026-12-02 | Duration: 31.770000457763672m\n\n## Summary\nThe team reviewed an updated branch using varied experiment data to assess visual behavior in the live application, with high-fidelity passes proposed for key screens to reduce differences between designs and implementation. They identified missing drill-down table reuse as a visual inconsistency and agreed to add the table treatment. Long metric names still create spacing and row-height issues, so the group favored limiting names to two lines while acknowledging longer naming as an edge case. Variation and dimension hierarchy remained unresolved: options included variation-first grouping with dimensions beneath each variation, a signals-style layout, and a metric-first structure where variations form a second axis and dimensions nest beneath them. Inline filtering for selecting one variation also remained open. Gabe planned to explore an alternative grouping treatment, while Lillia focused on signals implementation and investigated drill-down treatment. Larger layout changes could require substantial revision of the signals work.\n\n## Keywords\nResults UX, Variation hierarchy, Signals layout, Dimension breakdowns, Metric label wrapping, Drill-down table\n\n## Action Items\n**Lillia Jackson**\nAdd reused table component (03:21)\nPush implementation changes (04:06)\nValidate signals work (30:35)\n\n**Gabe Melean**\nPrototype variation-first hierarchy (27:40)",
+      "organizer": "luke@growthbook.io",
+      "participants": 3,
+      "summary_quality": "good"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "company": "Dana Dealy-Reid and",
+  "slug": "dana-dealy-reid-and",
+  "last_etl_date": "2026-12-02T22:13:31.659198",
+  "calls": [
+    {
+      "id": "01M87RT389X5WB8N0Q26FXMMG1",
+      "source": "fireflies",
+      "title": "Dana Dealy-Reid and Andy Marshall + Chris Sanders",
+      "date": "2026-12-01",
+      "duration_minutes": 32.599998474121094,
+      "summary": "# Dana Dealy-Reid and Andy Marshall + Chris Sanders\nDate: 2026-12-01 | Duration: 32.599998474121094m\n\n## Summary\nIntegration remains incomplete because data-flow validation, piping confirmation, and subsequent testing are still pending. Snowflake is positioned as the source for cross-system analysis, with Adobe data feeding Snowflake; the managed GrowthBook warehouse is not preferred because it would isolate experiment data. The Adobe facts table has been configured, while fact-table support and GrowthBook field mapping remain unresolved, including the EVar location. The SDK is blocked by pending privacy and legal review, delaying site setup and the planned A/A test, which is intended to validate end-to-end tracking and build confidence on the Adobe side. SDK and analytics exposure identifiers must match across users, devices, or organizations. PMS training and experimentation activities are planned for the tenth, subject to SDK readiness. Follow-ups include Dana scheduling an Adobe design review with Ryan, Rob, and Tam; providing two or three test examples; and using Slack for escalation and troubleshooting.\n\n## Keywords\nGrowthBook, Adobe Analytics, Snowflake, A/B testing, SDK integration, Experiment exposure events\n\n## Action Items\n**Dana Dealy-Reid**\nContinue legal review (02:26)\nCoordinate Adobe alignment (18:38)\nInclude Rob and Tam (23:00)\nProvide experiment examples (25:38)\n\n**Globe analytics team**\nConfirm Adobe data storage (06:51)\nRun AA test (28:38)\n\n**Ryan McVeigh**\nConfirm Adobe implementation (18:38)\nReview Adobe metrics coverage (25:38)\n\n**Tam Ndumu**\nUpdate Snowflake fields (23:00)\n\n**Chris Sanders**\nAnswer SDK questions (28:29)\nTroubleshoot integration issues (28:29)",
+      "organizer": "marsh@growthbook.io",
+      "participants": 7,
+      "summary_quality": "good"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "company": "Dimension Config Sync",
+  "slug": "dimension-config-sync",
+  "last_etl_date": "2026-12-02T22:13:31.658925",
+  "calls": [
+    {
+      "id": "01M8SR8QHJ5YNXTXCREKTJT315",
+      "source": "fireflies",
+      "title": "Dimension Config Sync",
+      "date": "2026-12-01",
+      "duration_minutes": 28.450000762939453,
+      "summary": "# Dimension Config Sync\nDate: 2026-12-01 | Duration: 28.450000762939453m\n\n## Summary\nThe review defined standalone queries for pre-computed dimensions that do not require post-stratification, while retaining the main grouped statistics query for post-stratified dimensions. Dimensions exceeding the grouped-query budget may run separately, preserving pre-computed results, with warnings about additional warehouse jobs rather than hard limits. The existing dimension-value limit of 20 will remain, although higher limits may be reconsidered for power users. Post-stratification models will be stored by identifier type and assignment query to support accurate budget calculations. The team also discussed risks around snapshot completion, migration potentially triggering 18 queries for affected customers, and the need for clearer query-load visibility. Luke will review and open his branch PR, while Michael continues the foundational model PR in parallel. Further work includes confirming new pre-compute settings, designing migration safeguards, implementing standalone scheduling, and refining the interface for multiple assignment queries.\n\n## Keywords\nDAG orchestration, Standalone queries, Pre-computation, Post-stratification, Dimension slice limits, Warehouse load\n\n## Action Items\n##### **Luke Sonnet**\n\n- Open dimension configuration PR (12:14)\n- Complete self-review of dimension configuration PR (12:14)\n- Share reviewed dimension configuration PR (26:31)\n- Coordinate UX priorities with Lily (26:56)\n\n##### **Michael Samper**\n\n- Build foundational model PR (26:31)",
+      "organizer": "msamper@growthbook.io",
+      "participants": 3,
+      "summary_quality": "good"
+    }
+  ]
+}

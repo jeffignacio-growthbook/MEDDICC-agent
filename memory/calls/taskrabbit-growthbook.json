@@ -1,7 +1,7 @@
 {
-  "company": "Taskrabbit + GrowthBook",
+  "company": "Taskrabbit & GrowthBook",
   "slug": "taskrabbit-growthbook",
-  "last_etl_date": "2026-10-08T06:47:48.882584",
+  "last_etl_date": "2026-12-02T22:13:31.657015",
   "calls": [
     {
       "id": "01KSN9TA0FN951241NN582C838",
@@ -119,6 +119,17 @@
       "summary": "# Taskrabbit + GrowthBook\nDate: 2026-10-07 | Duration: 25.579999923706055m\n\n## Summary\nTaskRabbit and GrowthBook discussed a partnership to improve experimentation beyond TaskRabbit’s current Optimizely setup. GrowthBook is developing interleaving and switchbacks features with TaskRabbit’s data science team, with the interleaving beta expected by month-end. TaskRabbit faces an approximately $100k gap against its September–August fiscal-year budget, partly because Optimizely payments overlap with GrowthBook costs; GrowthBook’s proposed first-year price is $190k and reflects advanced features and accelerated development. Pricing assumes 150 experiments in year one and 195 in year two. Because integration may continue until February, TaskRabbit expects fewer experiments during the current fiscal year and proposed tiered, phased, usage-based, or pay-as-you-go structures. GrowthBook will explore payment-term flexibility while preserving contract value and discounts. Kishore will present options to the CFO and senior leadership. The teams also discussed a New York experimentation dinner, shared Meta backgrounds, and a potential case study and press release.\n\n## Keywords\nExperimentation, Budget Constraints, Contract Negotiation, Payment Terms, Product Integration, Partnership\n\n## Action Items\n\n**Ryan McGurk - GrowthBook**\nDevelop and present multiple flexible commercial options addressing TaskRabbit’s $100K budget shortfall, including tiered pricing, payment deferrals, or phased agreements (19:18)\n\n**Christian Liebenow**\nSupport Ryan in commercial restructuring discussions and maintain communication about partnership progress; coordinate introductions to GrowthBook head of experimentation and facilitate in-person networking opportunities (22:48)\n\n**Kishore Narra - TaskRabbit**\nPresent GrowthBook’s pricing options and associated scenarios to TaskRabbit senior leadership and CFO for approval based on fiscal constraints; facilitate internal discussions around phased rollout and payment timing options; confirm attendance at upcoming New York experimentation dinner to build partnership (21:04)\n\n**Danielle Walker Rowan - TaskRabbit**\nContinue supporting integration efforts with GrowthBook and communicate technical timelines relevant to experimentation rollout and contract stages (16:55)\n",
       "organizer": "christian@growthbook.io",
       "participants": 4,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M896F98WPE2C3XGRG352AZQE",
+      "source": "fireflies",
+      "title": "Taskrabbit & GrowthBook Developer Training",
+      "date": "2026-12-02",
+      "duration_minutes": 45.72999954223633,
+      "summary": "# Taskrabbit & GrowthBook Developer Training\nDate: 2026-12-02 | Duration: 45.72999954223633m\n\n## Summary\nThe session focused on onboarding engineering and core-services teams to GrowthBook, with an implementation path covering SDK integration, warehouse data flow, analysis queries, and an AA test to validate setup. The SDK loads features and experiments from a CDN, supports targeting attributes, and sends experiment exposure data through Segment into Snowflake; assignment data requires IDs, timestamps, experiment IDs, variation IDs, and analysis attributes. The pilot Snowflake connection needs data-engineering review, while a governed core metric set and vetting process for new metrics were proposed. AA testing should provide identical treatment and even allocation, with imbalance indicating possible setup problems. The discussion also covered environment approvals, audit history, project-specific SDK scopes, targeting, ramp controls, APIs, agent access, feature-code references, and usage diagnostics. The team is considering server-side evaluation and a proxy, partly for reliability compared with Flipper. Experiment duration remains dependent on traffic and statistical requirements. Follow-ups include data-science training, sharing the recording, reviewing the architecture diagram, and assessing proxy and fact-table design.\n\n## Keywords\nGrowthBook SDKs, Segment exposure events, Snowflake warehouse, A/A testing, Feature flag governance, MCP agent integration\n\n## Action Items\n**David Tse**\nDefine initial governed metric set (13:43)\nEstablish additional metric review process (13:43)\n\n**Tyler Jarrell**\nCompile outstanding training questions (32:31)\nArrange follow-up call (32:31)\n\n**Danielle Walker Rowan**\nSend training recording (43:36)\nResend recording (43:36)",
+      "organizer": "chris@growthbook.io",
+      "participants": 10,
       "summary_quality": "good"
     }
   ]

@@ -1,0 +1,18 @@
+{
+  "company": "Experimentation Platform Value",
+  "slug": "experimentation-platform-value",
+  "last_etl_date": "2026-12-02T22:13:31.658489",
+  "calls": [
+    {
+      "id": "01M8VE31NMZS4QVZ344Q8Y5BBX",
+      "source": "fireflies",
+      "title": "Experimentation Platform Value Discovery",
+      "date": "2026-12-02",
+      "duration_minutes": 47.970001220703125,
+      "summary": "# Experimentation Platform Value Discovery\nDate: 2026-12-02 | Duration: 47.970001220703125m\n\n## Summary\nThe discussion identified experimentation challenges caused by coordination across data, product, and engineering teams, manual metric verification, inconsistent analysis, broken traffic splits, and limited trust in results. The proposed platform is warehouse-native, keeps data in-system, protects private gaming data, reuses existing warehouse data, configures trusted metrics once, supports AI through MCP, integrates with deployment workflows, and shows program impact through completed experiments, combined metric impact, and annualized outcomes. The recommended workflow starts with one or two high-value funnel experiments, while a learning library captures hypotheses, summaries, results, and AI-generated learnings. Leadership should see uplift, risks, and revenue impact clearly. Messaging should begin with customer revenue priorities, including retention, expansion, and new-user growth, then connect experimentation to PM autonomy, revenue, retention, customer understanding, and acquisition. Rémy will lead future discovery, Marcel will focus on procurement and flag missed questions, and weekly value sessions were proposed.\n\n## Keywords\nExperimentation, AI-native analytics, Data warehouse, Experiment learnings, Executive value, Revenue growth\n\n## Action Items\n**Rémy Marin**\nAsk prospects measurement process (18:35)\nPrepare executive value talk track (20:20)\nAsk prospects revenue priorities (25:15)\nConnect experiment learnings to priorities (26:37)\nExplain warehouse-native architecture (31:38)\nLead discovery and demo conversations (45:50)\nEstablish weekly value sessions (46:27)\n\n**Marcel Geldner**\nProvide follow-up discovery questions (45:50)\nParticipate in weekly value sessions (46:27)",
+      "organizer": "remy@growthbook.io",
+      "participants": 1,
+      "summary_quality": "good"
+    }
+  ]
+}

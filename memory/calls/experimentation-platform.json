@@ -1,7 +1,7 @@
 {
   "company": "Experimentation Platform",
   "slug": "experimentation-platform",
-  "last_etl_date": "2026-12-01T16:49:33.704233",
+  "last_etl_date": "2026-12-02T22:13:31.658256",
   "calls": [
     {
       "id": "01M7J9Z07XYPMFQZBZBWADRHTA",
@@ -22,6 +22,28 @@
       "duration_minutes": 41.380001068115234,
       "summary": "# Experimentation Platform - Growthbook - Platform topics\nDate: 2026-11-30 | Duration: 41.380001068115234m\n\n## Summary\nGrowthBook was presented as a warehouse-native, self-hostable experimentation platform founded in 2020 by Graham McNicoll and his team, with modular architecture and local or remote evaluation. Local SDK evaluation is common, while remote evaluation can support cross-platform consistency and initial-load requirements; resilient JSON payload delivery can use networks, CDNs, baked-in files, or other sources. Deterministic identifiers and sticky bucketing help preserve assignments, including during ramp changes, while cross-device continuity requires shared server-side state or remote evaluation. Targeting can use uploaded user lists, runtime attributes, exposure metadata, and custom SQL, with layered filtering and dimensions for analysis. Organizations, projects, teams, permissions, SCIM synchronization, and SDK connections support governance and platform isolation. Namespaces and holdouts help prevent overlapping exposure. Open issues include project structure, attribute availability, governance, cross-platform identity, and local-evaluation consistency. Additional sessions are planned, with the data platform session next and unresolved topics reserved for follow-up.\n\n## Keywords\nFeature flagging, Local evaluation, Remote evaluation, Sticky bucketing, Experiment governance, Mutual exclusion\n\n## Action Items\n**Christian Liebenow**\nAddress evaluation topics (39:04)\nProvide answers to outstanding questions (39:04)\nPrepare discussion materials (39:04)",
       "organizer": "chris@growthbook.io",
+      "participants": 10,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M8M9Y6JPHD2ZDAA120QAZ2NR",
+      "source": "fireflies",
+      "title": "Experimentation Platform - Growthbook - Data Platform",
+      "date": "2026-12-01",
+      "duration_minutes": 48.93000030517578,
+      "summary": "# Experimentation Platform - Growthbook - Data Platform\nDate: 2026-12-01 | Duration: 48.93000030517578m\n\n## Summary\nThe discussion reviewed how GrowthBook tracks SDK exposures, imports third-party exposure data, supports multiple randomization units, and computes experiment results primarily in Zocdoc’s Snowflake environment. Metrics can be created through the UI, API, or DBT-related workflows, with trusted YAML definitions synchronized through GitHub, certification, permissions, audit history, funnels, ratios, slices, and separate attribution windows. Pipeline mode can reuse additive aggregates, while full refreshes support backfills and data corrections. Key operational concerns included incomplete upstream data, potentially misleading early results, scheduling limitations, and unconfirmed Dagster integration details. Manual refreshes, webhooks, sequential testing correction, generated SQL review, and exported experiment snapshots were discussed as controls. GrowthBook also addressed dimensions, lineage, PHI separation, self-hosting, data residency, and pricing inputs. Follow-ups include API and webhook documentation, exposure and metric synchronization details, lineage investigation, pricing information, and a broader product demo.\n\n## Keywords\nGrowthBook, experiment exposure data, metric synchronization, pipeline mode, Dagster orchestration, data residency\n\n## Action Items\n**Logan Bates**\nSend synchronization example (08:54)\nConfirm exposure API support (10:29)\nProvide experiment webhook documentation (22:59)\nProvide metric API information (42:23)\nPrepare product demonstration (46:46)\n\n**Christian Liebenow**\nSend Pro and Enterprise comparison (32:50)\nRespond to pricing email (41:41)\nProvide pricing requirements (45:14)\n\n**Aurimas Racas**\nPropose follow-up timing (43:33)\nGather user and experiment estimates (45:14)\nGather CDN usage estimates (45:14)\nConfirm pricing seat requirements (46:21)",
+      "organizer": "christian@growthbook.io",
+      "participants": 10,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M8PWAXBWXHSZT75XGV96TWCX",
+      "source": "fireflies",
+      "title": "Experimentation Platform - Growthbook - Product/Eng/DS",
+      "date": "2026-12-02",
+      "duration_minutes": 70.12000274658203,
+      "summary": "# Experimentation Platform - Growthbook - Product/Eng/DS\nDate: 2026-12-02 | Duration: 70.12000274658203m\n\n## Summary\nGrowthBook demonstrated an end-to-end experimentation workflow for Zocdoc, expanding the agenda to include targeting, cohorts, user attributes, and segmentation. The platform connects to warehouses, analyzes aggregated data, supports reusable metric definitions, governance, permissions, APIs, and semantic-layer integrations. It offers conversion-window maturation, CUPED, post-stratification, Bayesian and frequentist analysis, diagnostics, traffic allocation, exclusions, namespaces, multi-variant experiments, feature flags, staged releases, typed configurations, approvals, and regression-triggered rollback. Scheduled experiment ramping is not yet available in the workflow and remains on the roadmap. Warehouse latency limits real-time monitoring, while Datadog integration and human checkpoints can support operational safeguards. Holdouts, custom reports, presentations, portfolio insights, and a searchable learnings library support ongoing analysis and review. Zocdoc’s current workflow is largely manual, and GrowthBook offered enterprise trial access, historical experiment imports, and follow-up coordination. LLM-specific functionality may require a separate session.\n\n## Keywords\nWarehouse-native experimentation, Feature flags, Metrics catalog, CUPED variance reduction, Automated rollbacks, Experiment holdouts\n\n## Action Items\n**Aurimas Racas**\n- Send available dates and times (02:38)\n- Ensure meeting recording availability (05:16)\n- Send follow-up email (58:50)\n\n**Logan Bates**\n- Provide Datadog integration information (31:33)\n\n**Christian Liebenow**\n- Provision enterprise evaluation account (01:08:14)",
+      "organizer": "christian@growthbook.io",
       "participants": 10,
       "summary_quality": "good"
     }

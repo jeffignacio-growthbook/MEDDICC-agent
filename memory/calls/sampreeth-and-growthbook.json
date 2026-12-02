@@ -1,0 +1,18 @@
+{
+  "company": "Sampreeth and GrowthBook",
+  "slug": "sampreeth-and-growthbook",
+  "last_etl_date": "2026-12-02T22:13:31.659142",
+  "calls": [
+    {
+      "id": "01M8SFP2YN900A5MN56H3KDHD3",
+      "source": "fireflies",
+      "title": "Sampreeth and GrowthBook",
+      "date": "2026-12-01",
+      "duration_minutes": 1,
+      "summary": "# Sampreeth and GrowthBook\nDate: 2026-12-01 | Duration: 1m\n\n## Summary\nNo summary available",
+      "organizer": "scott.keller@growthbook.io",
+      "participants": 3,
+      "summary_quality": "good"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "company": "Carta Learning Lab",
+  "slug": "carta-learning-lab",
+  "last_etl_date": "2026-12-02T22:13:31.658996",
+  "calls": [
+    {
+      "id": "01M8MFYKNQH215GGQTREXEWX3G",
+      "source": "fireflies",
+      "title": "Carta Learning Lab: Preparing to Issue Equity",
+      "date": "2026-12-01",
+      "duration_minutes": 61.7400016784668,
+      "summary": "# Carta Learning Lab: Preparing to Issue Equity\nDate: 2026-12-01 | Duration: 61.7400016784668m\n\n## Summary\nThe session covered Carta’s equity issuance workflow, including company settings, signatories, share classes, equity incentive plans, security templates, vesting schedules, and award issuance. Full Access users can issue equity, while Company Editors can draft and review but cannot complete issuance. Signatories must be configured, and officer signatures are required before awards reach holders. Corporate filings can update share classes, while plan documents determine reserve shares and exercise rules. Templates standardize ISO and NSO documents, vesting terms, legends, custom fields, and acceleration provisions. Spreadsheet-based workflows capture grant information, board approval, pricing, and vesting details, with Carta checking plan capacity and possible inconsistencies. Claude’s Carta connector and cap table plugin can convert spreadsheet data into draft grants, but existing permissions still govern final issuance. ACH exercises require company approval, and Carta links exercise documents to resulting certificates. Approval blockers can be addressed through signatory reassignment, bulk processing, or legal review of defective grants. Additional Learning Labs will cover fundraising tools, corporate governance, and cap table management.\n\n## Keywords\nEquity issuance, Cap table management, Equity incentive plans, Option grants, Vesting schedules, Carta Claude plugin\n\n## Action Items\n**Brent Devey**\nSend recording to attendees (01:00:19)\n\n**Carta customers**\nReview user permissions (11:43)\nVerify company signatories (12:51)\nUpdate company contacts (14:27)\nReview HRIS integration settings (15:06)\nReconcile share classes (16:12)\nReview equity incentive plan (20:18)\nVerify exercise and repurchase periods (22:39)\nReview cap table (23:11)\nConfigure security document sets (23:46)\nConfigure vesting schedules (27:12)\nReview option grant details (29:24)\nContact Carta staff for removal assistance (32:38)\nVerify exercise approval workflow (38:17)\nConfigure Carta connector (40:31)\nAdd Carta cap table plugin (41:36)\nReview grant drafts (51:34)\nCheck pending officer approvals (55:06)\nUpdate signatory assignments (57:46)\nReview Carta Community recordings (59:26)",
+      "organizer": "jennifer@growthbook.io",
+      "participants": 3,
+      "summary_quality": "good"
+    }
+  ]
+}

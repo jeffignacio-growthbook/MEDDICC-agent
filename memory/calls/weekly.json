@@ -1,7 +1,7 @@
 {
   "company": "Weekly",
   "slug": "weekly",
-  "last_etl_date": "2026-11-19T08:09:43.863490",
+  "last_etl_date": "2026-12-02T22:13:31.659482",
   "calls": [
     {
       "id": "01KJ8PW07ZXG5QW7J89ZXXQT4W",
@@ -153,6 +153,17 @@
       "date": "2026-11-18",
       "duration_minutes": 38,
       "summary": "# Weekly: Ryan / Jeff 1:1\nDate: 2026-11-18 | Duration: 38m\n\n## Summary\nThe team reviewed lead routing and agreed to keep SMB distribution evenly weighted while favoring Christian and Scott for enterprise leads without removing enterprise access from others. Leads should be worked within 24 hours, with deal responses expected within four hours. The group identified 31 open Optimizely opportunities and planned reassignment reviews for lost accounts based on location, market fit, and ownership. SMB, mid-market, enterprise, and regional segmentation rules were retained, while account activity and subsidiary-conflict procedures were clarified. AEs may retain two existing customer accounts for expansion, and returning opportunities within three months go back to the original owner. Jeff and Jake will create a shared BDR playbook. Sales analysis showed several conversion figures requiring validation and recasting as V2. Q4 forecast stood at $2.87 million against a $3 million target, with approximately 3x pipeline coverage but 1x weighted coverage. The team also emphasized commit discipline, big-deal monitoring for opportunities of $100,000 or more, stale-stage cleanup, and expanded activity reporting for Jake and Ella.\n\n## Keywords\nLead routing, Optimizely opportunities, Sales forecasting, Pipeline coverage, BDR playbook, Account ownership\n\n## Action Items\n**Jeff Ignacio**\nResearch lost Optimizely accounts (04:59)\nRecommend owners for lost Optimizely opportunities (04:59)\nDocument BDR processes (11:35)\nDefine customer account transitions (13:26)\nValidate sales-stage calculations (18:04)\nUpdate Jake’s activity report (19:28)\nExtend SDR dashboard (19:28)\nRemind representatives to convert opportunities into commit (23:47)\nReview large Optimizely opportunities (27:00)\nTag Ryan on proposed Optimizely assignments (27:34)\nMessage representatives about ownership changes (27:34)\nComplete account reassignments (27:34)\n\n**Ryan McGurk**\nReview Big Deals tab (21:33)\nReview Jeff’s proposed Optimizely assignments (27:34)",
+      "organizer": "jeff.ignacio@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M8MAAYT111PVHKR7V4S7EM0K",
+      "source": "fireflies",
+      "title": "Weekly: Ryan / Jeff 1:1",
+      "date": "2026-12-01",
+      "duration_minutes": 21.799999237060547,
+      "summary": "# Weekly: Ryan / Jeff 1:1\nDate: 2026-12-01 | Duration: 21.799999237060547m\n\n## Summary\nRyan McGurk said the Anthropic deal was nearing completion, with remaining redlines under review, and forecast revenue could exceed $5 million if it closes versus approximately $2.5 million without it. Scott’s $500K forecast was viewed as aggressive, Jake’s was below call, and Chris was still ramping; near-term opportunities included Washington Post, Olex Group, Terrace, and Expedia. The group defined A, B, and C account tiers using company fit, geography, industry, Rio segments, and engagement signals, with activity potentially decaying after 30 days. Jeff Ignacio identified 289 companies in the last 30 days, but the volume could overwhelm seven new-business AEs. A small routing pilot of roughly 10–15 accounts per rep, followed by feedback after two to three weeks, was favored before broader rollout. Further work was needed to reconcile company and contact counts, assess account freshness, clarify routing ownership, and obtain Ops Method guidance. Jeff also planned commission work, while Ali modeled hiring effects on cash flow, burn, and runway.\n\n## Keywords\nLead scoring, MQL routing, A-tier accounts, Sales pipeline, Commission planning, Workforce planning\n\n## Action Items\n**Jeff Ignacio**\nRun commission calculations (19:05)\nSend results to Jennifer (19:05)\nSend results to Ryan for review (19:05)\nObtain answers from Ops Method (20:33)\n\n**Ryan McGurk**\nReview commission results (19:15)",
       "organizer": "jeff.ignacio@growthbook.io",
       "participants": 2,
       "summary_quality": "good"

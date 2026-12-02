@@ -1,0 +1,18 @@
+{
+  "company": "Growth book Enterprise",
+  "slug": "growth-book-enterprise",
+  "last_etl_date": "2026-12-02T22:13:31.658568",
+  "calls": [
+    {
+      "id": "01M8RER9PJ7RYARH084F1VY689",
+      "source": "fireflies",
+      "title": "Growth book Enterprise Pricing and Demo of Enterprise features",
+      "date": "2026-12-02",
+      "duration_minutes": 20.479999542236328,
+      "summary": "# Growth book Enterprise Pricing and Demo of Enterprise features\nDate: 2026-12-02 | Duration: 20.479999542236328m\n\n## Summary\nGrowthBook presented enterprise pricing based on seat tiers, including approximately $77,000 annually for 50 seats and $200,000 for 200 seats, with lower per-seat pricing for larger commitments. A 20% first-year discount is available for contracts signed in December, and quarterly payments are possible under an annual commitment. The self-hosted model includes platform access, user access, and unlimited event volume without usage-based or hidden event charges. The enterprise plan supports experimentation standardization, including p-values, statistical significance, frequentist analysis, CUPED holdouts, and multi-armed bandits. Technical review was deferred because Dan Wathne’s technical lead was unavailable, and a follow-up demo was proposed. Support includes private Slack access, onboarding guidance, training, warehouse and metric setup assistance, and a typical four-business-hour first response. The customer remains responsible for implementation. Leadership must review pricing and determine the initial seat count, while security review and procurement through direct contracting or AWS credits remain available.\n\n## Keywords\nGrowthBook Enterprise, Experimentation platform, Self-hosted deployment, CUPED holdouts, Multi-arm bandits, Enterprise pricing\n\n## Action Items\n**Razat Ranjan**\nForward pricing proposal (12:15)\nConfirm leadership session interest (15:54)\nShare decision updates (18:45)\n\n**Subhodeep Mukherjee**\nDetermine initial user count (12:31)\n\n**Dan Wathne**\nSchedule technical demonstration (16:36)\nCreate custom recording (18:21)\nSend meeting recap (18:45)",
+      "organizer": "dan@growthbook.io",
+      "participants": 5,
+      "summary_quality": "good"
+    }
+  ]
+}

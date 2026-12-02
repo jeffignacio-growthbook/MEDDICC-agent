@@ -1,0 +1,18 @@
+{
+  "company": "Backend Feature Flags",
+  "slug": "backend-feature-flags",
+  "last_etl_date": "2026-12-02T22:13:31.658414",
+  "calls": [
+    {
+      "id": "01M8Q1A8JV9V2E32RDH7YBA1MZ",
+      "source": "fireflies",
+      "title": "Backend Feature Flags",
+      "date": "2026-12-02",
+      "duration_minutes": 40.15999984741211,
+      "summary": "# Backend Feature Flags\nDate: 2026-12-02 | Duration: 40.15999984741211m\n\n## Summary\nGrowthBook has been proven in mobile production, and the web team completed a successful trial, but its suitability for the platform backend remains unconfirmed. Orbit’s primary use case is trunk-based development: backend capabilities can be deployed before activation and controlled across environments without requiring redeployment. Requirements include minimal AWS Lambda cold-start impact, reliable performance, runbook-based kill switches, GitHub Actions and DX workflows, and AWS-level fallback access for severe incidents. The platform team’s custom solution remains viable, while AWS AppConfig has potential architectural advantages because it aligns with the AWS serverless environment. Architecture must create a comparison matrix covering performance, reliability, operational access, integration, and implementation risk. GrowthBook will provide preliminary answers on release gates, runbooks, DX, AWS access, GitHub Actions, and cold-start considerations before a tailored demonstration. No vendor or architecture has been selected, and Orbit remains the immediate focus.\n\n## Keywords\nFeature flags, AWS Lambda, GrowthBook, AWS AppConfig, trunk-based development, TechOps runbooks\n\n## Action Items\n**Sze Fong**\nCreate internal requirements and comparison matrix (36:09)\nContinue GrowthBook communication (38:12)\n\n**Andy Marshall**\nSend preliminary technical answers (37:26)\nPrepare targeted GrowthBook walkthrough (37:26)",
+      "organizer": "jake@growthbook.io",
+      "participants": 11,
+      "summary_quality": "good"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "company": "Eng Standup",
   "slug": "eng-standup",
-  "last_etl_date": "2026-11-25T09:23:09.888395",
+  "last_etl_date": "2026-12-02T22:13:31.660738",
   "calls": [
     {
       "id": "01KGJ8WY3PJ95HVBNJFF68YKB0",
@@ -385,6 +385,17 @@
       "duration_minutes": 1,
       "summary": "# Eng Standup\nDate: 2026-11-24 | Duration: 1m\n\n## Summary\nNo summary available",
       "organizer": "johnny@growthbook.io",
+      "participants": 28,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M86X4KGNSWZ59083XFYJGFAG",
+      "source": "fireflies",
+      "title": "Eng Standup",
+      "date": "2026-12-01",
+      "duration_minutes": 28.979999542236328,
+      "summary": "# Eng Standup\nDate: 2026-12-01 | Duration: 28.979999542236328m\n\n## Summary\nSecurity work focused on approximately 130 prioritized findings, with around 20 medium issues closed and a SOC 2 penetration-test attestation due in approximately a week and a half. Contributors gained access to Trace for attack details and remediation guidance, while Cursor scanner verification was planned. Product updates included GrowthBook integration for login experiments, advancing feature diagnostics and session replay, and a Datadog integration capable of triggering rollbacks and pausing ramps. Experimentation work shipped impact signals and metric partial updates, while QA, precomputed dimensions, switchback testing, and interleaving progressed. Analytics initiatives included AI-driven dashboard creation, a dashboard-focused homepage, population exports, and feature-based population filtering. Platform work neared completion on the AWS-managed Kafka migration, strengthened visual-editor protections, hardened API-key storage, and planned MFA and JavaScript SDK improvements. Block and Dropbox usage was increasing, Snowflake warehouse controls were requested, Notion’s migration remained paused, and local feature-flag distribution support was being coordinated.\n\n## Keywords\nSecurity remediation, SOC 2, Experimentation, Interleaving, Product analytics, Visual editor hardening\n\n## Action Items\n**Jeremy Dorn**\nEnable Trace/Cursor verification (09:13)\nReview scanner results (09:13)\nInvite contributors to Trace (09:13)\nClose medium-severity security findings (09:44)\nTrack remediation status (09:44)\nRemove Confluent references (20:22)\nFinish Confluent cleanup (20:22)\nReplace stored API keys with hashes (21:33)\nRemove super-admin access from API keys (21:33)\nAdd MFA support for email/password authentication (21:33)\nDistribute local feature-flag information (26:01)\nPrepare JavaScript SDK version 3.0 (26:10)\nMove script-tag delivery to GrowthBook’s CDN (26:10)\n\n**Guy Langford-lee**\nComplete interleaving testing (13:25)\nRun Go tests (13:25)\nValidate interleaving results (13:25)\n\n**Lillia Jackson**\nSet up interleaving test services (13:46)\nShare seeded BigQuery data access (13:46)\n\n**Michael**\nOverhaul dimension configuration (15:58)\nSupport API outputs, signal surfacing, and dimensions page (15:58)\n\n**Luke Sonnet**\nPrepare switchback testing (17:00)\n\n**Teresa**\nTransition to experiment-creation flow (17:00)",
+      "organizer": "elyse@growthbook.io",
       "participants": 28,
       "summary_quality": "good"
     }

@@ -1,7 +1,7 @@
 {
   "company": "Weekly GrowthBook and",
   "slug": "weekly-growthbook-and",
-  "last_etl_date": "2026-10-29T06:37:21.713225",
+  "last_etl_date": "2026-12-02T22:13:31.657548",
   "calls": [
     {
       "id": "01KKA2YRZYW6WA7Q0DFFT230Z3",
@@ -229,6 +229,17 @@
       "date": "2026-10-28",
       "duration_minutes": 35,
       "summary": "# Weekly GrowthBook and Mastiff Software Meeting\nDate: 2026-10-28 | Duration: 35m\n\n## Summary\nThe discussion focused on quarter-close execution, including an enterprise deal awaiting legal approval after commercial terms, redlines, and security questions were addressed; signature was targeted for Friday, with October finalization. The business was tracking toward 100% year-over-year growth, with an outside path to 200%. Jake’s BDR reporting required reconciliation: September showed 18 meetings, while ownership fields and excluded inbound activity affected compensation and credit reporting. The reviewed HubSpot pipeline showed approximately $2.2 million open and $300,000 weighted, although cleanup remained necessary. Ella was moving toward an offer, and a team-based BDR model supporting groups of AEs was preferred. Chris remained under evaluation for an SC role, while several candidates were placed in active or future-bench categories. HubSpot employee counts were found unreliable for segmentation, with Massive viewed as a stronger validation source. Ryan was also expected to discuss possible equity-based support for Graham.\n\n## Keywords\nBDR performance, HubSpot reconciliation, Pipeline attribution, Candidate hiring, Account segmentation, Equity arrangement\n\n## Action Items\n**Brent Holloway**\n- Reconcile Jake’s BDR activity (09:58)\n- Clean up BDR ownership fields (21:28)\n- Monitor Jake’s execution (24:03)\n- Introduce Ryan McGurk to Allan Bruner (31:46)\n\n**Ryan McGurk**\n- Check Ella’s references (24:11)\n- Prepare Ella’s offer (24:11)\n- Evaluate solutions consultant candidates (27:05)\n- Discuss equity arrangement with Graham (34:47)",
+      "organizer": "ryan.mcgurk@growthbook.io",
+      "participants": 3,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M8Q0P5SXSSDDNNYE2XZX8QR0",
+      "source": "fireflies",
+      "title": "Weekly GrowthBook and Mastiff Software Meeting",
+      "date": "2026-12-02",
+      "duration_minutes": 34.36000061035156,
+      "summary": "# Weekly GrowthBook and Mastiff Software Meeting\nDate: 2026-12-02 | Duration: 34.36000061035156m\n\n## Summary\nGrowthBook expects to finish the quarter above $5M ARR, excluding Anthropic, and reach roughly $20M ARR after approximately tripling during the year. Enterprise hiring remains necessary because sales conversations, security reviews, and decision-making are still time-intensive, while Pro growth is viewed as promising but underinvested in marketing, advertising, onboarding, and customer training. Tyler is being considered for a high-leverage growth role, Alan is progressing toward a role-play, and GrowthBook needs an external SE and experienced sales manager; the manager search could take about eight weeks with a potential February 1 start. Pro and Enterprise positioning remains unresolved, with Pro potentially focused on customers running fewer than 20 experiments annually. Brent also discussed PE firms as a possible larger-account segment and proposed connecting Massive to Claude through MCP, although organization permissions and monthly data updates remain blockers.\n\n## Keywords\nPLG growth, Enterprise sales, Sales hiring, AI productivity, Mastiff MCP, Open-source pricing\n\n## Action Items\n**Brent Holloway**\nProvide third-party data (06:46)\nShare findings with Ryan and GrowthBook (06:46)\nMaintain communication with Madeline (12:52)\nRevisit OEM discussion (12:52)\nPromote sales-engineer opening (24:53)\nSend qualified prospects to Ryan (24:53)\nSource sales-manager candidates (28:15)\nDedicate recruiting bandwidth (28:15)\nShare qualified candidates with Ryan (28:15)\n\n**Ryan McGurk**\nIntroduce Tyler to Graham (07:51)\nCollect feedback on Tyler’s fit (07:51)\nCollect Graham’s feedback on Alan (12:45)\nAssess Alan’s closing intensity (12:45)\nPublish sales-engineer opening (24:53)\nOpen external sales-manager requisition (26:33)\nObtain organisation-level permissions (33:30)\nAdd Mastiff connector to Claude (33:30)\nTest Mastiff prompts (33:30)",
       "organizer": "ryan.mcgurk@growthbook.io",
       "participants": 3,
       "summary_quality": "good"

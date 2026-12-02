@@ -1,7 +1,7 @@
 {
   "company": "ExtraSpace x GB",
   "slug": "extraspace-x-gb",
-  "last_etl_date": "2026-11-11T07:22:05.836661",
+  "last_etl_date": "2026-12-02T22:13:31.658805",
   "calls": [
     {
       "id": "01M6PX5S7BAX6ZQMJRYWK1DH7A",
@@ -10,6 +10,17 @@
       "date": "2026-11-10",
       "duration_minutes": 32.119998931884766,
       "summary": "# ExtraSpace x GB: Exp Program Sync\nDate: 2026-11-10 | Duration: 32.119998931884766m\n\n## Summary\nThe team reviewed a nearly ready Black Friday homepage multivariate bandit pilot. The initial setup keeps the standard control as one bandit arm rather than using a global holdout, and tests copy-sentiment variations with control plus three treatments. Next-page conversion is the primary metric, while completed rental is secondary. Thompson sampling will gradually shift traffic toward stronger treatments after sufficient user and conversion data, subject to warehouse refresh timing. The pilot is suited to holiday traffic because the model can learn and reallocate during the promotion, while the short weekend limits the value of manually removing weaker arms. Future expansion may include lower-funnel placements, contextual bandits for device or persona-based allocation, tiered customer-journey experiences, and segmentation using historical activity or modeled propensity. The team also discussed search interleaving, distance-based ranking from ZIP code, and possible inventory inputs. Cris will share bandit and interleaving materials, while Megan will provide pilot updates and Claire and Megan will outline available segments.\n\n## Keywords\nMulti-arm bandits, Thompson sampling, Contextual personalisation, Black Friday experimentation, Interleaving experiments, Search merchandising\n\n## Action Items\n**Megan Loveland**\nReview GrowthBook bandit use cases (20:04)\nProvide Cris with bandit updates (30:30)\n\n**Cris Dizon**\nSend GrowthBook documentation (29:50)",
+      "organizer": "cris@growthbook.io",
+      "participants": 7,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M7KDXXDRTZZSJSR8F7VBJ9CN",
+      "source": "fireflies",
+      "title": "ExtraSpace x GB: Exp Program Sync",
+      "date": "2026-12-01",
+      "duration_minutes": 15.09000015258789,
+      "summary": "# ExtraSpace x GB: Exp Program Sync\nDate: 2026-12-01 | Duration: 15.09000015258789m\n\n## Summary\nThe team reviewed a completed bandit test that produced a clear mobile winner and a desktop tie, reinforcing the decision to use platform-specific treatments. They discussed combining bandits with follow-up A/B tests to measure overall lift, while choosing traditional A/B testing when deeper analysis is needed, especially for checkout functionality and form design. Upcoming work includes facility-page copy tests, checkout exit-intent messaging, and CTA copy tests, with prior learnings informing the sale that began today. The contextual-bandit pilot depends on loading customer attributes, including device data, into the company warehouse; holiday workload may push further progress into Q1. GrowthBook can use warehouse tables without hosting the data, and Cris offered guidance on table structure and formats. Megan and Allie will align internally on requirements and technical ownership. Claire is leaving, Allie and Megan will lead ongoing work, and Brooke is expected to provide interim support. Attribute planning can continue asynchronously during the holiday period.\n\n## Keywords\nContextual bandits, A/B testing, Experiment roadmap, Customer attributes, Data warehouse, Checkout optimisation\n\n## Action Items\n**Megan Loveland**\nUse bandit experiments (03:58)\nLaunch facility page header copy experiment (04:29)\nPlan Q1 exit-intent messaging test (04:29)\nPlan Q1 CTA copy test (04:29)\nCoordinate Extra Space attribute work (11:53)\nSend attribute details to GrowthBook (12:55)\n\n**Allie Judd**\nCoordinate contextual-bandit attribute work (11:01)\n\n**Cris Dizon**\nDefine warehouse data structure (10:22)",
       "organizer": "cris@growthbook.io",
       "participants": 7,
       "summary_quality": "good"

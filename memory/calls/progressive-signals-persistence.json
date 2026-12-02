@@ -1,0 +1,18 @@
+{
+  "company": "Progressive Signals Persistence",
+  "slug": "progressive-signals-persistence",
+  "last_etl_date": "2026-12-02T22:13:31.659073",
+  "calls": [
+    {
+      "id": "01M8SHFM94QM07BC9KK6YYK5QC",
+      "source": "fireflies",
+      "title": "Progressive Signals Persistence and Delivery Plan",
+      "date": "2026-12-01",
+      "duration_minutes": 114.55999755859375,
+      "summary": "# Progressive Signals Persistence and Delivery Plan\nDate: 2026-12-01 | Duration: 114.55999755859375m\n\n## Summary\nThe team discussed how signals should be computed, stored, surfaced, and integrated into the existing architecture. Signals should run once per experiment update, with partial results becoming available as breakdowns finish rather than waiting roughly 45 minutes or longer for all work. A single Signals collection should track the overall update, contributing snapshots, completed and planned work, and partial status. Candidate signals can be stored first, while stricter cross-dimension filtering, tier calculation, and the final surfaced set may change as more dimensions complete. The API and UI should expose queued or incomplete work and support changing partial results. For delivery before December 10, the team chose to write signals during summarized steps of existing exploratory query runners instead of adding a new DAG node. Luke Sonnet will update the plan, Lillia Jackson will review it, PR1 will remain focused on GBStats support, and PR2 will largely be removed. Longer-term discussions covered retry isolation, experiment-update DAGs, and durable workflow concepts such as Temporal.\n\n## Keywords\nDAG orchestration, Signal computation, Experiment snapshots, Progressive results, Signals collection, API lifecycle\n\n## Action Items\n**Luke Sonnet**\nInspect existing DAG and snapshot flow (04:50)\nRevise signal implementation plan (01:29:17)\nAdd signal data flow diagram (01:29:17)\nRemove obsolete PR2 work (01:29:17)\nDefine signals collection model (01:42:39)\nClarify signal states (01:42:39)\nKeep PR1 GBStats additions in scope (01:48:38)\nShare revised plan with Lillia Jackson (01:47:29)\n\n**Lillia Jackson**\nImplement signals collection workflow (01:42:39)\nReview revised signal implementation plan (01:47:46)\nRaise follow-up questions (01:47:46)\nCoordinate follow-up discussion (01:47:46)\n\n**Adriel Vieira**\nReview durable workflow concepts (01:51:56)",
+      "organizer": "luke@growthbook.io",
+      "participants": 1,
+      "summary_quality": "good"
+    }
+  ]
+}
