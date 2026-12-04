@@ -1,0 +1,18 @@
+{
+  "company": "EMN + Fame",
+  "slug": "emn-fame",
+  "last_etl_date": "2026-12-04T01:35:56.637689",
+  "calls": [
+    {
+      "id": "01M8S2S6RE3V9S1EMBX2Y9B1CF",
+      "source": "fireflies",
+      "title": "EMN + Fame Handoff",
+      "date": "2026-12-03",
+      "duration_minutes": 35.880001068115234,
+      "summary": "# EMN + Fame Handoff\nDate: 2026-12-03 | Duration: 35.880001068115234m\n\n## Summary\nFame is taking responsibility for artwork, written content, long-form video and audio, posting, and three social snippets. Rebranding remains optional and would require an additional fee; otherwise, existing designs will be retained. Newsletter scope still needs review, including one weekly newsletter and a possible additional fee, while CMS field creation has transferred to Fame with Webflow collections included and Google Sheets retained as a reference. Fame Host migration from Transistor is underway, while Riverside remains the recording platform. Webflow contains collections for episodes, guests, and takeaways, with a separate blog CMS and reels distributed through Buffer. GemOps access remains blocked, and Google Drive and Riverside access still need completion. Existing content is largely ready, although Transistor scheduling and the central publishing calendar require clarification. Buffer automates reel distribution, but LinkedIn guest tagging requires manual follow-up. Fame’s takeover timing remains undecided, Tanner retains guest tracking, and publishing generally follows a Tuesday–Thursday cadence, with additional weekday publishing when needed.\n\n## Keywords\nWebflow CMS, Podcast production, Transistor, Fame Host, Buffer scheduling, Content handoff\n\n## Action Items\n**Nina Webb**\nDiscuss optional rebrand with Ashley (02:28)\nConfirm newsletter scope or fee (05:12)\nConfirm publishing takeover timing (32:42)\nArrange publishing walkthrough (33:42)\n\n**Tanner Green**\nCheck migration status (04:16)\nProvide content hub link (15:16)\nGrant shared resource access (16:44)\nInvestigate episode status discrepancies (20:15)\nProvide publishing schedule rundown (24:07)\nResend Google Drive invitation (26:23)\n\n**Emmy Sharp**\nShare GemOps workflow resources (07:32)\nClarify Claude Code access (11:03)\nSchedule publishing walkthrough (33:50)\n\n**Gilbert Granpeñas**\nTest content hub access (16:30)",
+      "organizer": "emmy@growthbook.io",
+      "participants": 4,
+      "summary_quality": "good"
+    }
+  ]
+}

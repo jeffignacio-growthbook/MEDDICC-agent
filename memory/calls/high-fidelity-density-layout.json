@@ -1,0 +1,18 @@
+{
+  "company": "High-Fidelity Density Layout",
+  "slug": "high-fidelity-density-layout",
+  "last_etl_date": "2026-12-04T01:35:56.644087",
+  "calls": [
+    {
+      "id": "01M8WJ6W6V3MVTDBXC29PFGDGN",
+      "source": "fireflies",
+      "title": "High-Fidelity Density Layout Review",
+      "date": "2026-12-02",
+      "duration_minutes": 22.729999542236328,
+      "summary": "# High-Fidelity Density Layout Review\nDate: 2026-12-02 | Duration: 22.729999542236328m\n\n## Summary\nThe team selected a separate-column layout to improve consistency and preserve hierarchy, with the metric remaining as a left-side column across views. Two-arm comparisons will retain separate columns, while three-arm cases will remain grouped within rows. The metric should become sticky during scrolling, and variation may receive the same treatment, although the exact point for introducing stickiness is still open. Dense layouts are acceptable when navigation and applicable columns are expanded, but a high-fidelity frame is needed to assess realistic density, widths, and truncation. Dimension names should be protected, even if violin charts lose some width, while users with four or five arms should curate views through filtering. Slice behavior remains the main unresolved issue: treatment must align across dimension and non-dimension views, single-slice filtering may hide the overall row, and dimension filtering currently applies unsuccessfully. Gabe Melean will create the density frame and review signals, slice filtering, placement, indentation, and truncation.\n\n## Keywords\nTable layout, Metric hierarchy, Column density, Dimension filtering, Slice handling, Variation grouping\n\n## Action Items\n**Gabe Melean**\n- Create high-fidelity reference frame (01:56)\n- Review single-slice filtering behavior (15:33)\n- Evaluate slice presentation (21:15)\n- Resolve baseline-row treatment (21:15)",
+      "organizer": "luke@growthbook.io",
+      "participants": 1,
+      "summary_quality": "good"
+    }
+  ]
+}

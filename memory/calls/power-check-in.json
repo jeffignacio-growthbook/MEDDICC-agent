@@ -1,0 +1,18 @@
+{
+  "company": "Power Check in",
+  "slug": "power-check-in",
+  "last_etl_date": "2026-12-04T01:35:56.633309",
+  "calls": [
+    {
+      "id": "01M8VYFGB0K8JEBHP9KYW7PCB3",
+      "source": "fireflies",
+      "title": "Power Check in",
+      "date": "2026-12-03",
+      "duration_minutes": 60.529998779296875,
+      "summary": "# Power Check in\nDate: 2026-12-03 | Duration: 60.529998779296875m\n\n## Summary\nThe discussion covered four areas. For the Power Analysis UI, the team will save section state in memory, remove the duplicate expected effect-size field, and keep advanced data overrides and statistics settings editable. Configuration behavior will preserve variation counts, show messaging when configurations are out of sync, update configuration when metrics change, and keep traffic and variations independent. Scheduling changes informed by power analysis will be deferred, while schedule context and dynamic experiment health messaging may be added later; date-range improvements remain future work. Release planning identified the population workflow as a blocker to broad launch. The work should be merged behind a feature flag, and incomplete population support should not be publicized. A fast-follow brainstorming session is planned for Tuesday.\n\n## Keywords\nPower Analysis, Experiment Configuration, Statistical Power, Out-of-Sync Settings, Experiment Scheduling, Population Filters\n\n## Action Items\n**Teresa Yung**\nChange Power Analysis saving (03:59)\nRemove duplicate effect size control (08:51)\nImprove settings mismatch messaging (40:40)\nCorrect editable statistical settings (53:13)\nRevise Power Analysis designs (55:33)\nGate release behind feature flag (58:29)\nSchedule brainstorming session (59:24)\n\n**Gabe Melean**\nRevisit scheduling designs (25:18)\nParticipate in brainstorming session (59:19)",
+      "organizer": "gabe@growthbook.io",
+      "participants": 4,
+      "summary_quality": "good"
+    }
+  ]
+}

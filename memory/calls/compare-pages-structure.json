@@ -1,0 +1,18 @@
+{
+  "company": "Compare pages structure",
+  "slug": "compare-pages-structure",
+  "last_etl_date": "2026-12-04T01:35:56.637186",
+  "calls": [
+    {
+      "id": "01M8W241KY3QMZWG7KVAVCH5J2",
+      "source": "fireflies",
+      "title": "Compare pages structure",
+      "date": "2026-12-03",
+      "duration_minutes": 48.43000030517578,
+      "summary": "# Compare pages structure\nDate: 2026-12-03 | Duration: 48.43000030517578m\n\n## Summary\nThe discussion prioritized migration instructions, traffic preservation, SEO optimization, and stronger conversion paths. Formatting and structure guidance should be completed first, while rewritten content is deferred. Traffic had recently bounced back, making SEO and Plausible data important. The team wants stronger free-signup and self-host CTAs while retaining product links that already perform. Deep comparison pages will remain for feature-specific SEO and discovery, with improved search-intent headings, validated compare linking, and possible comparison-table schema. Design priorities include a two-logo header, restored back-to-compare links, more space in the hero, clearer cloud and self-host CTAs, and simpler visual layouts. The existing information architecture, competitive narrative, at-a-glance comparison, and categories such as developer experience, privacy and security, and deployment will remain. The base migration will be guided today, followed by facet pages for feature flags, setup ease, and SDKs; LaunchDarkly and Statsig narratives will then be updated, while the Optimizely rewrite is already complete.\n\n## Keywords\nCompare-page migration, SEO content structure, CMS implementation, Conversion calls-to-action, Facet comparisons, Information architecture\n\n## Action Items\n**Jack Virag**\nPreserve compare-page architecture (37:14)\nClarify facet-page structure (37:14)\nRework compare-page design (37:14)\nCreate facet-page examples (44:05)\nComplete CMS migration (44:23)\nApply conversion-focused tweaks (46:16)\n\n**Karen Henke**\nUpdate competitor-page narrative (45:37)\nSend conversion improvements (45:51)",
+      "organizer": "emmy@growthbook.io",
+      "participants": 3,
+      "summary_quality": "good"
+    }
+  ]
+}

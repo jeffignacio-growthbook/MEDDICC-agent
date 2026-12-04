@@ -1,0 +1,18 @@
+{
+  "company": "dimension queueing chat",
+  "slug": "dimension-queueing-chat",
+  "last_etl_date": "2026-12-04T01:35:56.633521",
+  "calls": [
+    {
+      "id": "01M8YM408GZR272BV6EFYNKST3",
+      "source": "fireflies",
+      "title": "dimension queueing chat",
+      "date": "2026-12-03",
+      "duration_minutes": 46.880001068115234,
+      "summary": "# dimension queueing chat\nDate: 2026-12-03 | Duration: 46.880001068115234m\n\n## Summary\nThe discussion focused on making experiment-update planning cleaner and more centralized. Dimension resolution, snapshot selection, execution order, and baked settings should move from 15 runners into the planner, while runners execute frozen inputs stored in snapshot settings. The DAG should remain a generic job manager that records dependencies and starts nodes, rather than creating snapshot documents or becoming tightly coupled to experiment-update records. DAG and snapshot statuses may remain separate, with browser visibility currently following the snapshot tree. Planning should distinguish post-stratification, health-query, and units-query dimensions, resolve safe dimensions upfront, and preserve dimensions already present in cached units data. Planned experiment updates, snapshots, and queued work require clearer naming and boundaries. Luke will revisit the design through an incremental refactor, incorporating Michael’s standalone-dimension and incremental-refresh settings work, while Adriel supported an understandable diff and raised the possibility of simplifying dimension representation.\n\n## Keywords\nDimension planning, Experiment updates, Snapshot settings, DAG orchestration, Query runners, Incremental refresh\n\n## Action Items\n**Luke Sonnet**\nRework experiment-update planning (29:12)\nReview snapshot-setting dimension fields (44:17)\nIntegrate snapshot settings into experiment-update planning (45:24)\n\n**Michael Samper**\nAdd foundational snapshot settings (45:14)\n\n**Adriel Vieira**\nSeparate query executor from query runner (21:56)",
+      "organizer": "lillia@growthbook.io",
+      "participants": 4,
+      "summary_quality": "good"
+    }
+  ]
+}

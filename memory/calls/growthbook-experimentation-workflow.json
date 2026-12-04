@@ -1,0 +1,18 @@
+{
+  "company": "GrowthBook Experimentation Workflow",
+  "slug": "growthbook-experimentation-workflow",
+  "last_etl_date": "2026-12-04T01:35:56.637537",
+  "calls": [
+    {
+      "id": "01M8Y3YMQFP55PA11C5YNWTABM",
+      "source": "fireflies",
+      "title": "GrowthBook Experimentation Workflow and Demo Review",
+      "date": "2026-12-03",
+      "duration_minutes": 50.040000915527344,
+      "summary": "# GrowthBook Experimentation Workflow and Demo Review\nDate: 2026-12-03 | Duration: 50.040000915527344m\n\n## Summary\nThe discussion focused on improving experimentation and refining a GrowthBook product demonstration. Experimentation is constrained by analysis delays, limited PM capacity, and manual metric work, with about five experiments conducted monthly across PM, data, and engineering teams. Trusted metrics are difficult because definitions require revision and analysis remains manually controlled, so reusable official metrics, SQL auditability, and self-serve PM workflows were prioritized. GrowthBook was positioned as warehouse-native, with data remaining in the warehouse and NGR used for deposit revenue experiments. The demonstration covered program dashboards, North Star metrics, holdout comparisons, primary and secondary metrics, guardrails, and statistical significance. Coaching emphasized concise transitions, workflow and metric questions, avoiding higher-win-rate promises, and focusing on product understanding and testing ideas. Follow-up is needed on funnel-step event requirements, while Storio pricing, promotions, checkout scope, and decision timeline require validation. Rémy is to revise the one-pager, and James is to send it externally before five today.\n\n## Keywords\nExperimentation, GrowthBook, NGR, Data warehouse, Experiment analytics, Storio\n\n## Action Items\n##### **Rémy Marin**\n\n- Investigate funnel experimentation implementation (28:12)\n- Send implementation explanation (28:12)\n- Update Storio one-pager (47:38)\n- Return updated one-pager (48:42)\n\n##### **James Shannon**\n\n- Request Storio testing timeline (47:02)\n- Send Storio stakeholder message (47:38)",
+      "organizer": "remy@growthbook.io",
+      "participants": 1,
+      "summary_quality": "good"
+    }
+  ]
+}

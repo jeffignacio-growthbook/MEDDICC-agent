@@ -1,7 +1,7 @@
 {
   "company": "Aroundhome & GrowthBook",
   "slug": "aroundhome-growthbook",
-  "last_etl_date": "2026-11-25T09:23:09.891563",
+  "last_etl_date": "2026-12-04T01:35:56.643703",
   "calls": [
     {
       "id": "01M2QRE1JTC89CQV8S75V30802",
@@ -21,6 +21,17 @@
       "date": "2026-11-24",
       "duration_minutes": 20.709999084472656,
       "summary": "# Aroundhome & GrowthBook | Sync on Status\nDate: 2026-11-24 | Duration: 20.709999084472656m\n\n## Summary\nPricing was clarified at 40k annually for 10 licenses or 50k for 30, while the internal budget target remains 30k. Unlicensed users cannot access the information, and additional licenses increase the total cost. Current rates are valid through January 31, with possible changes in February as the new fiscal year begins. A one-month POC will replace an immediate contract, include full vendor support, and preserve the option to opt out; its agreement must be signed this year, with testing likely starting in the second week of January and a full contract targeted by January end. Cost approval is being reviewed by the CTPO, engineering director, and investors, while GrowthBook, other vendors, and an in-house option remain under consideration. A decision update is expected Thursday. Data engineering effort still requires validation, and Rohini may support setup, including possible SDK work. Remy and the vendor support team will assist during the POC through a Slack channel.\n\n## Keywords\nGrowthBook pricing, POC agreement, License packages, Budget approval, Implementation effort, Vendor evaluation\n\n## Action Items\n**Marcel Geldner**\nProvide POC support resources (09:58)\nSummarize meeting notes (18:44)\n\n**Trupti Karnire**\nReview GrowthBook pricing (12:01)\nConsult budget approvers (13:34)\nCheck budget approval status (14:08)\nConsult data engineering lead (14:59)\nArrange technical questions call (15:52)\nConsult principal architect (18:59)\nSend GrowthBook status update (18:15)",
+      "organizer": "marcel@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M8RRBPVEMEWWEVX5FS5QZKFV",
+      "source": "fireflies",
+      "title": "Aroundhome & GrowthBook | Sync on Project progress",
+      "date": "2026-12-03",
+      "duration_minutes": 11.25,
+      "summary": "# Aroundhome & GrowthBook | Sync on Project progress\nDate: 2026-12-03 | Duration: 11.25m\n\n## Summary\nThe discussion prioritized in-house options for manual analytics workflows while concerns about new-tool maturity, extensive legacy architecture, and significant integration effort led to parking the current tool evaluation. Initial cost raised questions about proceeding, and limited expected utilization made the investment less compelling because current-year needs are still developing. The recently built analytics team is assessing internal capabilities, experiment demand, and manual support options. The organization expects five-to-eight experiments this year and wants to improve execution, but the required engineering work is not expected to be completed in two-to-three weeks. GrowthBook remains open to future outreach, although H2 2027 pricing cannot be guaranteed because platform capabilities are expanding. Reassessment may occur in H2 depending on internal progress, and GrowthBook may be reconsidered if the homegrown approach does not meet needs. Marcel should be contacted by email for potential re-engagement.\n\n## Keywords\nIn-house analytics, experimentation platform, legacy architecture, migration effort, GrowthBook evaluation, engineering investment\n\n## Action Items\n**Trupti Karnire**\nExplore in-house analytics options (00:08)\nAssess experimentation needs (04:09)\nReassess GrowthBook suitability (04:09)\nContact Marcel and GrowthBook (05:07)",
       "organizer": "marcel@growthbook.io",
       "participants": 2,
       "summary_quality": "good"

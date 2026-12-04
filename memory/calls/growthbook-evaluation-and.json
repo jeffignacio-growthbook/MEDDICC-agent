@@ -1,0 +1,18 @@
+{
+  "company": "GrowthBook Evaluation and",
+  "slug": "growthbook-evaluation-and",
+  "last_etl_date": "2026-12-04T01:35:56.637337",
+  "calls": [
+    {
+      "id": "01M8YA6RFPGS4FK9RWVG4DETVZ",
+      "source": "fireflies",
+      "title": "GrowthBook Evaluation and Technical Review",
+      "date": "2026-12-03",
+      "duration_minutes": 65.16999816894531,
+      "summary": "# GrowthBook Evaluation and Technical Review\nDate: 2026-12-03 | Duration: 65.16999816894531m\n\n## Summary\nOptimizely non-renewal was confirmed because of price, broader tool satisfaction, and a security breach. Engineering now requires experimentation without client-side injected code, with self-hosting and server-side evaluation preferred for control. GrowthBook was assessed as a replacement because its warehouse-native architecture aligns with Databricks, its licence combines feature flags, experimentation, and product analytics, and it supports server-side, client-side, and app experimentation without separate charges described. Existing exposure events could flow through the current tracking pipeline into DynamoDB, Kinesis, S3, and Databricks. Migration may use imported Optimizely attributes, scripts, APIs, CLI, and CI/CD. Open issues include Databricks views, metric versioning, query costs, sequential-testing support, SDK exposure logging, and delivery of dynamic audience data. Written answers, product review, engineering and data assessment, and an evaluation using the open-source product were agreed, with a follow-up planned for Tuesday at 12:00.\n\n## Keywords\nGrowthBook, Optimizely migration, Databricks experimentation, Warehouse-native analytics, Feature flags, Sequential testing\n\n## Action Items\n**James Shannon**\nProvide written responses to Ellie’s questions (27:03)\nConfirm GrowthBook Databricks view support (32:31)\n\n**Rémy Marin**\nProvide tracking-callback integration details (19:36)\n\n**Jordan Parker**\nForward GrowthBook written answers to Ellie (27:13)\nSchedule follow-up session (01:03:11)",
+      "organizer": "james.shannon@growthbook.io",
+      "participants": 1,
+      "summary_quality": "good"
+    }
+  ]
+}

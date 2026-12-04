@@ -1,0 +1,18 @@
+{
+  "company": "Boozt & GrowthBook",
+  "slug": "boozt-growthbook",
+  "last_etl_date": "2026-12-04T01:35:56.637831",
+  "calls": [
+    {
+      "id": "01M8XH0ZWG1Z4G9JTY50Z2PVDM",
+      "source": "fireflies",
+      "title": "Boozt & GrowthBook Proposal",
+      "date": "2026-12-03",
+      "duration_minutes": 20.5,
+      "summary": "# Boozt & GrowthBook Proposal\nDate: 2026-12-03 | Duration: 20.5m\n\n## Summary\nBoost is evaluating alternatives to VWO, with BigQuery required as the single source of truth. Current experimentation is below 10 experiments per month, while planning considers 60 annually and potentially 120, subject to Product Manager roadmaps and internal alignment. GrowthBook presented client-side and server-side experimentation, Enterprise and experiment-based pricing, onboarding, training, Slack support, and 99.9% uptime. The value case referenced approximately $800 million in annual revenue, 72 million annual visits, an estimated $800,000 annual value per winning experiment, and a possible $6 million value from scaling to 120 experiments, though revenue-per-visitor and revenue-per-session metrics still require agreement. Pricing included a $75,000 launch tier for 60 experiments and a $110,000 base license, with euro pricing requested. Participants requested clearer SLAs, migration support, onboarding examples, and a cross-functional demo involving engineering, data, Product Managers, and current tool users. January planning is needed before any February cutover commitment.\n\n## Keywords\nGrowthBook Enterprise, VWO migration, Experimentation programme, BigQuery integration, A/B testing, Pricing model\n\n## Action Items\n**James Shannon**\nCoordinate broader GrowthBook demonstration (14:41)\nSend Boozt pricing and support information (17:54)\n\n**Nadiia Matiichenko**\nAlign demonstration availability (18:26)\n\n**Thomas Lerch**\nAlign migration timing and cutover requirements (19:04)",
+      "organizer": "james.shannon@growthbook.io",
+      "participants": 4,
+      "summary_quality": "good"
+    }
+  ]
+}

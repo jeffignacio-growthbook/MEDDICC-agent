@@ -1,7 +1,7 @@
 {
   "company": "Demo Call with",
   "slug": "demo-call-with",
-  "last_etl_date": "2026-11-28T08:33:39.580234",
+  "last_etl_date": "2026-12-04T01:35:56.640127",
   "calls": [
     {
       "id": "01KVQXF41EXDVS8JGZYMQR0H74",
@@ -1412,6 +1412,17 @@
       "summary": "# Demo Call with Subrahmanya Bhat from BrowserStack\nDate: 2026-11-27 | Duration: 18.15999984741211m\n\n## Summary\nBrowserStack is evaluating GrowthBook primarily to reduce the approximately $500 monthly cost of its current LaunchDarkly setup, which already meets its technical needs. The planned deployment is predominantly server-side and requires Node and Ruby SDKs, cloud deployment, high availability, caching, proxy support, and compatibility with internal infrastructure. GrowthBook supports initialization-time targeting attributes, JSON, on/off, and string flags, cached values during connection outages, proxies, Redis caching, and API-driven workflows. The Pro plan was described as $40 per user per month, with unlimited flags, three projects, 30 users, two million CDN requests, and 20GB monthly; BrowserStack expects 10 to 15 users and requested Enterprise pricing for 10 seats and 20 million monthly CDN requests. Standard environments include production, development, staging, and test, while custom environments require Enterprise. BrowserStack will test the free tier, SDK configuration, and LaunchDarkly importer, while James Shannon will provide an Enterprise quote and Redis and proxy documentation.\n\n## Keywords\nFeature flags, GrowthBook, LaunchDarkly migration, Redis caching, Proxy architecture, Enterprise pricing\n\n## Action Items\n**James Shannon**\nSend Enterprise pricing quote (14:17)\nProvide Redis documentation (16:19)\nProvide proxy architecture documentation (16:19)\n\n**Subrahmanya Bhat**\nUse free tier to test SDK configuration and attribution (16:04)\nTest LaunchDarkly importer (16:04)",
       "organizer": "james.shannon@growthbook.io",
       "participants": 3,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M8RTC1B9JM0GGPA82R8ANZZ9",
+      "source": "fireflies",
+      "title": "Demo Call with Sinan Al Shishani from Qiddiya | القدية",
+      "date": "2026-12-03",
+      "duration_minutes": 60.5099983215332,
+      "summary": "# Demo Call with Sinan Al Shishani from Qiddiya | القدية\nDate: 2026-12-03 | Duration: 60.5099983215332m\n\n## Summary\nQiddiya operates a multi-asset digital landscape spanning 80 assets, including Six Flags, Aquarabia, Qiddiya City, corporate sites, cinemas, real estate, golf, and sports venues. The assets use separate vendor-built platforms, while a small internal engineering team manages limited infrastructure and SRE capacity. The immediate need is centralized feature flagging for asset-specific releases, seasonal activation, safer deployments, and control without waiting for vendor releases; future plans include A/B experimentation across back-end, web, mobile, and other tools. GrowthBook demonstrated SDK-based flags, flexible targeting, multiple value types, master switches, cached values, and warehouse-based metrics. Qiddiya requires Saudi data residency, and because GrowthBook stated it has no Saudi-based SaaS data centre, self-hosting may be necessary. Enterprise reliability includes a 99.9% uptime guarantee and 24/7 support, while Dynatrace and OpenTelemetry integration requires clarification. Pricing, deployment, SLA, data architecture, and compliance materials are the next priorities before the central e-commerce programme begins, expected around January or February.\n\n## Keywords\nFeature flagging, A/B experimentation, Multi-asset platforms, Data residency, SaaS deployment, CI/CD integration\n\n## Action Items\n**James Shannon**\nSend GrowthBook presentation slides (33:50)\nProvide Enterprise service-level commitments (45:17)\nShare SaaS hosting options (46:30)\nProvide pricing and commercial options (47:36)\nArrange follow-up discussion (47:36)\n\n**Sinan Al Shishani**\nObtain cybersecurity and data requirements sheets (46:59)\nShare cybersecurity and data requirements (46:59)\nConfirm wider Qiddiya team availability (48:15)\nInvite Sammy to follow-up discussion (48:36)\nCheck Data Office representative participation (48:50)",
+      "organizer": "james.shannon@growthbook.io",
+      "participants": 6,
       "summary_quality": "good"
     }
   ]

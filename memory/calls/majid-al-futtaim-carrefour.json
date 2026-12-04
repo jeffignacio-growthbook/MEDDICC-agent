@@ -1,7 +1,7 @@
 {
   "company": "Majid Al Futtaim/Carrefour",
   "slug": "majid-al-futtaim-carrefour",
-  "last_etl_date": "2026-11-26T09:01:12.532717",
+  "last_etl_date": "2026-12-04T01:35:56.643322",
   "calls": [
     {
       "id": "01M7SQJJ9T86WKNT96W040QAJF",
@@ -22,6 +22,17 @@
       "duration_minutes": 29.3799991607666,
       "summary": "# Majid Al Futtaim/Carrefour & GrowthBook\nDate: 2026-11-25 | Duration: 29.3799991607666m\n\n## Summary\nGrowthBook positioned Enterprise as an experimentation platform offering broader testing, engineering, security, training, and ROI capabilities beyond the free version. Proposed benefits included a visual editor for no-code web experiments, statistical methods for faster decisions with less traffic, sticky bucketing, monitored rollouts, automatic rollback, SSO, SLAs, audit trails, approval flows, and holdouts for measuring impact. The standard €100,000 annual license was discounted to €70,000 with five seats included, subject to near-term signing, while the customer considered mid-January more realistic because of UAE holidays, leadership availability, and a procurement process that could take about one month. The proposed managed CRO program included 36 annual tests—30 app and 6 web—for €17,000 monthly, with research, development, QA, publishing, and post-test analysis. Engineer and agency access requirements remained unresolved. The customer requested case studies and references before leadership review, and a December 9 follow-up was scheduled.\n\n## Keywords\nGrowthBook Enterprise, CRO agency, A/B testing, Safe rollouts, Procurement process, Experimentation ROI\n\n## Action Items\n**Sakshi**\nConfirm engineer access count (21:33)\nPresent Enterprise proposal (26:16)\n\n**Tom Kassis**\nConfirm engineer access count (21:48)\nPresent Enterprise proposal (26:16)\nShare purchase decision (26:46)\n\n**James Shannon**\nSend case-study deck (25:26)\nArrange follow-up meeting (27:15)",
       "organizer": "james.shannon@growthbook.io",
+      "participants": 5,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M8RDKFZ27FMKT7NQBE2YBHRC",
+      "source": "fireflies",
+      "title": "Majid Al Futtaim/Carrefour & GrowthBook Technical Discussion",
+      "date": "2026-12-03",
+      "duration_minutes": 35.75,
+      "summary": "# Majid Al Futtaim/Carrefour & GrowthBook Technical Discussion\nDate: 2026-12-03 | Duration: 35.75m\n\n## Summary\nEnterprise governance was discussed through role separation, admin access, project visibility, PM and engineering roles, security use cases, and support for scaled experimentation. SDK evaluation remains focused on CDN response caching and frontend evaluation, with similar enterprise behavior. Fact-table queries, configurable experiment intervals, and avoiding all-time warehouse queries may reduce data costs; James cited approximately 80%, while Fabric cost comparison remains unresolved. Self-hosting is preferred, and migration requires an updated package and new license key, with releases every two months and enterprise support access. Feature management concerns include more than 200 client-side flags and larger payloads across more than 12 countries. SDK attributes support segmentation, while MCP enables experiment and flag creation through LLM workflows. BigQuery metrics support guardrails, automatic switching, notifications, and progressive rollouts beginning at 1%. Strapi lacks native integration, and commercial review, Fabric evaluation, and implementation guidance remain open.\n\n## Keywords\nGrowthBook Enterprise, BigQuery cost optimisation, Feature flags, Monitored rollouts, MCP integrations, Segmentation and personalisation\n\n## Action Items\n##### **James Shannon**\n\n- Provide pricing information (11:20)\n- Send CMS guide (32:47)\n- Arrange follow-up check-in (34:17)\n\n##### **Rémy Marin**\n\n- Review SDK payload configuration (17:22)\n\n##### **Abhishek Nalwaya**\n\n- Review Enterprise feature set (20:40)\n\n##### **Sakshi**\n\n- Review agency proposals (31:12)",
+      "organizer": "remy@growthbook.io",
       "participants": 5,
       "summary_quality": "good"
     }

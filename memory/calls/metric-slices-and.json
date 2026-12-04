@@ -1,0 +1,18 @@
+{
+  "company": "Metric Slices and",
+  "slug": "metric-slices-and",
+  "last_etl_date": "2026-12-04T01:35:56.643939",
+  "calls": [
+    {
+      "id": "01M8WMZ5NCCTN1F718K5ND9BM1",
+      "source": "fireflies",
+      "title": "Metric Slices and Filtering Design",
+      "date": "2026-12-03",
+      "duration_minutes": 10.59000015258789,
+      "summary": "# Metric Slices and Filtering Design\nDate: 2026-12-03 | Duration: 10.59000015258789m\n\n## Summary\nThe discussion established that metrics contain parent variations, dimensions are nested beneath those variations, and slices roll up metrics. The current treatment of slices was approved. Overall metrics remain visible initially, while filtering hides irrelevant metrics within filtered slices and hides the overall result during filtering. When multiple filters are applied, the ordering prioritizes the selected slices. The column-based design was confirmed, with slices visually nested under their parent metrics, although complex combinations may reduce readability. A slice-dimension example remains pending. Gabe is exploring slice dimensions and will share the frame when ready, while other frames still need column alignment. Column-level filters are considered a lower-priority follow-up.\n\n## Keywords\nMetric hierarchy, Browser dimensions, Slice filtering, Column treatment, Nested metrics, Product design review\n\n## Action Items\n**Gabe Melean**\n\n- Update relevant frame (02:00)\n- Align remaining frames (04:38)\n- Create slice-dimension example (07:44)\n- Explore improved slice treatment (08:04)\n- Implement column-level filters (08:44)\n- Update design frame (09:00)",
+      "organizer": "gabe@growthbook.io",
+      "participants": 1,
+      "summary_quality": "good"
+    }
+  ]
+}
