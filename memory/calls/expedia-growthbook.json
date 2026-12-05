@@ -1,0 +1,18 @@
+{
+  "company": "Expedia + GrowthBook",
+  "slug": "expedia-growthbook",
+  "last_etl_date": "2026-12-05T08:37:40.036677",
+  "calls": [
+    {
+      "id": "01M89WPFXG4242Y4JGSTSP4MX7",
+      "source": "fireflies",
+      "title": "Expedia + GrowthBook: Overview + Demo (Science and Engineering)",
+      "date": "2026-12-04",
+      "duration_minutes": 64.11000061035156,
+      "summary": "# Expedia + GrowthBook: Overview + Demo (Science and Engineering)\nDate: 2026-12-04 | Duration: 64.11000061035156m\n\n## Summary\nGrowthBook was preferred after a three-phase evaluation involving replication of a mock experiment, although production MVP status was not confirmed. The review covered self-hosted deployment, warehouse-native data storage, feature flags, experimentation, product analytics, metrics governance, APIs, AI workflows, Bayesian and Frequentist analysis, CUPED, sequential testing, power analysis, diagnostic checks, segmentation, and bandit methods. Expedia’s existing metrics platform should remain the system of record, with synchronization through a semantic layer, YAML definitions, helper scripts, or APIs. Exposure data can flow through Expedia’s existing pipeline using SDK callbacks or through GrowthBook’s event forwarding. Open questions include low-traffic experiment design, ambiguous customer identity, attribution quality, and metric duplication. Follow-up actions include statistical guidance, data-science consultation, Kafka and assignment-table integration documentation, and a semantic-layer example. A broader product analytics session is planned for January, and another session was referenced for the 9th.\n\n## Keywords\nWarehouse-native experimentation, Feature flags, Product analytics, Metric governance, Bayesian and frequentist analysis, AI-assisted experiment insights\n\n## Action Items\n**Logan Bates**\n- Send documentation explaining naive power analysis (37:50)\n- Provide exposure data integration details (01:00:29)\n- Send metrics platform synchronization example (01:00:29)",
+      "organizer": "scott.keller@growthbook.io",
+      "participants": 16,
+      "summary_quality": "good"
+    }
+  ]
+}

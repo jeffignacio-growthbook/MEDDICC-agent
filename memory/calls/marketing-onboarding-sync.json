@@ -1,0 +1,18 @@
+{
+  "company": "Marketing Onboarding Sync",
+  "slug": "marketing-onboarding-sync",
+  "last_etl_date": "2026-12-05T08:37:40.030821",
+  "calls": [
+    {
+      "id": "01M8W83P53PR8A7E4H1BFQBJ8N",
+      "source": "fireflies",
+      "title": "Marketing Onboarding Sync",
+      "date": "2026-12-04",
+      "duration_minutes": 29.209999084472656,
+      "summary": "# Marketing Onboarding Sync\nDate: 2026-12-04 | Duration: 29.209999084472656m\n\n## Summary\nThe discussion identified the need to map the full onboarding journey, including engineering work, routing differences, role-based setup paths, and unclear drop-offs. Three interviews were completed and a fourth was scheduled, but broader product understanding remains limited; one user missed experimentation and followed a manual setup path, prompting consideration of education before setup. Analytics work should validate existing data, review event coverage, locate funnel drop-offs, and create one onboarding funnel with optional steps. Product adoption should first target free users, particularly managed warehouse setup, before Pro conversion. A 15-minute aha moment was proposed around connecting a data source, surfacing a suggested prompt, and delivering immediate dashboard value. In-app education, targeted banners, and value materials were favored over relying on email. Engineering-owned experiments were preferred, with marketing supplying ideas. A working group involving Jeremy and Guy, with Alyssa as an optional participant, was proposed, followed by an adoption presentation using user feedback and existing data to select one goal.\n\n## Keywords\nOnboarding funnel, Product adoption, Event instrumentation, Feature flags, Product analytics, Managed warehouse\n\n## Action Items\n**Emmy Sharp**\nShare onboarding documentation (01:09)\nValidate onboarding event data (07:46)\nContact Guy (28:20)\nSchedule coordination meeting (28:20)\nPrepare onboarding presentation (28:25)\n\n**Scott Bailey**\nFollow up with product-tour team (26:39)\nAdd Emmy to communication channel (27:23)\n\n**Scott Bailey**\nRequest onboarding instrumentation (13:35)",
+      "organizer": "emmy@growthbook.io",
+      "participants": 4,
+      "summary_quality": "good"
+    }
+  ]
+}

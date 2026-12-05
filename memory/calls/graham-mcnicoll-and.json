@@ -1,7 +1,7 @@
 {
   "company": "Graham McNicoll and",
   "slug": "graham-mcnicoll-and",
-  "last_etl_date": "2026-11-25T09:23:09.890223",
+  "last_etl_date": "2026-12-05T08:37:40.030084",
   "calls": [
     {
       "id": "01M82MKFQP2AZF2BDC9C7R3XQC",
@@ -10,6 +10,17 @@
       "date": "2026-11-24",
       "duration_minutes": 13.760000228881836,
       "summary": "# Graham McNicoll and Daphne Zuckerman + Owen Worchell\nDate: 2026-11-24 | Duration: 13.760000228881836m\n\n## Summary\nThe discussion addressed several communications and logistics issues. Repeated closing announcements used nearly identical email language, so variation was needed; Daphne had added a team quote to a recent announcement, and an investment-team list was available for distribution support. Daphne also had Sheamus proofread an announcement three times, reflecting pressure around closing communications. A date discrepancy required clarification because the email referenced the 25th while an earlier understanding may have indicated another date; Daphne and Owen planned to verify the timing. Daphne expected to go offline the next day, while Owen hoped to disconnect after his final call, though neither timing was fixed. Owen also needed to adjust Teams audio, determine how to disable notifications, and purchase a replacement or additional charger. Separately, Owen described Michigan’s newly hired athletic director as being fired before starting and said Michigan owed that person $17 million. He also noted a 9% decline in Nvidia stock.\n\n## Keywords\nFriendsgiving, Closing announcements, Microsoft Teams notifications, Computer charger, Michigan athletics, Nvidia\n\n## Action Items\n**Owen Worchell**\nPurchase computer charger (11:14)\nDisable Microsoft Teams notifications (11:44)",
+      "organizer": "graham@growthbook.io",
+      "participants": 3,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M8WCJJMCQQX4E1XP1BHCX2DV",
+      "source": "fireflies",
+      "title": "Graham McNicoll and Daphne Zuckerman + Owen Worchell",
+      "date": "2026-12-04",
+      "duration_minutes": 36.529998779296875,
+      "summary": "# Graham McNicoll and Daphne Zuckerman + Owen Worchell\nDate: 2026-12-04 | Duration: 36.529998779296875m\n\n## Summary\nGrowthBook described its evolution from an experimentation platform into a broader product covering experimentation, feature flags, product analytics, and session replay. Open-sourced in 2021 and initially driven entirely by product-led growth, it now serves about 4,500 companies weekly, including Anthropic, Dropbox, Discord, Wikipedia, Sony, and others. Engineering is the primary buyer, while self-hosting and warehouse-native analysis support security, scalability, and customer data control. Enterprise performance was described as strong, with average ACV of approximately $65,000–$70,000, roughly 90% gross margins, enterprise retention described as effectively 100%, and historical NRR of approximately 150%–160%. GrowthBook is targeting revenue growth from 7 to 19, with 40 as a baseline and 50 as a stretch target for the next phase. European expansion, marketing investment, AI observability, expanded analytics, autonomous experimentation, and synthetic users are key priorities. The company is profitable or approaching profitability but may raise financing to accelerate marketing and growth.\n\n## Keywords\nGrowthBook, Experimentation platform, Feature flags, Warehouse-native analytics, AI-native product development, Venture fundraising\n\n## Action Items\n**Owen Worchell**\nFollow up with Graham McNicoll (36:09)\nCoordinate fundraising discussion (36:09)\nReview updated quarterly numbers (36:09)",
       "organizer": "graham@growthbook.io",
       "participants": 3,
       "summary_quality": "good"

@@ -1,7 +1,7 @@
 {
   "company": "Engineering Team Sync",
   "slug": "engineering-team-sync",
-  "last_etl_date": "2026-11-21T07:50:19.799981",
+  "last_etl_date": "2026-12-05T08:37:40.031473",
   "calls": [
     {
       "id": "01KGT5917ZP7J7SSP08X1N1ZW3",
@@ -248,6 +248,17 @@
       "summary": "# Engineering Team Sync\nDate: 2026-11-20 | Duration: 1m\n\n## Summary\nNo summary available",
       "organizer": "johnny@growthbook.io",
       "participants": 28,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M8E9D7HW0QWJQWNVTX7SBSDJ",
+      "source": "fireflies",
+      "title": "Engineering Team Sync",
+      "date": "2026-12-04",
+      "duration_minutes": 61.79999923706055,
+      "summary": "# Engineering Team Sync\nDate: 2026-12-04 | Duration: 61.79999923706055m\n\n## Summary\nThe discussion covered extending the current review-bot evaluation for another week, reducing review noise, preserving line-level comments, and reporting the latest reviewed commit to avoid stale findings. Security work is progressing: P0 findings are completed or in progress, more than half of P1 findings are addressed, and pen-test P1 findings must be resolved within 60 days, while encryption risks remain uncertain. Engineering hiring will resume with one platform hire and mainly generalist engineers; interview design may combine fundamentals, AI-assisted building, system design, and product judgment. Experiment-based populations can support order and event analysis, saved groups, session replay filtering, and power calculations, though phase and exposure semantics need refinement. A reusable DAG system now coordinates dependent jobs, retries, failures, cleanup, and a 48-minute lifetime cap, with possible applications including multi-publish, dashboards, SDK payloads, CDN invalidation, and webhooks. Legacy self-hosted Mongo compatibility remains a blocker.\n\n## Keywords\nReview automation, Security remediation, Engineering hiring, AI-assisted interviews, Experiment populations, DAG job orchestration\n\n## Action Items\n**Jeremy Dorn**\nReassess review-bot setup (03:20)\nReview security findings (10:48)\nDefine engineering interview process (33:24)\nSource engineering candidates (35:06)\nSchedule DAG implementation review (01:00:21)\n\n**Gabe Melean**\nDraft product-sense interview criteria (33:09)\n\n**Michael Knowlton**\nContinue populations support development (37:16)\n\n**Alli**\nBuild saved-group support (40:13)\n\n**Luke Sonnet**\nClean up DAG action mappings (54:52)\n\n**Adriel Vieira**\nCoordinate DAG infrastructure reuse (57:31)\n\n**Bryce Fitzsimons**\nAdapt multi-publish workflow to DAG infrastructure (57:39)",
+      "organizer": "michael@growthbook.io",
+      "participants": 29,
       "summary_quality": "good"
     }
   ]

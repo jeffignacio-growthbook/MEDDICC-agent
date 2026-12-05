@@ -1,0 +1,18 @@
+{
+  "company": "Dashboard Builder Alignment",
+  "slug": "dashboard-builder-alignment",
+  "last_etl_date": "2026-12-05T08:37:40.029815",
+  "calls": [
+    {
+      "id": "01M91HA6EEWRDZEB2CTMVWM1KD",
+      "source": "fireflies",
+      "title": "Dashboard Builder Alignment and Release Planning",
+      "date": "2026-12-04",
+      "duration_minutes": 35.0099983215332,
+      "summary": "# Dashboard Builder Alignment and Release Planning\nDate: 2026-12-04 | Duration: 35.0099983215332m\n\n## Summary\nThe discussion covered Dashboard Builder’s visual layout, interaction design, AI integration, and release planning. Separate metric charts are now the default, while manual resizing and editing remain available when AI-generated layouts are unsuitable. Mosaic layouts work better on large displays but can squeeze charts on laptops. The latest-response highlight line may be removed, debugging panels should overlay content, and AI references can navigate users to relevant dashboard sections. Metric Explorer should support side-by-side AI assistance, while broad dashboard-generation prompts currently load extensive workspace data and three free-account runs exhausted the available allowance. Suggestions also need quality control. Dashboard Builder is not ready for public release; Nhat planned to merge changes and continue review, with feature flags available for controlled access. Explore, Funnels, Users, Journeys, and SQL Explorer need aligned AI-assisted experiences, and Funnel should follow the same AI-driven building model.\n\n## Keywords\nDashboard builder, AI assistant, Token optimization, Manual chart editing, Metric visualization, Explore experience\n\n## Action Items\n**Nhat Ho**\n\n- Reduce dashboard spacing and padding (06:11)\n- Reduce dashboard generation token consumption (08:36)\n- Restore chart editing controls (10:23)\n- Remove redundant response indicator (15:51)\n- Synchronize dashboard design (19:04)\n- Improve suggested prompts (21:32)\n- Merge dashboard changes (33:46)\n- Support AI-assisted Explore workflow (33:54)\n- Align Funnel with AI dashboard building (34:04)\n\n**Johnny Martinez**\n\n- Buy Mexico ticket (31:36)\n- Design AI assistant experience (34:14)",
+      "organizer": "johnny@growthbook.io",
+      "participants": 1,
+      "summary_quality": "good"
+    }
+  ]
+}

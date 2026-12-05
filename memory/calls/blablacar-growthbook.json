@@ -1,7 +1,7 @@
 {
   "company": "BlaBlaCar & GrowthBook",
   "slug": "blablacar-growthbook",
-  "last_etl_date": "2026-09-16T06:18:47.914208",
+  "last_etl_date": "2026-12-05T08:37:40.036381",
   "calls": [
     {
       "id": "01M05TK8MEMKSQCJEH81W9XK08",
@@ -28,6 +28,17 @@
       "summary": "# BlaBlaCar & GrowthBook Check in\nDate: 2026-09-15 | Duration: 27.399999618530273m\n\n## Summary\nGrowth Book and the client agreed to pursue a 30-day POC comparing Growth Book with a competitor. Growth Book proposed starting at the current 75k license price and revisiting pricing after the trial, with no formal contract initially. Data and product teams will test real experimentation use cases in pre-production or production, supported by a kickoff demo, tailored training, Slack assistance, and strategy calls. The evaluation will focus on metrics setup, experiment management, ease of use, and reliability. Budget remains a major concern because the competitor offered 30k, while Growth Book offered 75k. Adrien Loison must confirm the approach with his boss and finance teams and coordinate overloaded PMs and data analysts. The goal is to finalize an agreement by the end of October. Growth Book will prioritize linking related experiments rather than combining them, helping preserve unbiased results. Rémy Marin will provide local European technical support, while regular syncs and transparent communication will maintain momentum.\n\n## Keywords\nproof of concept, pilot teams, pricing negotiation, experiment linkage, product demo, bandwidth constraints\n\n## Action Items\n\n**Adrien Loison**\nConfirm internal buy-in and finance approval for entering the POC at the proposed pricing and without a contract before the start (12:16)\nSynchronize with product, data, and engineering teams to plan the experiment schedule and ensure pilot team availability for the 30-day POC (17:35)\nCoordinate and confirm participation for a combined demo and kickoff session with relevant stakeholders, providing availability and syncing calendars (19:15)\nAim to finalize agreement and have terms in place by the end of October while managing internal bandwidth challenges (22:48)\n\n**Rémy Marin**\nServe as primary point of contact for execution of the POC and ongoing communications (02:16)\nShare availability for a brief catch-up meeting next week to sync on demo and POC progress (24:22)\nSupport product and experimentation setup and provide troubleshooting and guidance during the POC phase (13:25)\n\n**James Shannon**\nFacilitate setup of the POC without contract, providing enterprise product access and full support (12:00)\nSchedule and conduct combined demo/kickoff meeting for product, data, and engineering teams per Adrien’s coordination (18:58)\nMaintain communication via Slack for quick troubleshooting and collaboration during the POC (23:21)\nRevisit pricing negotiation post-POC based on achieved value and results (12:00)\n",
       "organizer": "james.shannon@growthbook.io",
       "participants": 4,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M8VQ5YNHXPKMM0SVZ1PHBY3M",
+      "source": "fireflies",
+      "title": "BlaBlaCar & GrowthBook Onboarding Kickoff",
+      "date": "2026-12-04",
+      "duration_minutes": 26.1200008392334,
+      "summary": "# BlaBlaCar & GrowthBook Onboarding Kickoff\nDate: 2026-12-04 | Duration: 26.1200008392334m\n\n## Summary\nThe discussion aligned customer expectations with the onboarding plan and confirmed that experimentation training should be the primary focus. The session will cover feature flags, experiment creation, execution, and analysis, with developers, data teams, and experiment users attending. Integration training on SDK implementation, warehouse connectivity, queries, GrowthBook setup, and access controls may be skipped because an existing POC and prior A/B testing experience provide a foundation, although gaps may remain. Advanced topics such as bandits, interleaving, and contextual bandits will be deferred until practical questions arise. The audience includes approximately 150 developers and potentially 200 people overall, so two duplicate English-language sessions are planned to keep attendance below Google Meet’s estimated 100-person capacity. Data setup knowledge will be transferred internally, while the Visual Editor will be mentioned and may receive follow-up support after a product-manager POC.\n\n## Keywords\nGrowthBook onboarding, Experimentation training, Feature flags, A/B testing, Data warehouse integration, Visual Editor\n\n## Action Items\n**Chris Sanders**\n- Include GrowthBook Visual Editor overview (24:27)\n- Send calendar links (25:13)\n\n**Adrien LOISON**\n- Coordinate training sessions (16:55)\n- Ask setup owner for internal explanation (23:09)\n- Evaluate product manager onboarding (24:46)",
+      "organizer": "chris@growthbook.io",
+      "participants": 2,
       "summary_quality": "good"
     }
   ]

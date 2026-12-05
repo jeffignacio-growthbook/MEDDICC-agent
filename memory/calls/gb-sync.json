@@ -1,7 +1,7 @@
 {
   "company": "GB sync",
   "slug": "gb-sync",
-  "last_etl_date": "2026-11-21T07:50:19.801613",
+  "last_etl_date": "2026-12-05T08:37:40.042328",
   "calls": [
     {
       "id": "01M7SWJR9VCX10VDYAD05FCM7A",
@@ -12,6 +12,17 @@
       "summary": "# GB sync\nDate: 2026-11-20 | Duration: 36.349998474121094m\n\n## Summary\nThe team agreed to retain weekly meetings, add attendees as needed, and bring Luke or another engineer into future calls to reduce technical back-and-forth. Cross-team alignment remains difficult because three or four teams have competing priorities during a peak workload period. Data plans include reconciling the existing Adobe pipeline with a direct Tealium-Snowflake path before switching, while verifying the established S3-to-Snowflake flow and Athena integration. Shaaz will share the architecture, and Rémy will correct the pipeline diagram. Checkout instrumentation is paused for this week and next week because the front-end team is unavailable; offline testing can use historical experiments and GrowthBook results. DPO guidance is still needed on consent and whether experiment-only data can use an essential-cookie treatment. Non-production work will begin in the acceptance environment after the front-end team returns, with launch timing uncertain around the last order day near December 15, the holidays, or early January. The team also discussed a low-risk AA test, flicker controls, experiment dimensions, fact-table joins, and unresolved order-versus-line-item data grain.\n\n## Keywords\nGrowthBook, Tealium, Adobe Analytics, Snowflake, Experiment instrumentation, Consent management\n\n## Action Items\n**Rémy Marin**\nVerify GrowthBook integration support (07:44)\nShare instrumentation HTML artefact (13:28)\nRework pipeline diagram (15:18)\nVerify fact-table joins (33:36)\nReview fact-table structure (34:17)\n\n**Shaaz Adiraja**\nConsult Data Protection Officer (13:28)\nConfirm Adobe–Tealium data flow (14:58)\nShare pipeline documents (18:13)\nBring engineer into discussions (18:52)\nCoordinate SDK integration teams (21:40)\nSummarise discussion and gather feedback (27:25)\nAdd Rémy as administrator (27:48)",
       "organizer": "remy@growthbook.io",
       "participants": 2,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M8EK6XDTJQ6RJ4367X0JWBQW",
+      "source": "fireflies",
+      "title": "GB sync",
+      "date": "2026-12-04",
+      "duration_minutes": 51.29999923706055,
+      "summary": "# GB sync\nDate: 2026-12-04 | Duration: 51.29999923706055m\n\n## Summary\nThe session focused on immediate execution and next-week priorities, with attendance limited to relevant contributors. Jacco had transitioned from conversion specialist to product analyst on December 1. The checkout AA test targets December 15, but consent remains unresolved because of DPO concerns about device access, exposure storage, analytics separation, and Fastly data sharing. Proposed options include local or session storage, cookies after consent, and exposure logging through a dedicated experimentation pipeline, pending DPO approval. Experiment data showed a 14.6% desktop decrease and nearly 14% mobile increase between tables because Adobe and internal device definitions differ. Exposure-table changes improved visitor, revenue, and RPV alignment, but approximately 20k orders remain missing. Funnel metrics require event fact tables using checkout events, timestamps, and user identifiers; planned steps are basket, details, review, and order complete. The pricing test awaits pilot scope and requires product price input in the SDK. Adam will create funnel tables, GDPR options will be summarized, and a wider consent review will precede the DPO session.\n\n## Keywords\nConsent management, A/A testing, GrowthBook, Revenue per visitor, Funnel metrics, Exposure data\n\n## Action Items\n**Shaaz Adiraja**\nSchedule GDPR session (10:46)\nProvide pilot scope (43:10)\nSummarize consent discussion (48:29)\n\n**Rémy Marin**\nVerify Fastly consent requests (12:16)\nExplain GDPR options (48:02)\n\n**Jacco Sijnesael**\nInvestigate device definitions (16:03)\nReview exposure-table changes (28:10)\nConfirm funnel requirements (40:22)\n\n**Adam Borlase**\nInvestigate missing orders (28:10)\nCreate funnel fact tables (45:59)",
+      "organizer": "remy@growthbook.io",
+      "participants": 5,
       "summary_quality": "good"
     }
   ]

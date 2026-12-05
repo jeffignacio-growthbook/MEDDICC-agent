@@ -1,0 +1,18 @@
+{
+  "company": "Preferences Center +",
+  "slug": "preferences-center",
+  "last_etl_date": "2026-12-05T08:37:40.030996",
+  "calls": [
+    {
+      "id": "01M8A6F4AJ9X497Y66RWYVY080",
+      "source": "fireflies",
+      "title": "Preferences Center +",
+      "date": "2026-12-04",
+      "duration_minutes": 26.84000015258789,
+      "summary": "# Preferences Center +\nDate: 2026-12-04 | Duration: 26.84000015258789m\n\n## Summary\nThe discussion covered proposed pricing-page usage triggers, including prompts for Pro users nearing limits, and the need to validate warehouse thresholds for Free and Pro plans. The team planned to compare users reaching 900,000 events with later conversions using HubSpot data, while treating deeper usage analysis as a lower priority than in-product work. G2 outreach targeting focused on users with five experiments, ten features, and recent activity, while broad Enterprise outreach would be avoided and sales would contact preferred accounts. General outreach would offer $50 gift cards, with Enterprise incentives potentially reaching $100. The preference center needs clear descriptions for newsletter, product updates, onboarding, and events, plus selective subscriptions rather than a complete unsubscribe. Safeguards must preserve marketing-contact status, honor opt-outs, and prevent unwanted nurture emails. HubSpot work remains blocked by licensing-field uncertainty, unexpected empty-record behavior, deprecated properties, lowercase upload values, and the need to document active fields.\n\n## Keywords\nG2 review outreach, HubSpot segmentation, Preference centre, Email subscriptions, Usage-based upgrade signals, Licensing properties\n\n## Action Items\n**Lyndsie Berens**\nAnalyse pricing-page data (01:36)\nRefine G2 targeting strategies (14:26)\nStart enterprise outreach discussion (17:58)\nCreate email inventory page (22:14)\nReview email types with Sean (23:05)\nAdd HubSpot cleanup backlog (26:14)\n\n**Jacqueline Thomson**\nSave configured G2 segment (10:49)\nAsk Sean about licensing property (25:04)\n\n**Emmy Sharp**\nSet up newsletter segment (23:14)",
+      "organizer": "emmy@growthbook.io",
+      "participants": 3,
+      "summary_quality": "good"
+    }
+  ]
+}

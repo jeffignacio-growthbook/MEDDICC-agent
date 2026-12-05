@@ -1,0 +1,18 @@
+{
+  "company": "Nhat, MK &",
+  "slug": "nhat-mk",
+  "last_etl_date": "2026-12-05T08:37:40.032232",
+  "calls": [
+    {
+      "id": "01M91425D1HRRHR0W90600SCMC",
+      "source": "fireflies",
+      "title": "Nhat, MK & JMJ",
+      "date": "2026-12-04",
+      "duration_minutes": 24,
+      "summary": "# Nhat, MK & JMJ\nDate: 2026-12-04 | Duration: 24m\n\n## Summary\nThe team agreed to remove generic dashboard suggestions before the demo because organization context and metrics may not make them actionable, while company-profile-driven recommendations remain future work. The dashboard assistant will stay separate from the global assistant, retain its own dashboard-specific chat context, and be renamed “AI Dashboard Builder.” For the demo, the team will use a simpler AI-building flow and avoid complex reconciliation between manual and AI edits; versioning, configuration ownership, and hybrid editing will be revisited later. The group also identified usability concerns around the Ask flow, including users not recognizing when they enter chat mode or assuming an empty dashboard indicates a problem. A full-screen chat experience or clearer transition was preferred for questions, with implementation planned before the demo if feasible. Feedback on assistant separation and usability will be collected during the demo.\n\n## Keywords\nAI dashboard builder, Dashboard empty state, AI assistant scope, Manual and AI editing, HubSpot personalisation, Ask and Edit modes\n\n## Action Items\n**Michael Knowlton**\nInvestigate HubSpot data access (17:17)\n\n**Nhat Ho**\nRemove generic suggestion UI (20:26)\nKeep AI assistant entry point (20:40)\nRename dashboard assistant (20:40)\nDefine manual and AI change tracking (20:40)\nImplement revised Ask flow (23:35)",
+      "organizer": "johnny@growthbook.io",
+      "participants": 3,
+      "summary_quality": "good"
+    }
+  ]
+}

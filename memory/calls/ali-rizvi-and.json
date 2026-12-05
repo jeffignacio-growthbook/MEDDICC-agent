@@ -1,7 +1,7 @@
 {
   "company": "Ali Rizvi and",
   "slug": "ali-rizvi-and",
-  "last_etl_date": "2026-11-20T07:53:33.042960",
+  "last_etl_date": "2026-12-05T08:37:40.029227",
   "calls": [
     {
       "id": "01M3SW330M7YBDPSGY6MRYJ7WY",
@@ -45,6 +45,17 @@
       "summary": "# Ali Rizvi and Brent Holloway\nDate: 2026-11-20 | Duration: 33.18000030517578m\n\n## Summary\nThe discussion reviewed the go-to-market financial model, revenue outlook, hiring requirements, quota economics, pipeline coverage, segmentation, and the Massive analytics platform. The current-year exit forecast was $16.8 million, with Brent Holloway expecting closer to $18 million, while next year was modeled at $33 million. Anthropic showed $0 in the Q4 forecast as of the 15th, but Carrie’s opportunity could contribute approximately $3.4 million in the quarter. The hiring plan targeted two AEs before January 31 and six more during February–April, while management, BDR, and SE capacity remained important constraints. Quota was set at $1.2 million against approximately $300,000 OTE, but 85% average attainment could create a coverage shortfall. Pipeline was modeled as 30% AE-sourced, 20% BDR outbound, 40% marketing-sourced, and 10% other. Companies with 1,000–10,000 employees were identified as the strongest efficiency segment, and ASPs had increased toward $40,000–$60,000. Massive supports segmentation and efficiency analysis, but apparent double counting between new-logo and expansion revenue requires investigation.\n\n## Keywords\nGo-to-market modelling, Sales capacity planning, AE quota and attainment, Pipeline allocation, EMEA expansion, Cash-flow forecasting\n\n## Action Items\n**Ali Rizvi**\nCombine go-to-market model with financial model (05:12)\nAdd hiring sensitivities to financial model (22:55)\nReview Massive platform (31:26)\nSend follow-up questions (31:26)\n\n**Brent Holloway**\nInvestigate analytics inconsistency (22:04)\nProvide Massive platform access (29:36)",
       "organizer": "ryan.mcgurk@growthbook.io",
       "participants": 3,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M8WSHRQZ2GPF6BCYRTB7TG21",
+      "source": "fireflies",
+      "title": "Ali Rizvi and Ashley Stirrup",
+      "date": "2026-12-05",
+      "duration_minutes": 35.0099983215332,
+      "summary": "# Ali Rizvi and Ashley Stirrup\nDate: 2026-12-05 | Duration: 35.0099983215332m\n\n## Summary\nThe discussion focused on completing the Fiscal 2028 departmental financial model, with separate Sales, Marketing, G&A, and other department sheets using historical spend through September and October updates. Department owners must validate allocations, remove one-time or unnecessary contractor costs, and forecast spending based on growth plans. Rippling employee and contractor detail remains a key blocker for explaining departmental costs. The primary planning case assumes doubling next fiscal year, while a second case preserves 24 months of cash at year-end. Ashley referenced a possible need for 19 account executives, plus additional sales managers, BDRs, and sales engineers. Marketing spending is expected to follow go-to-market and sales-headcount assumptions, while customer success capacity and ownership remain unclear. Leadership cadence and customer health reviews were described as immature. Ali will distribute materials, confirm access, model growth and cash scenarios, and contact Ryan before Monday’s meeting.\n\n## Keywords\nFinancial modelling, Fiscal 2028 planning, Cash runway, ARR growth, Headcount planning, Rippling reconciliation\n\n## Action Items\n**Ali Rizvi**\nSend confidentiality provision and agreement language to Ashley (04:08)\nDistribute planning materials (05:20)\nWalk participants through department worksheets (06:18)\nSend Marketing worksheet to Ashley (22:14)\nCreate baseline financial model (22:44)\nBuild doubling and 24-month runway scenarios (33:01)\nContact Ryan about model (33:39)\n\n**Ashley Stirrup**\nReview Marketing worksheet (22:39)",
+      "organizer": "ashley@growthbook.io",
+      "participants": 2,
       "summary_quality": "good"
     }
   ]

@@ -1,7 +1,7 @@
 {
   "company": "Demo Call with",
   "slug": "demo-call-with",
-  "last_etl_date": "2026-12-04T01:35:56.640127",
+  "last_etl_date": "2026-12-05T08:37:40.039189",
   "calls": [
     {
       "id": "01KVQXF41EXDVS8JGZYMQR0H74",
@@ -1423,6 +1423,17 @@
       "summary": "# Demo Call with Sinan Al Shishani from Qiddiya | القدية\nDate: 2026-12-03 | Duration: 60.5099983215332m\n\n## Summary\nQiddiya operates a multi-asset digital landscape spanning 80 assets, including Six Flags, Aquarabia, Qiddiya City, corporate sites, cinemas, real estate, golf, and sports venues. The assets use separate vendor-built platforms, while a small internal engineering team manages limited infrastructure and SRE capacity. The immediate need is centralized feature flagging for asset-specific releases, seasonal activation, safer deployments, and control without waiting for vendor releases; future plans include A/B experimentation across back-end, web, mobile, and other tools. GrowthBook demonstrated SDK-based flags, flexible targeting, multiple value types, master switches, cached values, and warehouse-based metrics. Qiddiya requires Saudi data residency, and because GrowthBook stated it has no Saudi-based SaaS data centre, self-hosting may be necessary. Enterprise reliability includes a 99.9% uptime guarantee and 24/7 support, while Dynatrace and OpenTelemetry integration requires clarification. Pricing, deployment, SLA, data architecture, and compliance materials are the next priorities before the central e-commerce programme begins, expected around January or February.\n\n## Keywords\nFeature flagging, A/B experimentation, Multi-asset platforms, Data residency, SaaS deployment, CI/CD integration\n\n## Action Items\n**James Shannon**\nSend GrowthBook presentation slides (33:50)\nProvide Enterprise service-level commitments (45:17)\nShare SaaS hosting options (46:30)\nProvide pricing and commercial options (47:36)\nArrange follow-up discussion (47:36)\n\n**Sinan Al Shishani**\nObtain cybersecurity and data requirements sheets (46:59)\nShare cybersecurity and data requirements (46:59)\nConfirm wider Qiddiya team availability (48:15)\nInvite Sammy to follow-up discussion (48:36)\nCheck Data Office representative participation (48:50)",
       "organizer": "james.shannon@growthbook.io",
       "participants": 6,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M8XXH0VAEYCHE7QCQWKJC82J",
+      "source": "fireflies",
+      "title": "Demo Call with Ronan Boylan from The Irish Times",
+      "date": "2026-12-04",
+      "duration_minutes": 37.959999084472656,
+      "summary": "# Demo Call with Ronan Boylan from The Irish Times\nDate: 2026-12-04 | Duration: 37.959999084472656m\n\n## Summary\nIrish Times has established a product operating model with three squads, but experimentation and analytics remain fragmented across Google Analytics, Chartbeat, and other systems. The team is considering Snowflake as a lower-cost foundation for self-service analytics and experimentation, with an initial test comparing two article experiences and splitting users 50/50. Success would focus on engagement, especially frequency, volume, and recency, rather than conversion. Because the CMS controls editorial layouts and content, engineers would use feature flags while product teams manage audiences, metrics, rollouts, and cohort tracking. GrowthBook could support experiments, feature flags, and product analytics after SDK and Snowflake metric setup. Enterprise pricing was described as $75,000 annually plus $750 per seat, while Pro was estimated at about $20,000 annually for 30 users. Irish Times preferred an eight-week pilot, beginning with instrumentation and a narrowly scoped use case and metric. The immediate direction was to start with the free or self-service version and revisit a supported pilot after technical setup.\n\n## Keywords\nExperimentation, Self-service analytics, Snowflake, Feature flags, Engagement metrics, Product analytics\n\n## Action Items\n**Ronan Boylan**\nConfirm product-team user count (06:13)\nReview strategic product initiatives (24:46)\nImplement GrowthBook SDK (28:45)\nConnect Snowflake data (28:45)\nReconnect with GrowthBook (35:01)\n\n**James Shannon**\nSend GrowthBook use-case references (36:20)",
+      "organizer": "james.shannon@growthbook.io",
+      "participants": 2,
       "summary_quality": "good"
     }
   ]

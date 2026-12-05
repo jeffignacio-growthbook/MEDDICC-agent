@@ -1,7 +1,7 @@
 {
   "company": "Product Analytics |",
   "slug": "product-analytics",
-  "last_etl_date": "2026-12-04T01:35:56.635538",
+  "last_etl_date": "2026-12-05T08:37:40.034539",
   "calls": [
     {
       "id": "01KGMVVVST5VWF9HEYV5ZPW8E8",
@@ -824,6 +824,17 @@
       "date": "2026-12-03",
       "duration_minutes": 1,
       "summary": "# Product Analytics | Squad Standup\nDate: 2026-12-03 | Duration: 1m\n\n## Summary\nNo summary available",
+      "organizer": "johnny@growthbook.io",
+      "participants": 6,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M912A8DKVSR1SN3GHHWTJ6NG",
+      "source": "fireflies",
+      "title": "Product Analytics | Squad Standup",
+      "date": "2026-12-04",
+      "duration_minutes": 1,
+      "summary": "# Product Analytics | Squad Standup\nDate: 2026-12-04 | Duration: 1m\n\n## Summary\nNo summary available",
       "organizer": "johnny@growthbook.io",
       "participants": 6,
       "summary_quality": "good"

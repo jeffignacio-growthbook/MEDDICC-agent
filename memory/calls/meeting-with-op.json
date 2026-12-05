@@ -1,7 +1,7 @@
 {
   "company": "Meeting with Op",
   "slug": "meeting-with-op",
-  "last_etl_date": "2026-10-30T06:38:14.599726",
+  "last_etl_date": "2026-12-05T08:37:40.030472",
   "calls": [
     {
       "id": "01M1J1NB3404A45X6GNJGV0TE9",
@@ -56,6 +56,17 @@
       "summary": "# Meeting with Op Methods & GrowthBook\nDate: 2026-10-29 | Duration: 32.369998931884766m\n\n## Summary\nThe discussion focused on improving lead scoring, enrichment, sales routing, ownership, and customer lifecycle automation. Web and mobile activity are now combined in scoring, while employee-range and territory calculations still require updates. Industry points apply directly, with attention remaining on A, B, and C tiers; current figures are 673 A-tier, 5.5 B-tier, and approximately 22,000 C-tier accounts, pending review. Three Rio fields were added to HubSpot, but activity data must distinguish historical engagement from current activity. The top five accounts are planned for weekly routing to Jake S, while 60 days without sales activity is the working threshold for marketing re-engagement. Apollo activity already syncs with HubSpot. The group favored an outbound owner field and automated reassignment, but ownership data needs cleanup and sales handoff rules require alignment with Ryan and Jeff. License data will improve enterprise, pro, and free-tier classification and lifecycle stages. Scoring will start first, followed by testing and further routing refinement.\n\n## Keywords\nLead scoring, HubSpot, Rio enrichment, Sales routing, Outbound ownership, Lifecycle tagging\n\n## Action Items\n**Shawn Green**\nReview Rio field coverage (04:36)\nUpdate employee-range calculator (04:50)\nMeet with Ryan and Jeff (21:30)\nImport Rio organisation IDs (28:06)\nTest license automation with Michael Knowlton (28:06)\nTag Pro-tier customers (28:06)\nSend Lyndsie Berens meeting invitation (30:37)\nReview duplicate records and parent-child accounts (30:37)\n\n**Ashley Stirrup**\nAdd business-model field (06:58)",
       "organizer": "ashley@growthbook.io",
       "participants": 6,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M8WPK6WQ9QET9Z7B24T3FHDC",
+      "source": "fireflies",
+      "title": "Meeting with Op Methods & GrowthBook",
+      "date": "2026-12-04",
+      "duration_minutes": 35.22999954223633,
+      "summary": "# Meeting with Op Methods & GrowthBook\nDate: 2026-12-04 | Duration: 35.22999954223633m\n\n## Summary\nThe discussion covered progress in Rio scoring, routing design, account prioritization, scoring simplification, and licensing data quality. Rio scoring expanded coverage from approximately 200 to approximately 1.5K accounts, with stabilized data flow; A-tier companies increased from 367 to 400, and 238 companies had at least five active developers in the last 30 days. The proposed routing model uses five active developers as the trigger, sending accounts with more than one de-anonymized developer to sales and accounts with zero or one to the AI BDR. A golden-account pilot would select five weekly accounts with fit scores above 150, no customer status, no open deals, and no sales activity in the last 60 days, beginning with BDRs. Ashley will simplify scoring and assess whether company size and web traffic are overweighted. Enterprise, nurture, advertising, and self-serve paths were discussed. Licensing issues remain around inconsistent plan reporting, GrowthBook Org ID matching, conflicting company and license fields, and approximately 300 transferred licenses requiring status and backfill clarification.\n\n## Keywords\nCompany Fit Score, Rio activity data, Golden accounts, BDR routing, Lead scoring, License association\n\n## Action Items\n**Michael Funduc**\nBuild active-developer report (04:17)\nAdd activity score to golden-account view (09:31)\n\n**Shawn Green**\nCreate threshold-crossing property (10:17)\nTest golden-account routing with BDRs (11:01)\nFollow up with Michael Nolan (33:44)\n\n**Ashley Stirrup**\nReview scoring rules (23:57)\n\n**Lyndsie Berens - GrowthBook**\nRemove advanced Rio segments (24:26)",
+      "organizer": "ashley@growthbook.io",
+      "participants": 5,
       "summary_quality": "good"
     }
   ]

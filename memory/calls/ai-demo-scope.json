@@ -1,0 +1,18 @@
+{
+  "company": "AI Demo Scope",
+  "slug": "ai-demo-scope",
+  "last_etl_date": "2026-12-05T08:37:40.032403",
+  "calls": [
+    {
+      "id": "01M913Y661FD4TJEKTNW6Y89HW",
+      "source": "fireflies",
+      "title": "AI Demo Scope and Assistant Flow",
+      "date": "2026-12-04",
+      "duration_minutes": 24.459999084472656,
+      "summary": "# AI Demo Scope and Assistant Flow\nDate: 2026-12-04 | Duration: 24.459999084472656m\n\n## Summary\nThe team reviewed progress on the Dashboard Builder redesign, including the empty state and AI suggestion experience, and prepared changes for an upcoming demo. They decided to remove generic AI suggestion cards because recommendations may be misleading without organization context, while retaining AI build and ask entry points. The dashboard assistant will remain separate from the global assistant, with its own dashboard-specific history and context and clearer naming such as AI Dashboard Builder. The team also proposed a full-screen question flow so users do not create an empty dashboard when they only want to ask something. Manual editing will remain disabled until version tracking can prevent conflicts between user changes and AI-generated configuration. Michael Knowlton will investigate HubSpot API access, organization data, storage, and synchronization options. Organization-aware recommendations, background suggestion generation, and hybrid AI/manual editing will be revisited after demo feedback.\n\n## Keywords\nAI Dashboard Builder, Dashboard empty state, AI assistant, HubSpot integration, Manual and AI editing, Ask flow\n\n## Action Items\n**Nhat Ho**\nRemove generic AI suggestions (20:05)\nKeep AI assistant available (20:05)\nRename dashboard assistant (20:18)\nAddress manual and AI-generated edits (20:18)\nImplement full-screen Ask flow (23:14)\n\n**Michael Knowlton**\nInvestigate HubSpot data access (16:56)",
+      "organizer": "johnny@growthbook.io",
+      "participants": 1,
+      "summary_quality": "good"
+    }
+  ]
+}

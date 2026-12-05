@@ -1,0 +1,18 @@
+{
+  "company": "Tamedia/TX Group &",
+  "slug": "tamedia-tx-group",
+  "last_etl_date": "2026-12-05T08:37:40.036878",
+  "calls": [
+    {
+      "id": "01M8EK6XE1A2DMBAZ5J8QGRX1Q",
+      "source": "fireflies",
+      "title": "Tamedia/TX Group & GrowthBook | POC Readout + Contract discussion",
+      "date": "2026-12-04",
+      "duration_minutes": 26.010000228881836,
+      "summary": "# Tamedia/TX Group & GrowthBook | POC Readout + Contract discussion\nDate: 2026-12-04 | Duration: 26.010000228881836m\n\n## Summary\nThe POC technical setup stabilized after duplicate exposures were resolved; a one-week experiment was running with no errors reported, and Alla reported no further technical improvements or blockers. One A/B test using Google Preferred was completed and provided clear product-manager visibility. The value of experimentation was recognized for easier decision-making and lower-risk testing, although experiment tracking flow and a GrowthBook usage process remain pending while internal teams evaluate adoption. Existing experimentation knowledge is considered strong, data-team support is available, and multiple departments may adopt the tool. Advanced options discussed included contextual bandits and interleaving, while a visual editor is not yet available. The Pro plan was preferred initially, with Enterprise remaining an option offering implementation, training, security, SAML, scalability, and user-access support. Enterprise pricing was listed as $40,000 annually for self-hosted and $50,000 annually for cloud-hosted, with negotiation affected by signature timing and the January fiscal-year end. EU data hosting remains unresolved: self-hosted data stays onsite, cloud data is EU-hosted, and the control plane remains US-based. Marcel will check Pro hosting, legal documents will follow, and Anja will clarify requirements with the legal team.\n\n## Keywords\nGrowthBook, POC readout, A/B testing, Experimentation platform, Enterprise pricing, EU data hosting\n\n## Action Items\n**Marcel Geldner**\nSend post-call legal documents (01:20)\nConfirm Pro EU hosting support (21:51)\n\n**Anja Licka**\nClarify data-hosting setup (22:46)",
+      "organizer": "marcel@growthbook.io",
+      "participants": 6,
+      "summary_quality": "good"
+    }
+  ]
+}

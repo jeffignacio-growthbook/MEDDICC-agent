@@ -1,0 +1,18 @@
+{
+  "company": "Nhat v JM",
+  "slug": "nhat-v-jm",
+  "last_etl_date": "2026-12-05T08:37:40.029601",
+  "calls": [
+    {
+      "id": "01M91HD1QA36DZ6B6D376NGQ80",
+      "source": "fireflies",
+      "title": "Nhat v JM",
+      "date": "2026-12-04",
+      "duration_minutes": 36,
+      "summary": "# Nhat v JM\nDate: 2026-12-04 | Duration: 36m\n\n## Summary\nThe review covered progress on the dashboard builder, including separate charts for multiple metrics, deliberate chart combining, assistant-driven questions, compact-view requests, tiled or mosaic layouts, hover-based zone highlighting, and automatic scrolling to referenced content. Manual resizing and editing controls will return to reduce dependence on repeated AI requests and token usage. The assistant will cover existing UI in some contexts, while Metric Explorer should use a side-by-side experience to preserve manual exploration. Responsive layout remains unresolved because mosaic views work better on 4K displays while charts become squeezed on laptops. Three dashboard-builder runs on a free account used the available daily allowance, highlighting the need for better data selection and usage optimization. Current dashboard changes can be merged for review, but public release depends on providing consistent assistant experiences across Explore, Funnels, Users, Journeys, and SQL Explorer. Visual spacing, button treatment, line styling, dashboard naming, and graph-label design remain under review.\n\n## Keywords\nDashboard builder, AI assistant, Manual chart editing, Metric Explorer, Responsive layouts, Token usage\n\n## Action Items\n##### **Nhat**\n\n- Reduce chat input spacing (06:44)\n- Restore manual dashboard editing (10:36)\n- Restore chart tile resizing (11:40)\n- Update chart hover behavior (14:18)\n- Align dashboard section styling (19:29)\n- Merge dashboard design changes (34:02)\n- Design Explore assistant experience (34:32)\n- Design Funnels assistant experience (34:32)\n- Design Users assistant experience (34:32)\n- Design Journeys assistant experience (34:32)\n- Design SQL Explorer assistant experience (34:32)\n\n##### **Johnny Martinez**\n\n- Review updated dashboard design (22:04)\n- Book Mexico travel (31:58)",
+      "organizer": "johnny@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    }
+  ]
+}
