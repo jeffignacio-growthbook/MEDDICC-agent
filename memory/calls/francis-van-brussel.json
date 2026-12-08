@@ -1,0 +1,18 @@
+{
+  "company": "Francis van Brussel",
+  "slug": "francis-van-brussel",
+  "last_etl_date": "2026-12-08T11:29:20.946389",
+  "calls": [
+    {
+      "id": "01M93MQC84QTEFDH6JM8F4G6F9",
+      "source": "fireflies",
+      "title": "Francis van Brussel and James Shannon",
+      "date": "2026-12-07",
+      "duration_minutes": 13.619999885559082,
+      "summary": "# Francis van Brussel and James Shannon\nDate: 2026-12-07 | Duration: 13.619999885559082m\n\n## Summary\nMuse is evaluating Growth Book, with the Growth tier considered necessary for approximately 120 experiments and 30 seats. Pricing is the main blocker: Growth Book quoted 95,000, proposed an 8,000 discount to 87,000, while Muse is targeting 68,000 based on cited market benchmarks of approximately 68,000–73,200. Growth Book maintained that it expects to remain at a higher price point and did not offer a 68,000 match. Muse rejected a 14-month renewal because Growth Book does not offer that term; the proposed alternative was a 12-month contract with a discount equivalent to one additional month. Muse also requested CPI-capped renewal increases, while the standard proposal is 7%, subject to internal review. Deferred invoicing until March was declined because total contract cost remains the priority. Muse raised concerns that implementation and full data migration may take one and a half to two months, versus Growth Book’s proposed two-week implementation. Muse targeted vendor selection by December 18 and signing between December 21 and 31. Growth Book will review pricing and CPI flexibility, prepare legal documents, and discuss its final offer with leadership.\n\n## Keywords\nCPI renewal cap, Growth subscription, Contract pricing, Vendor evaluation, Data migration, Implementation timeline\n\n## Action Items\n**James Shannon**\nCheck CPI-linked renewal price cap (01:52)\nSend legal documents (02:42)\nMeet with Francis to finalize revised offer (11:29)\nExplore pricing flexibility (12:44)\nPrepare order form and customer agreement (12:44)\n\n**Francis Andrzej M van Brussel**\nReview legal documents (06:19)\nMake vendor decision (06:19)",
+      "organizer": "james.shannon@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    }
+  ]
+}

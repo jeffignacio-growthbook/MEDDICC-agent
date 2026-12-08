@@ -1,7 +1,7 @@
 {
   "company": "[Internal Review] Focus",
   "slug": "internal-review-focus",
-  "last_etl_date": "2026-11-17T08:40:23.070710",
+  "last_etl_date": "2026-12-08T11:29:20.941148",
   "calls": [
     {
       "id": "01M6HX935FWG5PSQJKEXD8G2C2",
@@ -21,6 +21,17 @@
       "date": "2026-11-16",
       "duration_minutes": 37,
       "summary": "# [Internal Review] Focus Labs Deliverables\nDate: 2026-11-16 | Duration: 37m\n\n## Summary\nThe discussion focused on validating recommendations, resolving disagreements, and preparing for next steps. Strategic goals included clarifying the benefits of experimentation, strengthening instant recognition of GrowthBook, and positioning the brand as a category leader. The audience definition should cover self-serve, Pro, free, mid-market, and enterprise users. The “spirit of experimentation” was accepted as a possible differentiator, framed as brand direction rather than a customer claim. The preferred brand concept emphasized testing instead of guessing, learning, guardrails, faster growth, and a more open experimentation culture; “everything is possible” was considered less precise. Brand identity discussions covered balancing marketing character with product readability, potentially using separate marketing and product fonts, allowing divergent website and product visual systems, and assessing the product impact of shifting from purple to warm orange. Brand attributes should include expert and opinionated guidance alongside accessibility and partnership. Positioning feedback called for separating pricing dissatisfaction from genuine solution or capability limits when explaining why customers leave. Lyndsie will consolidate feedback, and Elyse will provide written brand-attribute wording before the next discussion.\n\n## Keywords\nBrand strategy, Experimentation, Brand positioning, Visual identity, Brand attributes, GrowthBook\n\n## Action Items\n**Elyse Fox**\nProvide revised brand-attribute wording (24:45)\n\n**Lyndsie Berens**\nConsolidate team feedback (27:35)\nSubmit consolidated feedback (27:54)",
+      "organizer": "lyndsie@growthbook.io",
+      "participants": 5,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M8ZS2WM7MF3G33A451F812NF",
+      "source": "fireflies",
+      "title": "[Internal Review] Focus Labs Deliverables",
+      "date": "2026-12-07",
+      "duration_minutes": 24.360000610351562,
+      "summary": "# [Internal Review] Focus Labs Deliverables\nDate: 2026-12-07 | Duration: 24.360000610351562m\n\n## Summary\nThe team agreed to use “breakthrough growth” instead of “breakthrough performance” as an interim internal direction, since growth can encompass revenue, culture, work practices, and product outcomes, while the concept is not yet final external messaging. Experimentation remains the strongest association, but the team wants clearer positioning for feature flagging and product analytics. The three product areas need a more coherent relationship, with feature flagging retaining a distinct “go fast with a safety net” role and product analytics receiving stronger standalone messaging. Developer-event discussions were more focused on feature flagging, AI, and comparisons with LaunchDarkly than on A/B testing, showing that audience context affects message resonance. The sales deck’s “platform for making the right product decisions” narrative should carry into broader marketing. Lyndsie will document candidate options, including “product intelligence platform” and “optimal product path,” and share them in Slack and Basecamp for Focus team input. The language will continue to be tested and refined through prospect reactions.\n\n## Keywords\nBreakthrough growth, Product intelligence, Experimentation, Feature flagging, Product analytics, SDLC\n\n## Action Items\n**Ashley Stirrup**\nUpdate brand concept wording (11:33)\n\n**Lyndsie Berens**\nDocument positioning variations (22:29)\nShare positioning variations in Slack (22:29)\nAdd positioning variations to Basecamp (22:29)\nAsk Focus team to review positioning variations (22:29)",
       "organizer": "lyndsie@growthbook.io",
       "participants": 5,
       "summary_quality": "good"

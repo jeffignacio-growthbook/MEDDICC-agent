@@ -1,0 +1,18 @@
+{
+  "company": "FY2028 Financial Planning",
+  "slug": "fy2028-financial-planning",
+  "last_etl_date": "2026-12-08T11:29:20.942603",
+  "calls": [
+    {
+      "id": "01M8ZS2WMJSWR14EE7G9N3Z2Y4",
+      "source": "fireflies",
+      "title": "FY2028 Financial Planning",
+      "date": "2026-12-07",
+      "duration_minutes": 35.84000015258789,
+      "summary": "# FY2028 Financial Planning\nDate: 2026-12-07 | Duration: 35.84000015258789m\n\n## Summary\nThe FY2028 financial model is substantially complete in draft form, including the P&L, balance sheet, cash flow, burn, and runway calculations, but department inputs are still needed for headcount, tooling, contractors, and vendors. Planning will compare an ARR-doubling scenario—based on approximately $16–18 million current-year exit ARR and roughly $36 million in FY2028—with a scenario preserving 24 months of runway, including potential Series B effects. ARR growth may require about 2.5x quota-carrying sales capacity and additional investment in sales development, marketing, customer success, and engineering. PLG, the Pro product, consumption-based pricing, and self-serve ARR growth are strategic opportunities, though their financial impact still needs modeling. Break-even could be reached in January without additional hiring, while professional-services receipts, rising infrastructure and AI costs, tax obligations, and compensation assumptions must be included. Department reviews are planned during the current week, a cross-functional checkpoint is targeted for the following Thursday, and final publication is targeted for January.\n\n## Keywords\nFY2028 financial plan, ARR growth, runway, headcount planning, PLG, consumption-based pricing\n\n## Action Items\n**Ali Rizvi**\nDistribute department planning sheets (03:08)\nIntegrate department inputs into financial model (03:38)\nBuild scenario versions (28:30)\nSchedule individual planning reviews (28:41)\nFinalize and publish FY2028 financial plan (27:22)\n\n**Ryan McGurk**\nReview sales planning sheet (28:30)\n\n**Jeremy Dorn**\nProvide engineering headcount and hiring assumptions (28:41)\n\n**Ashley Stirrup**\nProvide marketing hiring and spending assumptions (28:41)\nSchedule Thursday planning checkpoint (29:48)",
+      "organizer": "ashley@growthbook.io",
+      "participants": 5,
+      "summary_quality": "good"
+    }
+  ]
+}

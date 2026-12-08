@@ -1,7 +1,7 @@
 {
-  "company": "GrowthBook <> Robinhood",
+  "company": "Growthbook <> Robinhood",
   "slug": "growthbook-robinhood",
-  "last_etl_date": "2026-11-19T08:09:43.861179",
+  "last_etl_date": "2026-12-08T11:29:20.941508",
   "calls": [
     {
       "id": "01M063F4NCJA2T33C5N2DG7RKX",
@@ -26,6 +26,17 @@
       "date": "2026-11-18",
       "duration_minutes": 34,
       "summary": "# GrowthBook <> Robinhood - POC Sync\nDate: 2026-11-18 | Duration: 34m\n\n## Summary\nThe discussion focused on evaluating GrowthBook as a possible enterprise alternative to Robinhood’s internal experimentation tool. The trial will use a self-hosted deployment, a new account, real production data sets, selected experiments, custom queries, and ad hoc slicing and dicing to assess workflow fit, performance, integrations, feature gaps, and operational usability. Henry’s experimentation team and selected data science stakeholders are expected to participate, with an initial group of about 20–25 people, supported through a private Slack channel and biweekly check-ins. Henry will document table-stakes use cases and success criteria, while Dan will prepare pricing, complete legal and security materials, and coordinate the trial channel. Activation is targeted for early the following week, subject to legal approval and environment readiness, with an early-December kickoff considered. The January 17 expiration remains in place, although holidays and procurement could reduce evaluation time. Broader adoption requires team alignment and demonstrated differentiation, while production experimentation is not expected before the earliest Q2 next year.\n\n## Keywords\nExperimentation platform, GrowthBook Enterprise, Proof of concept, Self-hosted deployment, Product experimentation, Procurement and security\n\n## Action Items\n**Dan Wathne**\nReview Robinhood due-diligence and security questionnaires (07:19)\nObtain legal approval for trial documents and agreements (13:49)\nPrepare commercial pricing (16:29)\nCreate private Slack channel (20:03)\nReturn security questionnaires and PSE agreement (20:03)\nProvide trial licence key (20:51)\nCoordinate kickoff timing (22:10)\n\n**Henry Jewkes**\nDefine proof-of-concept success criteria (14:28)\nSend technical questions (17:24)\nCreate new GrowthBook account (20:51)\nSet up trial infrastructure and Okta access (21:31)",
+      "organizer": "dan@growthbook.io",
+      "participants": 3,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M93XK2KKQ96TT1KTANPGY1BP",
+      "source": "fireflies",
+      "title": "Growthbook <> Robinhood - POC Sync",
+      "date": "2026-12-07",
+      "duration_minutes": 15.510000228881836,
+      "summary": "# Growthbook <> Robinhood - POC Sync\nDate: 2026-12-07 | Duration: 15.510000228881836m\n\n## Summary\nContract language is near finalization, with Section B wording and several security responses still open. Infrastructure safety-by-design and approval work is complete, while team implementation continues; full setup may take another one to two weeks after signing. The proposed trial window is January 4 through February 28, involving roughly 10–15 Robinhood participants, including Henry’s 7–8-person team and selected product science leads. Infrastructure may be ready around December 17 or 18, but metrics, scorecards, queries, experiment data, and API connections may require wiring into mid-to-late January. Robinhood expects MongoDB 7 on a Kubernetes StatefulSet to work with GrowthBook 5.1, with support available for compatibility issues; GrowthBook 5.2 was also released. Henry will send an NDA through Ironclad and technical questions by email. Dan will coordinate contract updates, complete security responses, prepare a build-versus-buy proposal, and discuss pricing with Henry and Srikanth before Christmas.\n\n## Keywords\nGrowthBook POC, Trial timeline, Security review, Mutual NDA, MongoDB Kubernetes deployment, Build-versus-buy proposal\n\n## Action Items\n**Dan Wathne**\nResolve Robinhood security questions (01:40)\nFinalize Section B contract wording (11:40)\nBuild-versus-buy proposal (13:16)\nProvide pricing information (13:50)\nReview technical questions (14:38)\n\n**Warren**\nUpdate trial agreement paperwork (03:31)\n\n**Henry Jewkes**\nPort queries (06:03)\nConfigure API usage and metrics (06:03)\nWire scorecards (06:03)\nSend mutual NDA documentation (09:48)\nDeploy GrowthBook infrastructure (12:26)\nSend technical questions (14:14)",
       "organizer": "dan@growthbook.io",
       "participants": 3,
       "summary_quality": "good"

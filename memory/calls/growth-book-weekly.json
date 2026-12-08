@@ -1,7 +1,7 @@
 {
   "company": "Growth Book Weekly",
   "slug": "growth-book-weekly",
-  "last_etl_date": "2026-12-01T16:49:33.707049",
+  "last_etl_date": "2026-12-08T11:29:20.945041",
   "calls": [
     {
       "id": "01KFXSR394CVCHJ1HKJKM5HSTE",
@@ -539,6 +539,17 @@
       "summary": "# Growth Book Weekly Meeting\nDate: 2026-11-30 | Duration: 19.600000381469727m\n\n## Summary\nSales forecasts were modestly higher, with Ryan McGurk scheduled to review them with the sales team, while marketing focused on Reinvent week and a November investor update remained planned for the following week pending one more data point. A penetration test produced 89 findings, mostly minor, with no major issue identified; engineering is prioritizing remediation, platform hardening, phishing awareness, and possible automated security checks. Product updates included refreshed detail-page styling, clearer serving logic, inline SDK editing, right-rail details, and approval workflows. Incremental metric updates now run only the queries needed to refresh newly added metrics, producing an approximate 50% speed improvement in production, although results vary by metric cost. Anthropic experimentation work continues, with faster result visibility and improved breakdowns expected to be shared more broadly the following week.\n\n## Keywords\nSecurity hardening, Penetration testing, Feature flags, Experiment metrics, Anthropic experimentation, Investor update\n\n## Action Items\n**Ryan McGurk**\nReview updated forecast (00:11)\n\n**Engineering team**\nHarden GrowthBook platform (01:18)\n\n**Adriel Vieira**\nReview Cursor security reviewer availability (03:18)\n\n**Luke Sonnet**\nShare experiment UI updates (10:38)\n\n**Jeremy Dorn**\nPrepare November investor update materials (11:43)",
       "organizer": "graham@growthbook.io",
       "participants": 49,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M8NAP33AR5JKCS9ZREAQMK5D",
+      "source": "fireflies",
+      "title": "Growth Book Weekly Meeting",
+      "date": "2026-12-07",
+      "duration_minutes": 39.88999938964844,
+      "summary": "# Growth Book Weekly Meeting\nDate: 2026-12-07 | Duration: 39.88999938964844m\n\n## Summary\nThe company reviewed November operating performance across usage, revenue, cash, sales, marketing, security, and product adoption. Weekly active usage reached 20,000 users across approximately 3,000 organizations, with self-hosted usage slightly higher than cloud usage. Self-serve revenue reached $3 million and was growing 47%, while enterprise revenue gained $650,000 during December’s first week. Sales added $650,000 ARR in one week, quarterly ARR approached $800,000, and the team targeted more than $2.5 million by December’s end. Block selected GrowthBook over Amplitude, Statsig, LaunchDarkly, and a homegrown solution, supported by experimentation expertise, self-hosting, and rapid technical engagement. Re:Invent generated 272 ICP scans, 17 meetings, and follow-up targets for demos and opportunities. More than 50 security issues were closed, while required email verification, MFA, data-retention controls, and security-positioning materials remained in progress. Product analytics AI chat received positive internal feedback, and an app-shell redesign continued through internal testing.\n\n## Keywords\nFeature flags, Enterprise sales, Self-serve growth, Re:Invent, Security hardening, Product analytics\n\n## Action Items\n**Lyndsie Berens**\nParse Re:Invent lead list (20:26)\nIdentify Sales prospects (20:26)\nDistribute post-event plan (20:26)\nSchedule post-event demos (21:05)\nAdvance opportunities (21:05)\nConfirm CRM tracking field (31:04)\n\n**Jeremy Dorn**\nImplement email verification (32:13)\nImplement optional MFA (32:13)\nAdd data-retention controls (35:14)\n\n**Luke Sonnet**\nDraft customer-facing security document (34:48)\nRoute document through Engineering (34:48)\n\n**Ashley Stirrup**\nRun signup-funnel query (36:50)\n\n**Adriel Vieira**\nAddress application shell feedback (37:31)\nFix left navigation (37:31)",
+      "organizer": "graham@growthbook.io",
+      "participants": 42,
       "summary_quality": "good"
     }
   ]

@@ -1,0 +1,18 @@
+{
+  "company": "Demo tour &",
+  "slug": "demo-tour",
+  "last_etl_date": "2026-12-08T11:29:20.942451",
+  "calls": [
+    {
+      "id": "01M93ZA2BNEYMMRD2WQ8JDEKZS",
+      "source": "fireflies",
+      "title": "Demo tour & pushing SDK events to MW",
+      "date": "2026-12-07",
+      "duration_minutes": 26.270000457763672,
+      "summary": "# Demo tour & pushing SDK events to MW\nDate: 2026-12-07 | Duration: 26.270000457763672m\n\n## Summary\nThe product tour is largely complete, with only the replacement of existing navigation by new side navigation remaining before release. The team decided to replace the homepage hero-level “Book a demo” or “Start for free” CTA with tour-focused language, while keeping “Book a demo” in the top navigation. The tour will remain ungated, use a separate URL, and restrict enterprise functionality within the experience. Plausible tracking is needed for tour visits, internal clicks, account-start actions, and demo actions, while login-page metrics also require validation. Homepage testing will use one or two variants and measure CTA clicks plus downstream tour actions. Contextual bandit work was deprioritized because traffic and guardrail coverage are limited, with standard experiments preferred after analytics improvements. Risks include Webflow publishing coordination, incomplete instrumentation, and possible migration of marketing experiments to Managed Warehouse. Scott Bailey’s dashboard access was restored when Guy Langford-lee upgraded him to Experimenter.\n\n## Keywords\nPlausible analytics, Managed warehouse, Product tour, Contextual bandits, A/B testing, Marketing CTA\n\n## Action Items\n**Guy Langford-lee**\nUpdate product tour navigation (01:45)\nAdd Plausible tracking to product tour (13:54)\nAdd Plausible tracking to Auth0 login page (14:46)\nMove marketing experimentation data to managed warehouse (18:17)\nReview contextual-bandit setup (24:41)\nVerify login-page CTA metric (24:41)\nReview tour copy (25:33)\nTag new test as marketing test (25:33)\n\n**Elyse Fox**\nCreate product-analytics dashboards (20:26)\nLaunch contextual-bandit experiment (23:09)",
+      "organizer": "elyse@growthbook.io",
+      "participants": 3,
+      "summary_quality": "good"
+    }
+  ]
+}

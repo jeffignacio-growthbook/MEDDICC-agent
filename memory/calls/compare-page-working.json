@@ -1,7 +1,7 @@
 {
   "company": "Compare page working",
   "slug": "compare-page-working",
-  "last_etl_date": "2026-11-19T08:09:43.864944",
+  "last_etl_date": "2026-12-08T11:29:20.942849",
   "calls": [
     {
       "id": "01M7H0CTHG9WPPSDVVGEFVFHCC",
@@ -10,6 +10,17 @@
       "date": "2026-11-18",
       "duration_minutes": 20,
       "summary": "# Compare page working session 2\nDate: 2026-11-18 | Duration: 20m\n\n## Summary\nNo summary available",
+      "organizer": "emmy@growthbook.io",
+      "participants": 3,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M7R1CQRA63S4EZ3ACD5HMSV3",
+      "source": "fireflies",
+      "title": "Compare page working session 2",
+      "date": "2026-12-07",
+      "duration_minutes": 27.440000534057617,
+      "summary": "# Compare page working session 2\nDate: 2026-12-07 | Duration: 27.440000534057617m\n\n## Summary\nCompare pages show strong SEO performance and AI citations and mentions, but still need human refreshes. A redesigned comparison structure from Jack’s team and a recently updated Optimizely page are under review using a do-no-harm approach, with headings aligned to AI-shortlist behavior and Kelly’s checklist. Navigation needs refinement because long pages are difficult to scan. LaunchDarkly’s positioning centers on cloud-hosted or self-hosted deployment, one experimentation platform, AI-agent support, and warehouse-native architecture, while free-tier messaging remains unresolved and open-source visibility should increase. Differentiation includes gradual rollouts, advanced targeting, metric-linked flags, governance, powerful statistics, flexible experimentation, and API-driven AI-agent workflows. Content governance, stronger migration framing, observability coverage, and page reviews were also discussed, with Karen and Ashley assigned follow-up work.\n\n## Keywords\nCompare pages, LaunchDarkly, Optimizely, Feature flagging, Experimentation, AI citations\n\n## Action Items\n**Karen Henke**\nPrepare recommendations (05:54)\nRefine differentiators (06:24)\nApply page structure (26:00)\nExtract Optimizely sections (26:21)",
       "organizer": "emmy@growthbook.io",
       "participants": 3,
       "summary_quality": "good"
