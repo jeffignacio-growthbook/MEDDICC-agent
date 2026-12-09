@@ -1,0 +1,18 @@
+{
+  "company": "Meeting with Lauren",
+  "slug": "meeting-with-lauren",
+  "last_etl_date": "2026-12-09T12:10:19.339144",
+  "calls": [
+    {
+      "id": "01M9B5V1S2H9J6J2YCEW8XBSGE",
+      "source": "fireflies",
+      "title": "Meeting with Lauren Zernov",
+      "date": "2026-12-08",
+      "duration_minutes": 33.34000015258789,
+      "summary": "# Meeting with Lauren Zernov\nDate: 2026-12-08 | Duration: 33.34000015258789m\n\n## Summary\nThe team approved a Nooks trial in principle to save outbound time, create more meetings, and improve dialer performance. The nine-person BDR and AE organization has strong inbound volume but needs more outbound activity, while Apollo remains the primary system for CRM-linked research, sequencing, enrichment, and dialing. Jake reported an Apollo connect rate of 3–5%, with bad phone numbers suspected as the main issue. Nooks will be evaluated for parallel dialing, contact-quality improvements, integrated research, sequencing, and AI-assisted personalization. Jake is the primary trial user, with Ella potentially joining. Kickoff is scheduled for tomorrow at 4:00 PM Eastern, and the trial may run up to two weeks. A HubSpot administrator must complete the integration, while Lauren will create a Slack channel, provide instructions, and support onboarding. Success criteria include connect-rate improvement, outbound productivity, and evidence for leadership approval. Pricing discussed included a $450 bundled dialer and sequencer list price and an estimated $5,300 monthly cost for 10 users, but no final approval was made.\n\n## Keywords\nNooks dialer, Apollo, HubSpot integration, Outbound prospecting, AI sequencing, Parallel dialing\n\n## Action Items\n**Jake Stangl**\nAttend Nooks trial kickoff (27:54)\nEvaluate dialer (27:54)\n\n**Unassigned**\nConnect HubSpot instance to Nooks (28:44)\n\n**Lauren Zernov**\nCreate Slack channel (29:24)\nSend connection instructions (31:42)\nSend follow-up email (32:16)\nLead trial kickoff session (32:16)\nCreate Nooks workspace (32:46)",
+      "organizer": "christian@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    }
+  ]
+}

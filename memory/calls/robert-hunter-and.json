@@ -1,0 +1,18 @@
+{
+  "company": "Robert Hunter and",
+  "slug": "robert-hunter-and",
+  "last_etl_date": "2026-12-09T12:10:19.339044",
+  "calls": [
+    {
+      "id": "01M9B9RAQKRYJHKZWX1ZP1MQAF",
+      "source": "fireflies",
+      "title": "Robert Hunter and Chris Sanders + Jake Heier",
+      "date": "2026-12-08",
+      "duration_minutes": 27.18000030517578,
+      "summary": "# Robert Hunter and Chris Sanders + Jake Heier\nDate: 2026-12-08 | Duration: 27.18000030517578m\n\n## Summary\nSBU workstreams are moving toward GrowthBook consolidation, with email optimization shifting toward contextual-bandit delivery while front-end experimentation remains on Optimizely under its existing contract. GrowthBook’s product analytics uses warehouse data and queries to provide dashboards, charts, filters, SQL exploration, user journeys, funnels, and AI-assisted discovery through an internal agent or MCP connection to Claude. Funnels can become experiment metrics and be evaluated against feature-flag variations. Key roadmap requests include reusable populations, experiment-specific funnel analysis, proactive threshold alerts, and metric-decay detection. Populations are expected within the next few weeks, while session replay is in beta and targeted for general availability in approximately two or three months. Marketing and email data can be analyzed when available in the warehouse, with SDKs supporting variant assignment. Separate technical and experimentation onboarding sessions will cover integration, configuration, experiment operation, and analysis, with remaining experiment questions deferred to a January follow-up.\n\n## Keywords\nProduct analytics, Experimentation, Contextual bandits, Session replay, Warehouse integration, Personalisation\n\n## Action Items\n##### **Chris Sanders**\n\n- Take request for proactive analytics to GrowthBook product team (14:41)\n- Arrange developer-focused session (26:06)\n\n##### **Robert Hunter**\n\n- Coordinate January experimentation session (23:07)\n- Bring technical stakeholders to developer-focused session (26:14)\n\n##### **Derek Boychuk**\n\n- Participate in developer-focused session (25:51)\n\n##### **Connor James**\n\n- Participate in developer-focused session (25:51)",
+      "organizer": "chris@growthbook.io",
+      "participants": 7,
+      "summary_quality": "good"
+    }
+  ]
+}

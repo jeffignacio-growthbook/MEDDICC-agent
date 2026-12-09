@@ -1,0 +1,18 @@
+{
+  "company": "Power Fast Follow",
+  "slug": "power-fast-follow",
+  "last_etl_date": "2026-12-09T12:10:19.336970",
+  "calls": [
+    {
+      "id": "01M91DB36V6S2540GD83K4B6KN",
+      "source": "fireflies",
+      "title": "Power Fast Follow Brainstorm",
+      "date": "2026-12-08",
+      "duration_minutes": 72.30999755859375,
+      "summary": "# Power Fast Follow Brainstorm\nDate: 2026-12-08 | Duration: 72.30999755859375m\n\n## Summary\nThe discussion established support for target sample-size scheduling through manual and power paths, with minimum and maximum guardrails prioritized and the hard-stop default rejected. Mid-experiment power should refresh automatically using actual results, while the original pre-power plan remains frozen and power status is surfaced clearly. Power should be shown universally, runtime status should follow configuration, warnings should flag missed targets, and notifications should feed into status. V0 already covers the power flow, standalone calculator API, and scheduled stopping, while population filtering remains a requirement. Delivery will begin with the sample-size stopping backend, followed by power integration; updated designs are assigned to Gabe, and backend work starts with Teresa. Sources: 02:41, 19:19, 24:44–31:09, 35:55–45:16, 55:30–01:11:40.\n\n## Keywords\nPower analysis, Mid-experiment power, Experiment scheduling, Sample-size stopping, Runtime guardrails, Target MDE\n\n## Action Items\n**Luke Sonnet**\n\n- Share scheduling document (01:11:40)\n\n**Teresa Yung**\n\n- Investigate power settings (29:24)\n- Clarify manual scheduling inputs (01:03:12)\n- Begin backend implementation (01:11:40)\n\n**Gabe Melean**\n\n- Develop scheduling design (01:00:47)",
+      "organizer": "gabe@growthbook.io",
+      "participants": 4,
+      "summary_quality": "good"
+    }
+  ]
+}

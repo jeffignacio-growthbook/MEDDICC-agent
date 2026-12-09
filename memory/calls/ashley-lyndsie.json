@@ -1,7 +1,7 @@
 {
   "company": "Ashley / Lyndsie",
   "slug": "ashley-lyndsie",
-  "last_etl_date": "2026-11-05T07:32:46.020572",
+  "last_etl_date": "2026-12-09T12:10:19.338534",
   "calls": [
     {
       "id": "01KS3K8R6C61N54NZMFAVEMKH6",
@@ -69,6 +69,17 @@
       "date": "2026-11-04",
       "duration_minutes": 29.059999465942383,
       "summary": "# Ashley / Lyndsie Weekly\nDate: 2026-11-04 | Duration: 29.059999465942383m\n\n## Summary\nThe discussion examined pipeline reliability, reporting, growth targets, and demand generation. A Discovery deal aged 1,300 days and a Vanguard Group deal created in 2022 raised concerns about stale records distorting forecasts. Participants questioned inconsistent stage conversion rates, unclear historical baselines, and missing qualification fields such as an identified economic buyer. HubSpot-linked reporting was requested to show deal counts, representatives, stage history, and average time in each stage. The group also discussed setting quarterly pipeline targets using Jeff’s historical close-rate spreadsheet, while noting uncertainty about reaching 32 next year from 16 this year amid weaker Q3 pipeline generation, slowing web traffic, and flat demo requests. Marketing may need to shift from demand capture toward brand awareness and demand creation, including programmatic advertising and a possible one-month increase in Omni spend. Next steps included a pipeline working session, initial HubSpot analysis, CRM cleanup, and clarification of event follow-up and BDR coverage. Source: Pipeline Data Quality, Reporting and CRM, Pipeline Strategy, Demand Generation, and Requests And Next Steps sections.\n\n## Keywords\nPipeline reporting, CRM cleanup, Demand generation, Google Ads, Programmatic advertising, Sales-marketing alignment\n\n## Action Items\n**Lyndsie Berens**\nCreate HubSpot report (14:12)\nCheck Omni impact (23:12)\nContinue demand-generation brainstorming (27:34)\n\n**Ashley Stirrup**\nContinue demand-generation discussion (27:30)",
+      "organizer": "lyndsie@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M8ZS2WKSTYF2V54S753KQ26Z",
+      "source": "fireflies",
+      "title": "Ashley / Lyndsie Weekly",
+      "date": "2026-12-08",
+      "duration_minutes": 30.149999618530273,
+      "summary": "# Ashley / Lyndsie Weekly\nDate: 2026-12-08 | Duration: 30.149999618530273m\n\n## Summary\nThe discussion prioritized shifting Lyndsie’s capacity from execution and coordination toward strategy, priorities, and metrics, while identifying a need for full-time marketing operations because Op Methods provides about 30 hours monthly and operational work continues to fall to her. Field marketing hiring depends on event ambitions: a senior hire is favored for larger programs, portal work, logistics, and internal coordination, while a junior hire could temporarily learn alongside Gregory. Events under consideration include executive dinners, smaller dinners, half-day programs, roadshows, AWS, Google Next, Microsoft Engage, and GitHub or GitLab events; decisions should use spend, performance, audience fit, competitor presence, and pre-sponsorship research. Experimentation, feature flagging, and product analytics require careful audience and messaging evaluation. Campaigns should connect channels, content, and awareness stages, supported by educational webinars and reusable content. Customer marketing remains behind net-new demand and sales-team support. The team also plans to resume Kanban discussions and introduce quarterly cross-team planning to address visibility and capacity conflicts.\n\n## Keywords\nMarketing hiring, Field marketing, Event strategy, PLG growth, Demand generation, Webinar strategy\n\n## Action Items\n**Lyndsie Berens**\nReview event performance and spend data (09:52)\nSend Ashley headcount list (29:40)\n\n**Jacqueline**\nDevelop webinar strategy (24:08)\n\n**Ashley Stirrup**\nRestart Kanban priorities discussion (29:36)",
       "organizer": "lyndsie@growthbook.io",
       "participants": 2,
       "summary_quality": "good"

@@ -1,0 +1,18 @@
+{
+  "company": "Carrefour MAF &",
+  "slug": "carrefour-maf",
+  "last_etl_date": "2026-12-09T12:10:19.335487",
+  "calls": [
+    {
+      "id": "01M984XGAJQMNVE4071EB4X59E",
+      "source": "fireflies",
+      "title": "Carrefour MAF & GrowthBook Check In",
+      "date": "2026-12-09",
+      "duration_minutes": 10.40999984741211,
+      "summary": "# Carrefour MAF & GrowthBook Check In\nDate: 2026-12-09 | Duration: 10.40999984741211m\n\n## Summary\nNo summary available",
+      "organizer": "james.shannon@growthbook.io",
+      "participants": 3,
+      "summary_quality": "good"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "company": "Perlego and GrowthBook",
+  "slug": "perlego-and-growthbook",
+  "last_etl_date": "2026-12-09T12:10:19.339757",
+  "calls": [
+    {
+      "id": "01M8YE3TDWMJVVKYBGZYVYZ5FW",
+      "source": "fireflies",
+      "title": "Perlego and GrowthBook Call 2",
+      "date": "2026-12-08",
+      "duration_minutes": 59.880001068115234,
+      "summary": "# Perlego and GrowthBook Call 2\nDate: 2026-12-08 | Duration: 59.880001068115234m\n\n## Summary\nThe team is evaluating GrowthBook to replace Optimizely before its 1 January renewal, driven by pricing, a recent breach, and data-trust concerns. The preferred direction is server-side experimentation using GrowthBook’s Node.js SDK, which assigns users, evaluates targeting attributes, and splits traffic without client-side DOM changes that may affect page speed. Experiment exposure data would be written to Databricks alongside existing metric data, with GrowthBook joining the datasets through SQL, exposing generated queries, and supporting refresh and query-optimization controls. GrowthBook supports sequential, Bayesian, and Frequentist analysis, and Claudia plans to compare its results with Analytics Toolkit. Other areas discussed included revenue and plan-level metrics, experiment health, namespaces, centralized learning, temporary product events, feature flags, and AI-assisted analysis. Engineering setup may take one or two hours, while data configuration is expected to require most of the effort. Jordan will handle the commercial path, while James and Remy will arrange Slack and SDK support.\n\n## Keywords\nGrowthBook, Optimizely migration, Server-side experimentation, Databricks, Experiment metrics, Feature flags\n\n## Action Items\n**James Shannon**\nSend Perlego materials (57:27)\nContact Jordan at Perlego (58:30)\nCreate shared Slack channel (58:39)\n\n**Rémy Marin**\nInvite Perlego implementation participants (58:58)\nProvide Node.js SDK support (59:04)",
+      "organizer": "james.shannon@growthbook.io",
+      "participants": 11,
+      "summary_quality": "good"
+    }
+  ]
+}

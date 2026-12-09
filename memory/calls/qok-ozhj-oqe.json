@@ -1,0 +1,18 @@
+{
+  "company": "qok-ozhj-oqe",
+  "slug": "qok-ozhj-oqe",
+  "last_etl_date": "2026-12-09T12:10:19.338197",
+  "calls": [
+    {
+      "id": "01M9BMGW9K8W66S864MS9CZGMW",
+      "source": "fireflies",
+      "title": "qok-ozhj-oqe",
+      "date": "2026-12-08",
+      "duration_minutes": 1,
+      "summary": "# qok-ozhj-oqe\nDate: 2026-12-08 | Duration: 1m\n\n## Summary\nNo summary available",
+      "organizer": "scott.keller@growthbook.io",
+      "participants": 1,
+      "summary_quality": "good"
+    }
+  ]
+}

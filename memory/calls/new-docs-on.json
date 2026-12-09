@@ -1,0 +1,18 @@
+{
+  "company": "New docs on",
+  "slug": "new-docs-on",
+  "last_etl_date": "2026-12-09T12:10:19.338945",
+  "calls": [
+    {
+      "id": "01M98MT0E7TVVD5TNC9R0MQ8C0",
+      "source": "fireflies",
+      "title": "New docs on website",
+      "date": "2026-12-08",
+      "duration_minutes": 11.5,
+      "summary": "# New docs on website\nDate: 2026-12-08 | Duration: 11.5m\n\n## Summary\nThe team planned a new Customer Agreement and DPA designed to reduce contracting back-and-forth while adding company protections without expected buying-process friction. New enterprise customers will use the documents from launch, existing enterprise customers at renewal, and self-serve Pro customers after advance notice and a website-terms update. A Pro email was proposed for January 4, with the documents taking effect February 3, although timing remains flexible because of legal review and Ashley Stirrup’s vacation. Carrie and Andy will manage enterprise renewals, with customers notified 60 days before renewal. General Legal must clarify required versus recommended notices, acceptance tracking, regional requirements, and whether free customers are affected. The team also discussed an in-product banner, dedicated-IP email delivery, website document archiving, HubSpot validation, and a separate California sales-tax communication.\n\n## Keywords\nCustomer Agreement, Data Processing Addendum, Contracting Process, Enterprise Renewals, Self-Serve Pro, General Legal\n\n## Action Items\n**Carrie and Andy**\nHandle document updates (02:06)\n\n**Ryan McGurk**\nConfirm notification requirements (03:07)\nClarify tracking requirements (04:24)\nSchedule review call (09:51)\nRefine rollout strategy (09:51)\n\n**Jack Virag**\nReview document names and placement (05:15)\nAdd document comments (06:18)\n\n**Ashley Stirrup**\nConfirm free customer scope (06:23)\nReview HubSpot order forms (09:30)",
+      "organizer": "ryan.mcgurk@growthbook.io",
+      "participants": 6,
+      "summary_quality": "good"
+    }
+  ]
+}

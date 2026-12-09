@@ -1,7 +1,7 @@
 {
   "company": "BetClic & GrowthBook",
   "slug": "betclic-growthbook",
-  "last_etl_date": "2026-11-25T09:23:09.891065",
+  "last_etl_date": "2026-12-09T12:10:19.339541",
   "calls": [
     {
       "id": "01M5YA9DP2BJ62RV9PW8RRBBRP",
@@ -34,6 +34,17 @@
       "summary": "# BetClic & GrowthBook Commercial Discussion\nDate: 2026-11-24 | Duration: 41.939998626708984m\n\n## Summary\nGrowthBook presented an enterprise proposal covering a $100,000 base license, $1,000 per seat annually, and an example $300,000 total for 200 seats, with possible volume discounts. The value model included revenue lift, avoided losses, and analyst-time savings, with an illustrative $9.85 million combined annual benefit and $5.4 million net revenue impact. The customer targets 50–100 tests per quarter and views GrowthBook as a strong functional fit, although competitors are priced lower. Self-hosting in AWS is the preferred deployment because cloud hosting may require review of personally identifiable login data and EU data-transfer issues; functionality and statistical capability are stated to be equivalent. MongoDB Atlas, AWS ECS, and Snowflake are expected to support the environment. Hosting was estimated at $2,000–$4,000 annually, while Snowflake usage may approach $5,000 monthly, with optimization potentially reducing comparable costs by 80%. RFP evaluation continues this week, with clearer internal direction expected within approximately two weeks. A two-to-four-week self-hosted POC may follow legal, procurement, and vendor-selection approval.\n\n## Keywords\nGrowthBook enterprise licensing, Self-hosted deployment, Experimentation platform, Snowflake optimisation, Proof of concept, A/B testing analytics\n\n## Action Items\n**James Shannon**\nSend BetClic commercial proposal slides (04:27)\nDocument cloud and self-hosted parity (17:40)\nProvide infrastructure guidance and cost estimates (26:37)\nProvide Snowflake cost range (26:37)\nSend BetClic commercial ideas (37:27)\nArrange BetClic follow-up discussion (37:27)\n\n**Edouard Thomas**\nReview RFP (05:33)\nShare proposal and commercial information (36:26)\nProvide internal planning update (37:20)\n\n**BetClic team**\nReview POC timing (36:26)\nDecide whether to proceed with POC (36:26)",
       "organizer": "james.shannon@growthbook.io",
       "participants": 4,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M8SBKTD5A5RF8DYNPRB13ZWX",
+      "source": "fireflies",
+      "title": "BetClic & GrowthBook Check In",
+      "date": "2026-12-08",
+      "duration_minutes": 11.329999923706055,
+      "summary": "# BetClic & GrowthBook Check In\nDate: 2026-12-08 | Duration: 11.329999923706055m\n\n## Summary\nBethlehem remains highly interested in the solution and has positioned it as the preferred option after narrowing the vendor shortlist, with professionalism and interaction quality reinforcing that preference. The latest offer is under review, but acceptance before the holidays is uncertain; the second proposal is considered closer to a feasible range than the first, which was viewed as too high. Progress depends on delayed approval of the broader company budget, and Bethlehem is not ready to commit to the proposed year-end schedule because of workload and unresolved budget decisions. A January path remains possible, with James offering to hold the current offer through the end of January. Security is an important evaluation factor, although concern remains about the Pro and Enterprise options. Further testing, demos, and data-science sessions are paused until there is a clearer commercial path. James will send a recap and arrange another discussion in approximately two weeks.\n\n## Keywords\nBudget approval, Enterprise plan, Pricing proposal, Vendor selection, Product evaluation, Decision timeline\n\n## Action Items\n**Rémy Marin**\n- Create Slack channel (01:45)\n\n**Agustina Razetti**\n- Clarify BetClic budget situation (04:33)\n- Contact GrowthBook (06:56)\n\n**James Shannon**\n- Send BetClic written recap (10:18)\n- Send follow-up meeting invitation (10:41)",
+      "organizer": "james.shannon@growthbook.io",
+      "participants": 5,
       "summary_quality": "good"
     }
   ]

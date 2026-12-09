@@ -1,0 +1,18 @@
+{
+  "company": "Justin Coulston and",
+  "slug": "justin-coulston-and",
+  "last_etl_date": "2026-12-09T12:10:19.339243",
+  "calls": [
+    {
+      "id": "01M9673X8MQYVMADMGCERTBBNR",
+      "source": "fireflies",
+      "title": "Justin Coulston and James Shannon",
+      "date": "2026-12-08",
+      "duration_minutes": 31.079999923706055,
+      "summary": "# Justin Coulston and James Shannon\nDate: 2026-12-08 | Duration: 31.079999923706055m\n\n## Summary\nTop Flight presented its focus on building experimentation maturity, particularly through feature experimentation, data integration, and platform enablement. GrowthBook’s open-source, warehouse-native platform was considered a strong fit because of its SDK breadth, self-hosting, deployment control, flexible targeting, and support for application and warehouse attributes. Top Flight requested architecture, SDK, implementation, and sandbox training before recommending GrowthBook to clients. Commercial discussions covered Pro pricing of $40 per user per month, unlimited experiments and flags, a 30-user limit, and Enterprise pricing ranging from $75,000 to $200,000 annually, with higher pricing possible. Vacationer was identified as a potential pilot, while DNG could provide a platform-change opportunity from PostHog. Both sides agreed to prioritize training and a live customer opportunity before formal revenue-sharing terms. Top Flight also plans a partnership one-pager and a future mid-market sales motion.\n\n## Keywords\nGrowthBook, Feature experimentation, Experimentation consultancy, Server-side SDKs, Data warehouse integration, Channel partnership\n\n## Action Items\n**James Shannon**\nArrange GrowthBook platform training session (27:23)\nSend joint calendar link (27:37)\nSend Kodi recording (30:27)\n\n**Justin Coulston**\nInclude Top Flight team members in training session (27:31)\nCreate partnership one-pager (28:03)",
+      "organizer": "james.shannon@growthbook.io",
+      "participants": 3,
+      "summary_quality": "good"
+    }
+  ]
+}

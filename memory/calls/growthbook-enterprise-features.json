@@ -1,0 +1,18 @@
+{
+  "company": "Growthbook Enterprise Features",
+  "slug": "growthbook-enterprise-features",
+  "last_etl_date": "2026-12-09T12:10:19.335637",
+  "calls": [
+    {
+      "id": "01M9A7FYJ3FGASMB5HCC068CXH",
+      "source": "fireflies",
+      "title": "Growthbook Enterprise Features Demo",
+      "date": "2026-12-09",
+      "duration_minutes": 59.06999969482422,
+      "summary": "# Growthbook Enterprise Features Demo\nDate: 2026-12-09 | Duration: 59.06999969482422m\n\n## Summary\nThe existing experimentation stack supports segment targeting, A/B tests, contextual bandits, scheduling, integrations, and simultaneous experiments, but governance remains a major gap because monitoring, reporting, knowledge sharing, and organizational visibility are manual or fragmented. GrowthBook was evaluated as a platform combining feature flagging, experimentation, warehouse-native product analytics, reusable metrics, templates, audit logs, decision criteria, APIs, and AI-supported analysis. The team highlighted CUPED, configurable metric-level lookback windows including a discussed 30-day period, holdouts, interleaving for recommendation models, and contextual bandits as important capabilities. The main unresolved concern is interaction between overlapping experiments, particularly when search and homepage tests share users or metrics. Namespaces may limit exposure overlap but could constrain traffic. GrowthBook agreed to provide documentation, data-science guidance, and email responses. Razat will share the recording with leadership, while Suman will provide a concrete overlap scenario for further analysis.\n\n## Keywords\nExperiment governance, CUPED variance reduction, Contextual bandits, Interleaving experiments, Experiment namespaces, Holdout analysis\n\n## Action Items\n**Logan Bates**\nSend follow-up material (12:21)\nRaise template request (24:18)\nSend contextual bandit documentation (33:13)\nProvide interaction guidance (57:20)\n\n**Razat Ranjan**\nShare recorded demo (52:07)\nCoordinate next discussion (52:07)\n\n**Dan Wathne**\nSend integration documentation (53:15)\nCoordinate data team guidance (57:20)\nSend preliminary email response (57:49)\n\n**Subhodeep Mukherjee**\nProvide integration example (54:34)\n\n**Suman U**\nProvide overlapping experiment example (57:33)",
+      "organizer": "dan@growthbook.io",
+      "participants": 11,
+      "summary_quality": "good"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "company": "Ali Rizvi and",
   "slug": "ali-rizvi-and",
-  "last_etl_date": "2026-12-05T08:37:40.029227",
+  "last_etl_date": "2026-12-09T12:10:19.336070",
   "calls": [
     {
       "id": "01M3SW330M7YBDPSGY6MRYJ7WY",
@@ -54,6 +54,17 @@
       "date": "2026-12-05",
       "duration_minutes": 35.0099983215332,
       "summary": "# Ali Rizvi and Ashley Stirrup\nDate: 2026-12-05 | Duration: 35.0099983215332m\n\n## Summary\nThe discussion focused on completing the Fiscal 2028 departmental financial model, with separate Sales, Marketing, G&A, and other department sheets using historical spend through September and October updates. Department owners must validate allocations, remove one-time or unnecessary contractor costs, and forecast spending based on growth plans. Rippling employee and contractor detail remains a key blocker for explaining departmental costs. The primary planning case assumes doubling next fiscal year, while a second case preserves 24 months of cash at year-end. Ashley referenced a possible need for 19 account executives, plus additional sales managers, BDRs, and sales engineers. Marketing spending is expected to follow go-to-market and sales-headcount assumptions, while customer success capacity and ownership remain unclear. Leadership cadence and customer health reviews were described as immature. Ali will distribute materials, confirm access, model growth and cash scenarios, and contact Ryan before Monday’s meeting.\n\n## Keywords\nFinancial modelling, Fiscal 2028 planning, Cash runway, ARR growth, Headcount planning, Rippling reconciliation\n\n## Action Items\n**Ali Rizvi**\nSend confidentiality provision and agreement language to Ashley (04:08)\nDistribute planning materials (05:20)\nWalk participants through department worksheets (06:18)\nSend Marketing worksheet to Ashley (22:14)\nCreate baseline financial model (22:44)\nBuild doubling and 24-month runway scenarios (33:01)\nContact Ryan about model (33:39)\n\n**Ashley Stirrup**\nReview Marketing worksheet (22:39)",
+      "organizer": "ashley@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M990B85YAQZXA3H89R33FFTR",
+      "source": "fireflies",
+      "title": "Ali Rizvi and Ashley Stirrup",
+      "date": "2026-12-09",
+      "duration_minutes": 10.90999984741211,
+      "summary": "# Ali Rizvi and Ashley Stirrup\nDate: 2026-12-09 | Duration: 10.90999984741211m\n\n## Summary\nNo summary available",
       "organizer": "ashley@growthbook.io",
       "participants": 2,
       "summary_quality": "good"

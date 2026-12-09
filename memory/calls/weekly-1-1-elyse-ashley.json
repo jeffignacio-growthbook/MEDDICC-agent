@@ -1,7 +1,7 @@
 {
   "company": "Weekly 1:1 Elyse/Ashley",
   "slug": "weekly-1-1-elyse-ashley",
-  "last_etl_date": "2026-11-25T09:23:09.880428",
+  "last_etl_date": "2026-12-09T12:10:19.337837",
   "calls": [
     {
       "id": "01KMNXNAFYXZRY8GREHENGMFMS",
@@ -121,6 +121,17 @@
       "date": "2026-11-24",
       "duration_minutes": 38.58000183105469,
       "summary": "# Weekly 1:1 Elyse/Ashley\nDate: 2026-11-24 | Duration: 38.58000183105469m\n\n## Summary\nThe discussion covered a proposed usage-based pricing model, with usage below 5 million events free and conservative pricing potentially doubling overall; large and median experiment categories could rise by 150% and 278%. Enterprise thresholds remain open, with break-even near $30,000, a possible $50,000 floor, and $80,000 viewed as less acceptable. Bring Your Own Warehouse should remain available, especially since 74 Pro accounts selected it since May 2025, while Managed Warehouse is favored as the signup default. Managed Warehouse adoption appears to be about 33–34%, but the data needs validation in Hex. Analysis identified 439 BigQuery-heavy accounts, 61% of BigQuery accounts feeding GA4, and a potential no-code GA4-to-Managed-Warehouse path. CDN usage correlates with seats, while CDN spend has grown faster than seat MRR. Elyse will refine pricing options, competitor comparisons, usage segments, and outlier treatment before review with Ashley and Jeremy.\n\n## Keywords\nManaged warehouse, Bring-your-own warehouse, Usage-based pricing, GA4, BigQuery, Experiment pricing\n\n## Action Items\n**Elyse Fox**\nShare pricing analysis deck (08:02)\nRecalculate warehouse adoption (10:26)\nValidate warehouse adoption in Hex (22:38)\nDocument CDN usage (32:05)\nEvaluate BYOW pricing options (34:29)\nRemove usage outliers (35:04)\nDevelop pricing proposals (35:19)\n\n**Jeremy**\nReview GA4 warehouse opportunity (34:05)\n\n**Ashley Stirrup**\nReview pricing analysis with Elyse (35:19)",
+      "organizer": "ashley@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M8ZS2WMETRZWBBQYSM9F2WZK",
+      "source": "fireflies",
+      "title": "Weekly 1:1 Elyse/Ashley",
+      "date": "2026-12-08",
+      "duration_minutes": 30.1299991607666,
+      "summary": "# Weekly 1:1 Elyse/Ashley\nDate: 2026-12-08 | Duration: 30.1299991607666m\n\n## Summary\nThe discussion focused on redesigning pricing and packaging, especially for BYOW and enterprise expansion. A tiered model with 10 or 15 monthly experiments was considered, with 10 viewed as a reasonable starting point; usage above the cap could lead to a higher tier or a sales conversation. A BYOW model may include a $150 platform fee and $100 per seat, while an offer between Pro and Enterprise could address approximately $35,000–$40,000 accounts. Managed warehouse pricing would remain $150 per month for 5 million events, with usage-based charges beyond that. The team also discussed high-usage accounts, including one with 68 experiments, possible shared-logins, stronger managed warehouse onboarding, warehouse switching, and a free trial through the company site and AWS Marketplace. Analytics views should separate managed warehouse and BYOW revenue, while marketing tests will evaluate calls to action, sign-in designs, and customer segmentation. Elyse will prepare proposal slides and recommendations for Jeremy’s Friday review.\n\n## Keywords\nPricing strategy, Managed warehouse, Experiment usage, Usage-based billing, Onboarding optimisation, Contextual bandit\n\n## Action Items\n**Elyse Fox**\nConfirm managed warehouse usage percentage (06:59)\nPrepare pricing proposal slides (07:55)\nSend pricing proposal to Jeremy (07:55)\nReview high experiment usage accounts (10:36)\nInclude onboarding recommendations in proposal (13:57)\nSchedule pricing review with Jeremy (16:39)\nCreate warehouse adoption views (23:29)\nPush segmented experiment reporting (29:15)\n\n**Ashley Stirrup**\nAdjust calendar details for Jeremy pricing meeting (17:22)\nShare Hex adoption analysis with Elyse (23:41)",
       "organizer": "ashley@growthbook.io",
       "participants": 2,
       "summary_quality": "good"

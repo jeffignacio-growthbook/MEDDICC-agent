@@ -1,0 +1,18 @@
+{
+  "company": "SFDC + GrowthBook",
+  "slug": "sfdc-growthbook",
+  "last_etl_date": "2026-12-09T12:10:19.338823",
+  "calls": [
+    {
+      "id": "01M96C8QD426WVBEXXVZCWR8YM",
+      "source": "fireflies",
+      "title": "SFDC + GrowthBook Platform Walkthrough",
+      "date": "2026-12-08",
+      "duration_minutes": 43.27000045776367,
+      "summary": "# SFDC + GrowthBook Platform Walkthrough\nDate: 2026-12-08 | Duration: 43.27000045776367m\n\n## Summary\nThe discussion covered an eight-agent portfolio, including customer service, inbound and outbound sales, ITSM, and shopper agents. Salesforce-managed agents were prioritized because of ongoing two-week sprints and growing customer need, while a DIY path would let customers manage prompts and versions and add skills. Job-ready agents still require refinement, especially last-mile precision. Resolution rate was identified as the customer-service North Star, supported by dashboard metrics tracking value and adoption across entitled, enabled, active, and repeat users. The revenue model uses minimal base licensing, with revenue driven by successful resolutions and consumed credits. GrowthBook supports feature flags, experiments, targeted rollouts, guardrail alerts, and automatic rollback. Customer warehouse data remains customer-controlled through APIs and SDKs, with aggregate results transmitted. A Salesforce managed-agent pilot was proposed, while telemetry access, semantic-model connectivity, key metrics, and the cloud-versus-air-gap approach remain to be defined. A 30-minute follow-up was scheduled for December 17, with January continuation planned.\n\n## Keywords\nFeature flags, Agent experimentation, Managed agents, Telemetry, Product analytics, Data warehouse integration\n\n## Action Items\n**Manjeet Singh**\nDiscuss GrowthBook evaluation (39:18)\nSend follow-up note (40:21)\n\n**Andy Marshall**\nSend calendar invitation (41:33)",
+      "organizer": "marsh@growthbook.io",
+      "participants": 5,
+      "summary_quality": "good"
+    }
+  ]
+}
