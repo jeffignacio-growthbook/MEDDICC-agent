@@ -1,0 +1,18 @@
+{
+  "company": "Nooks + Growthbook",
+  "slug": "nooks-growthbook",
+  "last_etl_date": "2026-12-10T14:56:26.321799",
+  "calls": [
+    {
+      "id": "01M9BBQFWEPGYN710CT24R9N2Y",
+      "source": "fireflies",
+      "title": "Nooks + Growthbook Trial Kickoff",
+      "date": "2026-12-09",
+      "duration_minutes": 5.210000038146973,
+      "summary": "# Nooks + Growthbook Trial Kickoff\nDate: 2026-12-09 | Duration: 5.210000038146973m\n\n## Summary\nNooks’ initial workflow progressed successfully, including agreement acceptance and review of the Create and Private options, with Christian completing the initial configuration quickly. HubSpot integration was identified as the next step through Nooks Settings, Integrations, and Connect HubSpot, while Apollo and HubSpot connections are needed before a full walkthrough. Slack access remains partially unresolved because Christian could not add Jeff Ignacios without admin permissions, so Lauren planned to try. The team accepted Lauren’s Loom recordings as an interim setup path, with Slack available for follow-up questions. Tomorrow’s sync will remain optional and may be replaced by asynchronous work if integrations are completed. Remaining setup includes selecting phone numbers, configuring the dialer, and confirming that sequence steps and overdue Apollo call tasks pull into Nooks. Task syncing must be validated because sequence configuration may affect behavior.\n\n## Keywords\nNooks, Apollo integration, HubSpot integration, RevOps, Loom setup videos, Sales dialler\n\n## Action Items\n**Lauren Zernov**\nAdd Jeff Ignacios to Slack channel (02:14)\nProvide Jake with Loom videos (02:27)\nHelp Jeff resolve integration issues (03:26)\nReview Jake’s Nooks configuration (04:31)\n\n**Jeff Ignacios**\nConnect Apollo integration (02:27)\nConnect HubSpot integration (02:27)\n\n**Jake Stangl**\nReview Loom setup videos (02:45)\nConfigure Nooks workspace (02:45)\nSelect phone numbers (04:01)\nConfigure dialler (04:01)\nVerify Apollo sequence steps (04:01)",
+      "organizer": "jake@growthbook.io",
+      "participants": 4,
+      "summary_quality": "good"
+    }
+  ]
+}

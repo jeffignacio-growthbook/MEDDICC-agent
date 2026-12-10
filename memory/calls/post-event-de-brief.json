@@ -1,0 +1,18 @@
+{
+  "company": "Post-Event De-Brief",
+  "slug": "post-event-de-brief",
+  "last_etl_date": "2026-12-10T14:56:26.330228",
+  "calls": [
+    {
+      "id": "01M9E16EPFDCREXE9VNRPK1A38",
+      "source": "fireflies",
+      "title": "Post-Event De-Brief: AWS re:Invent",
+      "date": "2026-12-09",
+      "duration_minutes": 20,
+      "summary": "# Post-Event De-Brief: AWS re:Invent\nDate: 2026-12-09 | Duration: 20m\n\n## Summary\nThe team reviewed AWS event performance, including 272 ICP visits, more than 500 scans, 17 onsite demos, and one opportunity that progressed beyond meeting setup. Attendees showed stronger feature-flag awareness, higher ICP representation, and more substantive conversations, including discussions with Snap and Booking.com about mature in-house experimentation platforms. Challenges included limited booth visibility, adapting to non-standard personas, capturing notes during busy traffic, and discovering conference-tool features late. Claude helped Scott research incomplete lead information, qualify contacts, create meeting descriptions, and handle time-zone conversions. The team favored renewing AWS sponsorship, while also evaluating Google Next and Microsoft Ignite, improved booth placement, dedicated meeting spaces, visual demos, and stronger giveaway incentives. Follow-up actions included lead distribution, personalized outreach for referral contacts, DoorDash incentives, event-photo uploads, and prompt Brex expense submission.\n\n## Keywords\nAWS re:Invent, Event debrief, Lead qualification, Experimentation platforms, Booth strategy, Demo follow-up\n\n## Action Items\n**Ashley Stirrup**\nCoordinate AWS partner booth placement (04:24)\nEvaluate Google Next and Microsoft Ignite (16:52)\n\n**Logan Bates**\nAdd Jake Heier to Fly demo programme (11:06)\n\n**Sales team**\nAssign qualified AWS re:Invent leads (17:36)\nFollow up with qualified AWS re:Invent leads (17:36)\n\n**Lyndsie Berens**\nSend reduced giveaway prospect list (18:45)\n\n**All event participants**\nShare event photos (19:20)\nSubmit event expense reports (19:20)",
+      "organizer": "scott.keller@growthbook.io",
+      "participants": 10,
+      "summary_quality": "good"
+    }
+  ]
+}

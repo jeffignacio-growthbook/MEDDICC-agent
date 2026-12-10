@@ -1,7 +1,7 @@
 {
   "company": "GrowthBook Meeting",
   "slug": "growthbook-meeting",
-  "last_etl_date": "2026-11-28T08:33:39.577048",
+  "last_etl_date": "2026-12-10T14:56:26.319172",
   "calls": [
     {
       "id": "01M3SZ5H2JHRZVTRH49H9DGAFB",
@@ -23,6 +23,17 @@
       "summary": "# GrowthBook Meeting\nDate: 2026-11-27 | Duration: 11.930000305175781m\n\n## Summary\nNo summary available",
       "organizer": "jake.stangl@growthbook.io",
       "participants": 3,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M8V01AWHBV6HBQX59T01N5Y9",
+      "source": "fireflies",
+      "title": "GrowthBook Meeting",
+      "date": "2026-12-10",
+      "duration_minutes": 10.4399995803833,
+      "summary": "# GrowthBook Meeting\nDate: 2026-12-10 | Duration: 10.4399995803833m\n\n## Summary\nThe project is at an early stage, with experiments dependent on access to testing capability and website agency involvement not yet active. Website-based testing on WordPress is confirmed, with two or three expected users and approximately 50,000 monthly visits. Compliance work remains open: James Shannon must correct and repost the supplier questionnaire, information technology review is pending, a DPIA screener is likely, and legal review will follow information technology sign-off. The Pro option costs $40 per user per month, while Enterprise may better support security reviews, contracting, DPA work, and legal involvement. No internal budget has been established, and Lucy’s direct manager holds budget authority. The original pre-Christmas setup target is unrealistic; early Q1, described as January, is preferred but not confirmed. James will provide enterprise pricing and a proposed commercial structure, while Lucy will continue internal reviews and Rémy Marin will assess technical compatibility.\n\n## Keywords\nDPIA, supplier due diligence, Enterprise plan, WordPress, website experimentation, information security\n\n## Action Items\n**James Shannon**\n- Correct supplier questionnaire (00:51)\n- Prepare Enterprise pricing (08:44)\n- Send commercial information (08:44)\n- Include contracting and DPA support information (08:44)\n\n**Lucy Hurwood**\n- Complete information technology review (02:31)\n- Address DPIA or data-storage questions (02:31)\n- Send agreement to legal team (02:31)\n\n**Rémy Marin**\n- Assess GrowthBook compatibility with WordPress (09:36)\n- Share technical requirements or limitations (09:36)",
+      "organizer": "jake.stangl@growthbook.io",
+      "participants": 4,
       "summary_quality": "good"
     }
   ]

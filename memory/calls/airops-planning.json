@@ -1,7 +1,7 @@
 {
   "company": "AirOps Planning",
   "slug": "airops-planning",
-  "last_etl_date": "2026-12-02T22:13:31.656285",
+  "last_etl_date": "2026-12-10T14:56:26.322311",
   "calls": [
     {
       "id": "01KJXC5337E7411SK81AZFNK3P",
@@ -221,6 +221,17 @@
       "date": "2026-12-02",
       "duration_minutes": 64.38999938964844,
       "summary": "# AirOps Planning\nDate: 2026-12-02 | Duration: 64.38999938964844m\n\n## Summary\nThe team reviewed conversion performance and identified compare pages as strong performers at 5.5%, while blog conversion remained low at 0.2%. The Get Started page reached approximately 13%, prompting a recommendation to direct qualified Insights visitors there. Homepage and pricing pages generated substantial activity but lacked button-level tracking, and 62% of pricing visitors showed no observed action. Pricing sent only 2% of visitors to the demo page, although 32% of those demo visitors booked, creating an opportunity to clarify CTAs and reduce booking friction. Priorities included persistent Insights CTAs, clearer enterprise and self-hosting pathways, Plausible CTA tracking, measurable self-host conversions, and correcting 404 traffic distortions. Organic clicks to Insights and the blog rose from approximately 230 per week in June to 1,300. Q1 planning will consider security, self-hosting, agentic workflows, and conversion improvement while maintaining content momentum.\n\n## Keywords\nPlausible conversion tracking, Self-hosted adoption, Insights CTA optimisation, Pricing-page UX, AI search visibility, SEO content growth\n\n## Action Items\n**Karen Henke**\nSend pricing-page UX changes to Yusuf (28:06)\nInclude sticky pricing-plan header issue in Yusuf request (31:35)\nWrite website security-page content (01:01:14)\nShare security-page content with Jeremy and Graham (01:01:26)\n\n**Emmy Sharp**\nUpdate Insights article template (20:18)\nUpdate Gem Ops brand-facts source (01:00:36)\n\n**Jason Faber**\nInvestigate Athena account credit-limit issue (47:31)\nObtain Athena credit pricing (48:01)\n\n**Jack Virag**\nImplement Plausible tracking (24:50)\nImprove agent-guide discoverability (52:49)\nReduce agent-guide context length (52:49)\nImplement Plausible metrics (57:28)\nComplete CMS migration for comparison pages (57:28)\nReview visual-editor page updates (58:00)",
+      "organizer": "ashley@growthbook.io",
+      "participants": 7,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M8ZS2WMR239H39K52AP738F8",
+      "source": "fireflies",
+      "title": "AirOps Planning",
+      "date": "2026-12-09",
+      "duration_minutes": 61.79999923706055,
+      "summary": "# AirOps Planning\nDate: 2026-12-09 | Duration: 61.79999923706055m\n\n## Summary\nThe discussion centered on using AEO and selective PR to expand GrowthBook’s positioning beyond A/B testing into product analytics, feature flags, and AI-native development. Product analytics and pro-business growth were identified as priorities, while declining free signups highlighted the need to strengthen the PLG path and clarify free code-based feature flags versus the GrowthBook application. The team agreed to shift content from discovery toward product use cases, bridge content, stronger CTAs, signup paths, and demo requests. Measurement remains incomplete: demo requests rose from 11 to 16 in the latest comparison, while Plausible tracking on GrowthBook.io was still blocked. New topic sheets will identify audience, funnel stage, intended offer, and content format. The team also planned competitor research, updated comparison pages, ongoing product-fact maintenance, better CTA auditing, and improved governance for content tags.\n\n## Keywords\nAEO, Feature flagging, Product analytics, AI-assisted signups, Content conversion, Gem Ops\n\n## Action Items\n**Guy**\nPush Plausible tracking code (11:16)\n\n**Unassigned**\nAudit high-traffic pages (28:07)\n\n**Jack Virag**\nMeet with Jason (39:16)\nRebuild Gem Ops topic sheet (51:18)\nAdd audience and conversion pathway (51:49)\nTag type-safe SDK article (57:38)\n\n**Jason Faber**\nMeet with Jack (39:16)\nLead human-written content planning (39:16)\nIdentify product-update topics (39:57)\n\n**Emmy Sharp**\nMaintain GrowthBook brand facts (54:34)\n\n**Karen Henke**\nReview revised topic sheet (51:18)\n\n**Unassigned**\nDefine controlled blog tag set (57:55)",
       "organizer": "ashley@growthbook.io",
       "participants": 7,
       "summary_quality": "good"

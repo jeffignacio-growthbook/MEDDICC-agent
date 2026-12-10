@@ -1,0 +1,18 @@
+{
+  "company": "Dan <> Forrest",
+  "slug": "dan-forrest",
+  "last_etl_date": "2026-12-10T14:56:26.321497",
+  "calls": [
+    {
+      "id": "01M9E1EMR8GXP99Q7G11J2SGCE",
+      "source": "fireflies",
+      "title": "Dan <> Forrest - Pricing Update",
+      "date": "2026-12-09",
+      "duration_minutes": 14.180000305175781,
+      "summary": "# Dan <> Forrest - Pricing Update\nDate: 2026-12-09 | Duration: 14.180000305175781m\n\n## Summary\nThe commercial proposal was revised to include read-only access without a separate upcharge: pricing is $1,000 per seat at 100 seats, $800 per seat at 200 seats, and 300 seats at no additional charge. Tea House is still collecting engineering and product feedback to determine year-one and year-two seat requirements, with 50- and 75-seat scenarios under consideration. California sales-tax treatment is creating December urgency because SaaS businesses in California are expected to charge tax beginning January 1, potentially adding approximately 7–10% to cost; year-two treatment remains under review. Tea House prefers a 2026 agreement start and will seek guidance from tax advisers. Case-study and logo participation will likely be handled as a best-effort understanding rather than contract terms. Tea House will consolidate seat feedback, seek Justin’s input, and report back by Friday. A follow-up negotiation session with the manager is targeted for next week, while technical trial discussions continue in parallel.\n\n## Keywords\nSeat pricing, read-only seats, sales tax, contract negotiation, order form, engineering leadership\n\n## Action Items\n**Forrest**\nCollect feedback on seat requirements (02:02)\nClarify tax treatment (07:41)\nPresent updated proposal (07:41)\nSend Slack update on technical trial (13:36)\n\n**Dan Wathne**\nSchedule working session (08:15)\nCoordinate Friday check-in coverage (12:57)",
+      "organizer": "dan@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    }
+  ]
+}

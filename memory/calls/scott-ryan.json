@@ -1,7 +1,7 @@
 {
   "company": "Scott & Ryan",
   "slug": "scott-ryan",
-  "last_etl_date": "2026-10-29T06:37:21.714875",
+  "last_etl_date": "2026-12-10T14:56:26.330536",
   "calls": [
     {
       "id": "01KTMBGKNRFSK9N0ZZPP4BE7C2",
@@ -93,6 +93,17 @@
       "summary": "# Scott & Ryan\nDate: 2026-10-28 | Duration: 1m\n\n## Summary\nNo summary available",
       "organizer": "scott.keller@growthbook.io",
       "participants": 1,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M9DXP8WC929CDPET29SB4VGA",
+      "source": "fireflies",
+      "title": "Scott & Ryan",
+      "date": "2026-12-09",
+      "duration_minutes": 32,
+      "summary": "# Scott & Ryan\nDate: 2026-12-09 | Duration: 32m\n\n## Summary\nThe discussion covered Q4 pipeline progress, risks, and next-quarter priorities. Washington Post moved to commit at an approximate $120K value, with security and procurement approved, though year-end timing is threatened by champion availability. Expedia reached procurement, Hugo advanced toward signature at $64.5K, and Forest was discussed at approximately $69.5K. Jonas may provide portfolio-company introductions through a potential master agreement and opt-in structure. OLX remains in signature but faces weak engagement, while Natera reduced scope to 15 users and challenged the latest $54.4K price. CarGurus expects a POC kickoff next week, with testing potentially beginning before year-end. The broader pipeline could support $430K–$450K if targeted opportunities close. The team also discussed extending concessions into January, focusing on Home Depot and UPS, and using Washington Post and Boston Globe progress to pursue major media publishers.\n\n## Keywords\nGrowthBook, Sales pipeline, Proof of concept, Enterprise agreements, A/B testing, Procurement\n\n## Action Items\n**Scott Keller**\nPresent GrowthBook (05:03)\nDefine Jonas master-agreement structure (06:09)\nReview Washington Post proof-of-concept results (12:39)\nDiscuss OLX Group opportunity (17:03)\nHold Hugo executive-buyer meeting (17:43)\nUpdate Natera opportunity value (21:59)\nSend Natera final proposal (24:45)\nConfirm CarGurus proof-of-concept kickoff (26:02)\nLaunch CarGurus tests (28:59)\nHold Home Depot call (30:06)\nFollow up with Washington Post (31:43)",
+      "organizer": "scott.keller@growthbook.io",
+      "participants": 2,
       "summary_quality": "good"
     }
   ]

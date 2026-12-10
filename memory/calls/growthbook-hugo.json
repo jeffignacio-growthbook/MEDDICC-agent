@@ -1,0 +1,18 @@
+{
+  "company": "GrowthBook + Hugo",
+  "slug": "growthbook-hugo",
+  "last_etl_date": "2026-12-10T14:56:26.322975",
+  "calls": [
+    {
+      "id": "01M9E99JXHD8X9RM5QQEXP5M5H",
+      "source": "fireflies",
+      "title": "GrowthBook + Hugo: Enterprise proposal review",
+      "date": "2026-12-09",
+      "duration_minutes": 7,
+      "summary": "# GrowthBook + Hugo: Enterprise proposal review\nDate: 2026-12-09 | Duration: 7m\n\n## Summary\nThe pilot was extended through December 31 by Scott Keller to prevent interruption and support upcoming real-data testing. Colleen Poynton expected the first substantive pilot experiment to launch Monday, following completion of an earlier implementation-verification experiment, and reported that experiment setup had gone smoothly with no concerns identified, pending legal review. The team planned to begin with six seats rather than the eleven-seat outer-edge estimate, adding seats later as usage grows with prorated charges. Starting with six seats preserves the existing $10,000 discount within the 1-to-25-seat range. Scott Keller will send a two-page order form referencing the underlying agreement, and Colleen Poynton will submit the materials to counsel. Legal review was expected within one week maximum, with Scott offering same-day responses to questions. Enablement was tentatively scheduled for Monday at noon, with Friday afternoon or Monday morning also discussed; Colleen will confirm whether Tuesday is needed, and the session will be shared and recorded.\n\n## Keywords\nEnterprise proposal, Seat planning, Pilot experiment, Order form, Legal review, Enablement session\n\n## Action Items\n**Scott Keller**\nSend two-page order form (02:54)\nSchedule enablement session (05:42)\n\n**Colleen Poynton**\nConfirm enablement session timing (05:33)\nShare enablement invitation (05:51)\nSubmit order form to legal counsel (03:35)",
+      "organizer": "scott.keller@growthbook.io",
+      "participants": 4,
+      "summary_quality": "good"
+    }
+  ]
+}

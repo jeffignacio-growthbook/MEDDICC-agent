@@ -1,0 +1,18 @@
+{
+  "company": "FW",
+  "slug": "fw",
+  "last_etl_date": "2026-12-10T14:56:26.330079",
+  "calls": [
+    {
+      "id": "01M92G1XZ12396JY07KH5AKTG9",
+      "source": "fireflies",
+      "title": "FW: Experimentation tool: Growthbook Technical demo",
+      "date": "2026-12-09",
+      "duration_minutes": 62.38999938964844,
+      "summary": "# FW: Experimentation tool: Growthbook Technical demo\nDate: 2026-12-09 | Duration: 62.38999938964844m\n\n## Summary\nGrowthBook is under technical evaluation as a potential replacement for the existing experimentation tool, with Adobe Target compatibility required while both platforms operate side by side through 2027. Its open-source model and self-hosting option appeal to Home Depot, while managed cloud remains available. The platform uses warehouse-native analysis, querying BigQuery and joining SDK exposure data with conversion and behavioral metrics. Feature flags support progressive rollouts, deterministic assignment, JSON payloads, and targeting through custom attributes such as SKU, category, product type, and customer classification. Edge decisioning is designed for approximately 5 milliseconds or less after configuration is available, but hands-on testing is still required. Remote groups, proxy deployment, audience signals, JavaScript injection, and edge-call restrictions remain design considerations. Scott has already tested local Docker and Pro environments. Next steps include PSRP approval before an on-site proof of concept, traffic SRE coordination, latency and feature testing, hosting comparisons, and providing Home Depot’s organization ID for enterprise licensing.\n\n## Keywords\nGrowthBook, Adobe Target migration, Feature flags, Edge decisioning, Warehouse-native experimentation, BigQuery integration\n\n## Action Items\n**Logan Bates**\nSend Home Depot documentation comparing deployment models (07:27)\nSend remote groups documentation (54:07)\nIssue enterprise license key (01:00:17)\n\n**Graham David**\nCoordinate visitor identity discussion (16:24)\nCoordinate custom attributes discussion (58:48)\n\n**Odell Mizrahi**\nCoordinate latency and decisioning testing (57:38)\nCoordinate edge restrictions review (58:48)\n\n**SSC-D9-Everglades / Home Depot**\nComplete PSR/PSRV approval (57:51)\nRun GrowthBook proof of concept (57:51)\nProvide GrowthBook organisation ID (01:00:22)\n\n**Scott Keller**\nSend deployment comparison email (01:00:05)",
+      "organizer": "scott.keller@growthbook.io",
+      "participants": 19,
+      "summary_quality": "good"
+    }
+  ]
+}

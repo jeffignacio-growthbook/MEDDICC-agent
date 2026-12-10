@@ -1,7 +1,7 @@
 {
-  "company": "Sales & Marketing",
+  "company": "Sales <> Marketing",
   "slug": "sales-marketing",
-  "last_etl_date": "2026-11-10T07:53:37.512888",
+  "last_etl_date": "2026-12-10T14:56:26.331493",
   "calls": [
     {
       "id": "01KPQQ45K217FYJM2D2Y5G20Z5",
@@ -166,6 +166,17 @@
       "summary": "# Sales & Marketing Funnel Review\nDate: 2026-11-04 | Duration: 65m\n\n## Summary\nThe team set a $3M new ARR target for the quarter, excluding Anthropic, with a potential company outcome above $20M and roughly 3× year over year. The quarter began with approximately $12M of pipeline, providing 4× coverage, but much of it was early-stage, concentrated in discovery and technical evaluation, and weighted lightly. Sales will treat December 31 as the practical year-end, prioritize November and December opportunities, and use January to continue building results. New business is expected to carry the target because expansion activity is stronger but its upside remains uncertain. Demand-generation priorities include near-term inbound programs, conversion-focused paid campaigns, event-lead reactivation, and AWS re:Invent meetings. The team also proposed customer-led technical programming, discovery-call analysis, and smaller customer sessions such as a Breeze discussion. Pipeline hygiene requires attention, with approximately $1M potentially inactive or overstated, while Christian and Dan’s pipelines received particular scrutiny. EMEA capacity and expansion coverage will also be reviewed.\n\n## Keywords\nSales pipeline, ARR target, Lead generation, AWS re:Invent, CRM hygiene, Demand generation\n\n## Action Items\n**Ryan McGurk**\nSet internal quarterly target (02:34)\nOrganise pipeline brainstorming session (23:03)\nMeet with Christian to review pipeline (22:33)\n\n**Unassigned**\nReview Omni conversion opportunity (09:12)\n\n**Jeff Ignacio**\nCollect sales representatives’ forecasts (18:33)\nReview overall pipeline (19:02)\n\n**Lyndsie Berens**\nReview conversion-focused advertising opportunities (23:40)\nShare AWS re:Invent outreach resources (24:22)\n\n**Ashley Stirrup**\nJoin pipeline brainstorming session (25:26)",
       "organizer": "ryan.mcgurk@growthbook.io",
       "participants": 4,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M9DTAN5VBVWM6PV2FYT2ZX1D",
+      "source": "fireflies",
+      "title": "Sales <> Marketing Sync",
+      "date": "2026-12-09",
+      "duration_minutes": 27,
+      "summary": "# Sales <> Marketing Sync\nDate: 2026-12-09 | Duration: 27m\n\n## Summary\nThe team confirmed a Breeze webinar for January 21, covering Claude, automation, and Breeze’s scalable experimentation program, while planning a Wikimedia Foundation webinar for April and developing February–March topics. HubSpot parent-child account rules will clarify ownership, keep acquired companies separate, and still require manual assignment. Rio lead scoring will prioritize developers active in the last 30 days, de-anonymized developers, and de-anonymized buyers, with human validation needed because of tracking limitations and anomalous activity. Security messaging will emphasize GrowthBook’s open-source inspectability, shipped application-code controls, planned SDK and MFA improvements, and the SOC 2 Type 2 report in the Trust Center. Customer initiatives include re-engaging dormant demo accounts, expanding contract-based customer stories, pursuing podcast guests, and producing short video testimonials.\n\n## Keywords\nParent–child account hierarchy, HubSpot ownership, Rio lead scoring, AI BDR, Security enablement, Customer testimonials\n\n## Action Items\n**Jacqueline**\n- Launch January 21 Breeze webinar landing page (00:00)\n- Publish webinar assets (00:00)\n- Share progress updates in sales channel (00:00)\n\n**Lyndsie Berens**\n- Share parent–child account hierarchy rules (03:29)\n- Share association guide (03:29)\n- Run Rio lead-scoring training (15:32)\n- Prepare security messaging (21:26)\n- Add security slide to sales deck workflow (21:26)\n\n**Sales Team**\n- Associate parent and child accounts in HubSpot (04:03)\n- Assign responsible reps to child accounts (04:03)\n\n**Chris Newton**\n- Update team on Rio lead-score distribution (10:24)\n- Determine Tier A Rio account allocation (11:54)\n- Send customer-content opportunity list to reps (25:58)\n- Identify companies for customer content (25:58)\n\n**Ashley Stirrup**\n- Publish Rio organisation-chart skill in Claude (11:40)\n- Develop individual lead scoring (15:14)\n- Select customer video testimonial accounts (26:16)\n- Coordinate customer video firm (26:16)\n\n**Ryan McGurk**\n- Collect security questions from contracting (22:50)\n- Consolidate security answers (22:50)\n\n**Rémy Marin**\n- Gather security answers from previous RFPs (23:10)\n- Validate security answers with Legal (23:10)\n\n**Logan Bates**\n- Gather security answers from previous RFPs (23:10)\n- Validate security answers with Legal (23:10)\n\n**Jake Stangl**\n- Identify dormant large-account opportunities (24:22)\n- Coordinate AE follow-ups (24:22)\n- Develop re-engagement plan (24:22)",
+      "organizer": "scott.keller@growthbook.io",
+      "participants": 20,
       "summary_quality": "good"
     }
   ]

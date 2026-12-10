@@ -1,0 +1,18 @@
+{
+  "company": "GlossGenius<>GrowthBook -",
+  "slug": "glossgenius-growthbook",
+  "last_etl_date": "2026-12-10T14:56:26.321654",
+  "calls": [
+    {
+      "id": "01M9BE335SKR0M5600RA349CT6",
+      "source": "fireflies",
+      "title": "GlossGenius<>GrowthBook -",
+      "date": "2026-12-09",
+      "duration_minutes": 30.219999313354492,
+      "summary": "# GlossGenius<>GrowthBook -\nDate: 2026-12-09 | Duration: 30.219999313354492m\n\n## Summary\nThe team confirmed that feature-flag evaluations flow through a centralized internal wrapper and server-side service, so changing the SDK there will move backend consumers to GrowthBook together; shadow reads and writes are not considered necessary. Segment will continue sending events to Snowflake, allowing GrowthBook and existing GrowthBook analyses to use consistent exposure data. Before cutover, the team will import EPO flags, experiments, and configurations into GrowthBook and rerun the importer for updates, while existing EPO experiments can finish. The cutover date is not scheduled, and new flags after cutover should be created in GrowthBook. Engineering integration and product experimentation sessions will be scheduled closer to migration. A Slack support channel is pending, and Kesavan will escalate an importer issue involving unexpectedly inlined saved groups. Jessi is expected to support urgent integration work while Kesavan is unavailable.\n\n## Keywords\nFeature-flag migration, GrowthBook, EPO, Experimentation, Snowflake, Segment\n\n## Action Items\n**Sami Taha**\n- Post Slack channel details (15:40)\n\n**Jake Heier**\n- Send Slack invitation (16:04)\n- Send recap email (16:04)\n\n**Kesavan Kushalnagar**\n- Report importer issue (17:03)\n\n**Chris Sanders**\n- Schedule onboarding sessions (18:21)",
+      "organizer": "jake@growthbook.io",
+      "participants": 9,
+      "summary_quality": "good"
+    }
+  ]
+}

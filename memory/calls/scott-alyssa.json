@@ -1,7 +1,7 @@
 {
   "company": "Scott / Alyssa",
   "slug": "scott-alyssa",
-  "last_etl_date": "2026-08-05T15:57:31.346938",
+  "last_etl_date": "2026-12-10T14:56:26.329851",
   "calls": [
     {
       "id": "01KWYRH2N9JWZ6456ZGWZR6AJT",
@@ -13,7 +13,19 @@
       "organizer": "alyssa@growthbook.io",
       "participants": 2,
       "keywords": "AI tracing, product marketing, version release, Growthbook positioning, tutorial creation, user outreach",
-      "action_items": "\n**Alyssa Nicoll**\nSend AI tracing documentation to Scott and others for review and obtain Graham's sign-off to proceed with website inclusion (13:47)\nWrite and submit a tutorial on Mint Mines SDK for documentation and tutorial dropdown, then create a GitHub pull request tagging Madhu for review and plan promotion via social media and cross-linking (21:00)\nCreate a distribution and cross-linking plan for tutorials and documentation to maximize reach and engagement (23:45)\nDevelop a developer relations goal framework document with no more than three priorities aligned with Scott's marketing goals, then coordinate review with Ashley and Scott (38:53)\n\n**Scott Bailey**\nShare the draft product marketing plan and marketing board access with Alyssa for review and alignment on strategic priorities (38:48)\nUpdate the event description for the upcoming call with Graham and Jeremy to clarify product version positioning and feature messaging (26:45)\nContinue improving the demo environment for sales purposes, focusing on onboarding wizard and integration stories (34:50)\n\n**Scott Bailey & Alyssa Nicoll**\nPrepare for upcoming meeting with Graham, Jeremy, and Ashley to discuss 5.0 version positioning, feature readiness, and marketing message definition (27:28)\n\n**Alyssa Nicoll & Elise**\nContinue user outreach for visual editor feedback through direct messages and email communications (25:45)\n"
+      "action_items": "\n**Alyssa Nicoll**\nSend AI tracing documentation to Scott and others for review and obtain Graham's sign-off to proceed with website inclusion (13:47)\nWrite and submit a tutorial on Mint Mines SDK for documentation and tutorial dropdown, then create a GitHub pull request tagging Madhu for review and plan promotion via social media and cross-linking (21:00)\nCreate a distribution and cross-linking plan for tutorials and documentation to maximize reach and engagement (23:45)\nDevelop a developer relations goal framework document with no more than three priorities aligned with Scott's marketing goals, then coordinate review with Ashley and Scott (38:53)\n\n**Scott Bailey**\nShare the draft product marketing plan and marketing board access with Alyssa for review and alignment on strategic priorities (38:48)\nUpdate the event description for the upcoming call with Graham and Jeremy to clarify product version positioning and feature messaging (26:45)\nContinue improving the demo environment for sales purposes, focusing on onboarding wizard and integration stories (34:50)\n\n**Scott Bailey & Alyssa Nicoll**\nPrepare for upcoming meeting with Graham, Jeremy, and Ashley to discuss 5.0 version positioning, feature readiness, and marketing message definition (27:28)\n\n**Alyssa Nicoll & Elise**\nContinue user outreach for visual editor feedback through direct messages and email communications (25:45)\n",
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M8ZAHC1Z4JD7GWFJNNB1M2AR",
+      "source": "fireflies",
+      "title": "Scott / Alyssa 1:1",
+      "date": "2026-12-09",
+      "duration_minutes": 42.5099983215332,
+      "summary": "# Scott / Alyssa 1:1\nDate: 2026-12-09 | Duration: 42.5099983215332m\n\n## Summary\nThe discussion established the scope for 2027 planning, informed by research across fifteen companies and the need for whole-team participation. It explored varying definitions of community, including owned audiences, contributors, advocates, and shared experimentation practice, while proposing a GrowthBook-centered space where developers learn, build, and share online and in person. Education was positioned as the entry point because developers already use feature flags and face an experimentation education gap. Existing documentation, guides, podcasts, and demos are strong, but they lack a clear developer front door. A canonical, cloneable ecommerce sample app was proposed to support installation, learning, and human or agent assistance. Developer reach plans include three-to-five conferences, twenty submitted talks, and a long-form course. Measurement discussions moved beyond copied prompts toward in-product activity, API or MCP usage, and pipeline alignment. The role was reframed around developer awareness and education, with near-zero engineering cost, tactic-level metrics, business connections, and revised plans after feedback.\n\n## Keywords\nDeveloper education, Engaged developer audience, Experimentation, Community strategy, Agent guides, Marketing metrics\n\n## Action Items\n**Alyssa Nicoll**\nCreate canonical e-commerce application (11:15)\nUpdate presentation (28:25)\nReview meeting transcript (28:25)\nReframe programme goal (34:04)\nMap activities to outcomes (35:14)",
+      "organizer": "alyssa@growthbook.io",
+      "participants": 3,
+      "summary_quality": "good"
     }
   ]
 }

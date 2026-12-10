@@ -1,7 +1,7 @@
 {
   "company": "GrowthBook x Breeze Airways",
   "slug": "growthbook-x-breeze-airways",
-  "last_etl_date": "2026-11-18T08:02:54.659178",
+  "last_etl_date": "2026-12-10T14:56:26.332210",
   "calls": [
     {
       "id": "01M731A13VGAMVGW0TQEF4QCM8",
@@ -10,6 +10,17 @@
       "date": "2026-11-17",
       "duration_minutes": 32.880001068115234,
       "summary": "# GrowthBook x Breeze Airways: Webinar Theme Sync\nDate: 2026-11-17 | Duration: 32.880001068115234m\n\n## Summary\nThe discussion planned a flexible webinar covering Claude experimentation workflows, a custom stakeholder-facing portal using dimension-based result slicing and GrowthBook API integration, experimentation culture, and engineering enablement through feature-flag guidance and the Conversational Cloud Code plugin. Two people currently design between 5 and 14 experiments monthly, while teams continue developing their testing maturity and increasingly use non-inferiority tests. AI has documented experimentation guidance, strengthened junior contributors’ test plans, and increased demand for analytics and data, with two additional headcount planned. A revised authentication test produced positive results for mobile, while the web test was expected to finish within one week. The business context included approaching four profitability quarters, 40–50% annual growth, and sustained conversion rates. Webinar preparation includes an outline, abstract, title, slide review, rehearsal, marketing support, scheduling, and follow-up communication.\n\n## Keywords\nExperimentation culture, Claude Code, Feature flags, Non-inferiority testing, Experimentation ROI, GrowthBook API\n\n## Action Items\n**Merritt**\nReview webinar outline (24:40)\nProvide headshot (25:22)\n\n**Lyndsie Berens**\nSend presentation template (24:40)\nShare webinar schedule (25:55)\n\n**Jacqueline Thomson**\nArrange review meetings (25:55)\n\n**Ashley Stirrup**\nPrepare webinar outline (30:40)",
+      "organizer": "jacqueline@growthbook.io",
+      "participants": 4,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M8ZS2WMWW65QV4ESCST9PE08",
+      "source": "fireflies",
+      "title": "GrowthBook x Breeze Airways: Webinar Content Review",
+      "date": "2026-12-09",
+      "duration_minutes": 30.020000457763672,
+      "summary": "# GrowthBook x Breeze Airways: Webinar Content Review\nDate: 2026-12-09 | Duration: 30.020000457763672m\n\n## Summary\nThe discussion covered preparation for a 30–40-minute webinar with 15–20 slides, questions, and abstract-driven content that can be polished later. The presentation will include a growth story using revenue growth, test-volume history, and the transition to workflow automation, plus an authentication-method experiment involving social-login removal across web and app iterations. AI automation uses context engineering, with Claude supporting power analysis, experiment-rule creation, feature-flag activation, screenshots, and workflow execution, while human review and red-team checks remain mandatory. Documentation and planning have become more thorough, statistical corrections such as Bonferroni and Benjamini-Hochberg were formalized, and demand increased after automation. Digital analytics hiring is planned, with the current two-person team expected to double next year. Feature-flag adoption is expanding through GrowthBook, small-rocks delivery, and onboarding guides. ROI storytelling, testing-council administration, shared experimentation plugins, and the January 21 webinar were also discussed, with January 8 suggested as a milestone and a Zoom rehearsal planned.\n\n## Keywords\nAI-assisted experimentation, Feature flags, Context engineering, Experimentation ROI, Testing governance, Digital analytics plugins\n\n## Action Items\n**Merritt**\nRefine webinar content (03:01)\nExplain Breeze feature strategy (18:09)\nValidate draft ROI figures (18:39)\nAdd experiment case study (22:20)\nPrepare 10 slides (27:35)\nComplete webinar slide deck (29:09)\n\n**GrowthBook webinar team**\nPromote webinar (27:15)\nSchedule final walkthrough (27:15)\n\n**Jacqueline Thomson**\nShare meeting notes (28:30)\n\n**Ashley Stirrup**\nModerate January webinar (28:55)",
       "organizer": "jacqueline@growthbook.io",
       "participants": 4,
       "summary_quality": "good"

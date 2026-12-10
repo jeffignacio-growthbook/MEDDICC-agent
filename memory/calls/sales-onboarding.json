@@ -1,7 +1,7 @@
 {
   "company": "Sales Onboarding",
   "slug": "sales-onboarding",
-  "last_etl_date": "2026-09-03T06:04:10.816300",
+  "last_etl_date": "2026-12-10T14:56:26.332537",
   "calls": [
     {
       "id": "01M0TD2PTQP23YB9BKXP1TX4SA",
@@ -34,6 +34,17 @@
       "summary": "# Sales Onboarding: Overview of Current Sales Process and Sales Tools\nDate: 2026-08-26 | Duration: 67m\n\n## Summary\nThe meeting addressed key improvements in the sales process and forecasting framework, emphasizing standardized deal stages and qualification criteria to enhance sales tracking and accuracy. A balance of art and science in forecasting was discussed, outlining the timeliness of closed deals and necessary updates for pipeline management. Various tools were evaluated, including HubSpot as the primary CRM, along with Apollo for sales sequencing and Fireflies for transcription, aiming to reduce redundancy and improve data quality. Additionally, challenges in managing multinational accounts were highlighted, with plans to define clearer parent-child relationships for improved coordination. The team also emphasized the importance of training new reps on business conversations and consultative selling to better support customers.\n\n## Keywords\nHubSpot, Medic framework, sales forecasting, Apollo, multinational accounts, sales sequencing\n\n## Action Items\n\n**Jake Heier**\nShare the discovery question deck to support onboarding and reference for new sales reps (02:11)\nConduct an additional training session on Retool license creation and Vanta tool usage, bundled with the upcoming pricing training session (56:44)\nEnsure email integration setup between Apollo and HubSpot for automated lead creation and activity tracking (52:43)\n\n**Jeff Ignacio and Ryan McGurk**\nDefine and document outbound sales flow processes for new sales reps and refine forecasting and pipeline management best practices (21:31)\nCollaborate with Ashley and Chris to establish rules of engagement and account structures for multinational customers to prevent conflicts and clarify ownership (31:46)\nLead the team effort to standardize on a single conversational intelligence tool (Apollo or Fireflies) based on metadata richness and integration compatibility with Claude (43:44)\n\n**Jeff Ignacio**\nDesign and document the account structure project focusing on parent-child and multinational account management in Notion (32:14)\nImprove the Medic scoring agent to handle edited fields without overwriting and explore integration improvements between Fireflies and Apollo metadata in Claude (38:17)\n",
       "organizer": "jennifer@growthbook.io",
       "participants": 9,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M990PMMVZ7YAQYMN5K1GY1QE",
+      "source": "fireflies",
+      "title": "Sales Onboarding: Overview of Current Sales Process and Sales Tools",
+      "date": "2026-12-09",
+      "duration_minutes": 39.47999954223633,
+      "summary": "# Sales Onboarding: Overview of Current Sales Process and Sales Tools\nDate: 2026-12-09 | Duration: 39.47999954223633m\n\n## Summary\nThe discussion prepared Ella to begin GrowthBook prospecting. Rio provides account- and individual-level activity signals, including engaged organizations, developers, buyers, titles, and sometimes contact details; these signals should prioritize outreach rather than qualify opportunities. Ella will combine AE-provided account lists with Rio activity, route assigned accounts to their owners, and use round robin for unassigned accounts. Priority personas include experimentation, product, and engineering leaders, with messaging focused on increasing testing scale and velocity, improving growth, retention, and revenue outcomes, reducing engineering dependencies, addressing tool sprawl, and providing SQL transparency. GrowthBook can be positioned against homegrown platforms through lower internal maintenance burden, and against Optimizely, EPO, and Statsig through technical depth, independence, support, roadmap progress, and predictable seat-based pricing. Migration is supported by scripts and documentation for EPO, Statsig, and LaunchDarkly. Target industries include e-commerce, retail, media, gaming, online gambling, and fintech, where self-hosting may support regulated-industry requirements. Jake will share prospecting materials and an Apollo call recording, and remains available for follow-up support.\n\n## Keywords\nRio prospecting, Sales onboarding, Experimentation personas, Objection handling, Feature flags, GrowthBook competitors\n\n## Action Items\n**Ella Candage**\nUse Rio signals to prioritize prospecting opportunities (09:37)\nReview Apollo call recording (38:37)\n\n**Jake Heier**\nShare prospecting deck (34:24)\nShare Apollo call recording (38:43)",
+      "organizer": "jennifer@growthbook.io",
+      "participants": 3,
       "summary_quality": "good"
     }
   ]

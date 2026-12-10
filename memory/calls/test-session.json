@@ -1,0 +1,18 @@
+{
+  "company": "Test session",
+  "slug": "test-session",
+  "last_etl_date": "2026-12-10T14:56:26.323158",
+  "calls": [
+    {
+      "id": "01M9E5XB01JMRB0E19MMEF1HPK",
+      "source": "fireflies",
+      "title": "Test session",
+      "date": "2026-12-09",
+      "duration_minutes": 10.40999984741211,
+      "summary": "# Test session\nDate: 2026-12-09 | Duration: 10.40999984741211m\n\n## Summary\nNo summary available",
+      "organizer": "kris@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "company": "Growthbook <> NPG",
+  "slug": "growthbook-npg",
+  "last_etl_date": "2026-12-10T14:56:26.332791",
+  "calls": [
+    {
+      "id": "01M98CKEGDA6ZEFVSK0P9CK7GE",
+      "source": "fireflies",
+      "title": "Growthbook <> NPG - Implementation Discussion",
+      "date": "2026-12-09",
+      "duration_minutes": 46.040000915527344,
+      "summary": "# Growthbook <> NPG - Implementation Discussion\nDate: 2026-12-09 | Duration: 46.040000915527344m\n\n## Summary\nThe integration will connect Statamic paywalls to GrowthBook, initially using three variants and URL parameters containing user ID, content type, and user segment attributes to drive assignment. GrowthBook will own segmentation logic while Statamic serves pages, and Snowplow will track timestamped exposure events containing experiment and variation IDs. The SDK should return variation identifiers, with URLs optional, although full qualified variant URLs are supported. Warehouse exposure-event and metrics tables must provide joinable dimensions for analysis. A Nuxt Node integration requires documentation and SDK packages. Previous attempts were blocked by Living Docs migration, third-party implementation issues, invalid experiment data, user-hash problems, mixed Statamic and GrowthBook segmentation, and divergent Statamic and BigQuery identifiers. The preferred approach is a blank-slate rebuild, starting with two paywall variants for a button-color experiment measuring clicks and conversions. Sprint placement is pending; planning starts Monday 14th, with a four-week sprint proposed. The team will provide a problem summary covering prior failures, objectives, and GrowthBook skills.\n\n## Keywords\nGrowthBook Enterprise, Paywall experimentation, Statamic integration, Snowplow tracking, BigQuery attribution, Node.js SDK\n\n## Action Items\n##### **Tobias Hinckeldein**\n\n- Document integration problems (39:56)\n- Document integration scope (40:30)\n- Review GrowthBook skills (45:14)\n\n##### **Rémy Marin**\n\n- Share integration resources (42:49)\n- Send GrowthBook documentation (43:32)\n- Provide Snowplow guidance (43:41)\n\n##### **Matthias Herrlinger**\n\n- Review Node.js documentation (43:02)\n- Implement Node.js integration (43:02)\n- Test development integration (44:17)",
+      "organizer": "remy@growthbook.io",
+      "participants": 3,
+      "summary_quality": "good"
+    }
+  ]
+}

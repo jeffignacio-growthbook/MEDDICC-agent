@@ -1,7 +1,7 @@
 {
   "company": "Jeremy + Michael | 1",
   "slug": "jeremy-michael-1",
-  "last_etl_date": "2026-09-03T06:04:10.794946",
+  "last_etl_date": "2026-12-10T14:56:26.330983",
   "calls": [
     {
       "id": "01M1CQ2X446NC5RGDWATRFA2CQ",
@@ -10,6 +10,17 @@
       "date": "2026-09-02",
       "duration_minutes": 37,
       "summary": "# Jeremy + Michael | 1 - 1\nDate: 2026-09-02 | Duration: 37m\n\n## Summary\nThe team agreed to introduce a $150-per-month Pro plan with usage-based fees, a 30-seat cap, and limits of three or four projects to better cover Confluent costs and prevent large organizations from underpaying. Free users will be restricted to a managed warehouse, while Pro users can access all data sources; BigQuery and Snowflake will default to event forwarders, with experiment assignment queries locked to those routes for usage tracking. Existing free users with BigQuery connections will retain their current access, and selected Pro customers may receive a manually enabled exception when event forwarding is unsupported. The data-source UI will prioritize managed warehouses and show upgrade prompts with the $150 price. License-server controls, feature flags, and Terraform and UI changes will enforce plan limits. SQL Explorer and the schema browser are ready for production validation, while saved reports remain accessible. Sales will be briefed after validation, with legacy-user protections and downgrade role restrictions maintained.\n\n## Keywords\ndata source limits, event forwarder, Pro pricing, license server, upgrade modal, SQL Explorer\n\n## Action Items\n\n**Michael Knowlton**\nFocus on locking down data sources today and confirm with Guy who will handle this task (05:13)\nBegin sketching designs for the data source page after feedback from Jeremy and others (25:32)\n\n**Jeremy Dorn**\nSync with Guy regarding org limits integration and UI messaging updates (04:26)\nDiscuss new data source and plan changes with Ashley and Ryan for feedback (21:54)\nEnsure existing free BigQuery users are grandfathered correctly when upgrading to Pro (23:13)\nConsider adding locked flag on data source objects to manage feature restrictions going forward (23:35)\nReview and approve SQL Explorer changes as appropriate (25:59)\n",
+      "organizer": "michael@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M986QFQR1PM7GR4J1BSBGRTB",
+      "source": "fireflies",
+      "title": "Jeremy + Michael | 1 - 1",
+      "date": "2026-12-09",
+      "duration_minutes": 24.34000015258789,
+      "summary": "# Jeremy + Michael | 1 - 1\nDate: 2026-12-09 | Duration: 24.34000015258789m\n\n## Summary\nThe discussion covered California tax collection beginning in January, with Stripe Tax viewed as the easiest option through existing integrations and existing customers with California billing ZIP codes included. Enterprise invoicing may move from Stripe to Orb, but the team must resolve tax calculation, order-form approval, overages, permissions, auditability, and invoice workflows. A restricted, API-driven replacement for the Retool license manager could begin before February. Data-retention work is progressing: the population-related PR is ready for review, local end-to-end testing is planned, and AI chat retention will be handled separately because chats and results may contain personally identifiable information. The team also discussed a unified sensitive-data control and future policy documentation. A leaked production key caused unexpected AI usage, reaching $3,000 in token usage in one day after more than a year of smaller daily usage. Immediate priorities are retention validation, VAT and Stripe Tax research, affected-customer communication, Orb administration, and renewed AI usage tracking.\n\n## Keywords\nStripe Tax, California SaaS tax, Orb invoicing, Retool replacement, Data retention, AI usage tracking\n\n## Action Items\n**Unassigned**\nCompile customer email list (05:12)\n\n**Michael Knowlton**\nResearch Stripe Tax options (05:26)\nResearch taxable billing components (07:25)\nTest data retention job (15:49)\nReview retention implementation (19:55)\nDefine Orb administration replacement (22:53)\nReview AI usage charging design (23:40)\n\n**Jeremy Dorn**\nAdd retention policy to sales contracts (19:27)\nAdd retention policy to customer documentation (19:53)",
       "organizer": "michael@growthbook.io",
       "participants": 2,
       "summary_quality": "good"
