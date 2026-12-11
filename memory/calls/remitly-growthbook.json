@@ -1,0 +1,18 @@
+{
+  "company": "Remitly + GrowthBook",
+  "slug": "remitly-growthbook",
+  "last_etl_date": "2026-12-11T15:57:02.414558",
+  "calls": [
+    {
+      "id": "01M9B9KEE1G9PWP814CR5K19MC",
+      "source": "fireflies",
+      "title": "Remitly + GrowthBook",
+      "date": "2026-12-10",
+      "duration_minutes": 30.440000534057617,
+      "summary": "# Remitly + GrowthBook\nDate: 2026-12-10 | Duration: 30.440000534057617m\n\n## Summary\nRemitly has a mature experimentation program using Statsig for feature flagging, experiment assignment, and analysis, with no specific Statsig problem driving the evaluation. The team is exploring GrowthBook out of curiosity about next-generation and AI-native capabilities, especially a unified environment for feature flags, experimentation, metric definition, analysis, and product insights. GrowthBook presented warehouse-native workflows, open-source extensibility, self-hosting, and product analytics with natural-language warehouse search. Its AI capabilities can scan historical experiments, identify recurring outcomes, and suggest hypotheses, metrics, allocation approaches, analysis methods, tracking keys, and sample calculations. Remitly is beginning its agent-led analytics journey, with a long-term aspiration for 90% agent-driven analytics while retaining human ownership of hypotheses and final validation. A hybrid adoption model remains possible, but no migration or platform decision was made. A new-year follow-up will focus on concrete Remitly use cases, with a possible leadership discussion involving Christian Liebenow and GrowthBook CEO and co-founder Graham.\n\n## Keywords\nExperimentation platform, Statsig, AI-native workflows, Agentic experimentation, Feature flagging, Product analytics\n\n## Action Items\n##### **Ameyak**\n\n- Discuss experimentation, AI workflow, and demo requirements with Selvam (29:31)\n- Define agenda and topics for next meeting (29:31)\n\n##### **Christian Liebenow**\n\n- Schedule follow-up meeting (30:00)",
+      "organizer": "christian@growthbook.io",
+      "participants": 3,
+      "summary_quality": "good"
+    }
+  ]
+}

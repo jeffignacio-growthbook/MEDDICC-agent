@@ -1,0 +1,18 @@
+{
+  "company": "Agent Safety and",
+  "slug": "agent-safety-and",
+  "last_etl_date": "2026-12-11T15:57:02.414681",
+  "calls": [
+    {
+      "id": "01M9GCPE2R6V4ADR0WFDH8H5RX",
+      "source": "fireflies",
+      "title": "Agent Safety and Governance Strategy",
+      "date": "2026-12-10",
+      "duration_minutes": 37.84000015258789,
+      "summary": "# Agent Safety and Governance Strategy\nDate: 2026-12-10 | Duration: 37.84000015258789m\n\n## Summary\nThe discussion covered how to adopt AI agents safely through policy-driven permissions, human approval, audit logs, observability, health checks, feature flags, guardrail metrics, controlled rollouts, and rollback controls. Production publishing should remain blocked or approval-gated, while agents may draft changes and deploy through development and staging. Organizations can progress from read-only access to non-production writing and then approved production changes, depending on risk tolerance, compliance, industry, complexity, and culture. Human Loop documentation is live, trace ingestion and scoring are available, and broader automated evaluation remains in development. Security recommendations include deny-first defaults, minimal permissions, token rotation, and confirmation pages. GrowthBook is also exploring AI-defined guardrails, sentiment-based rollback, diagnostics, contextual optimization, and automated variation exploration. The discussion emphasized that these future capabilities must be distinguished from current functionality and that human judgment remains important for product decisions.\n\n## Keywords\nFeature flags, AI agents, Human-in-the-loop, Guardrail metrics, Production rollouts, Governance and security\n\n## Action Items\n**Tanaaz Khan**\nReview Human-in-the-Loop documentation (07:00)\nContact GrowthBook team on Slack (07:18)\nDiscuss diagnostics article with Jason (36:48)\nSchedule diagnostics tooling interview (36:48)\nSend diagnostics article to interview participants (36:48)\n\n**Scott Bailey**\nProvide Human-in-the-Loop reference (07:07)",
+      "organizer": "scott@growthbook.io",
+      "participants": 1,
+      "summary_quality": "good"
+    }
+  ]
+}

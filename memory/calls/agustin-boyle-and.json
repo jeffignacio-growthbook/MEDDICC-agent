@@ -1,0 +1,18 @@
+{
+  "company": "Agustin Boyle and",
+  "slug": "agustin-boyle-and",
+  "last_etl_date": "2026-12-11T15:57:02.414739",
+  "calls": [
+    {
+      "id": "01M9BDQX81TQ2G387H270RYVPZ",
+      "source": "fireflies",
+      "title": "Agustin Boyle and Marcel Geldner",
+      "date": "2026-12-10",
+      "duration_minutes": 38.380001068115234,
+      "summary": "# Agustin Boyle and Marcel Geldner\nDate: 2026-12-10 | Duration: 38.380001068115234m\n\n## Summary\nThe discussion included an English opening, Spanish-like fragments, unclear phrase meanings, and repeated confirmations from Agustin and Marcel. Management and enterprise-partner relationships were mentioned, along with a growth book reference and a repeated enterprise reference. Platform topics included a software phrase involving Pokemon and Pomplo, a platform discussion fragment, expert partners, partner format requests, and conversion. Market references included Argentina, Los Angeles, and Peru. Covid tolerance and Autopartic impact were also mentioned, with Peru’s importance emphasized.\n\n## Keywords\nEnterprise partnerships, GrowthBook, Partner format, Conversion, Markets, Platform\n\n## Action Items\n**Unassigned**\nReview discussion topics (37:05)\nConfirm decisions, owners, metrics, deadlines (37:05)\nDocument agreed next steps (37:05)",
+      "organizer": "marcel@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    }
+  ]
+}

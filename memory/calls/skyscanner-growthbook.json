@@ -1,7 +1,7 @@
 {
   "company": "Skyscanner + GrowthBook",
   "slug": "skyscanner-growthbook",
-  "last_etl_date": "2026-11-10T07:53:37.511901",
+  "last_etl_date": "2026-12-11T15:57:02.415080",
   "calls": [
     {
       "id": "01KZ1D9TK97FVF3J7VRS5F562J",
@@ -154,6 +154,17 @@
       "summary": "# Skyscanner + GrowthBook\nDate: 2026-11-09 | Duration: 33.41999816894531m\n\n## Summary\nThe discussion reviewed progress on two design reviews covering string swapping and OpenFeature as an abstraction layer between microsites and GrowthBook. UXP accepted the designs only for proof-of-concept use, while production content-workflow issues remain unresolved. Flights and other microsites may require separate implementations because their string-swapping mechanisms differ, although UXP prefers a unified solution. The Flights POC is expected to test content experimentation and production OpenFeature implementation over two to four weeks, targeting completion before the end of December, possibly moving into January. The main blocker is UXP capacity: content changes require engineering approval, translation and localization, and further approval before experiment releases, increasing pull requests and engineering workload. Leadership prioritization by Narelle and Alex is required. Post-POC contract timing remains unclear, although Gareth Moger continues to target a signed contract by January 2027. Next steps include confirming POC dates, trial access, legal review timing, stakeholder priorities, and the next meeting.\n\n## Keywords\nContent experimentation, String swapping, OpenFeature, Flights POC, UXP prioritisation, GrowthBook partnership\n\n## Action Items\n**Gareth Moger**\nEscalate content-workflow prioritisation discussion (10:03)\nConfirm Flights proof-of-concept schedule (14:50)\nConfirm GrowthBook trial duration (15:25)\nConsider GrowthBook participation in prioritisation discussions (21:29)\nUpdate Christian on progress (24:23)\nSend Christian meeting invitation (31:01)\nBrief Daniel on contract implications (31:35)\n\n**Christian Liebenow**\nAsk Daniel about early legal review (26:43)\n\n**Daniel**\nTake up contract implications (31:35)\n\n**Narelle and Alex**\nDetermine UXP engineering-capacity prioritisation (19:50)",
       "organizer": "christian@growthbook.io",
       "participants": 2,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M9B69V40DE6PSXKMKC124F2H",
+      "source": "fireflies",
+      "title": "Skyscanner + GrowthBook",
+      "date": "2026-12-10",
+      "duration_minutes": 14.630000114440918,
+      "summary": "# Skyscanner + GrowthBook\nDate: 2026-12-10 | Duration: 14.630000114440918m\n\n## Summary\nThe team is targeting an end-of-January contract covering 50 user licenses, with production proof-of-concept validation remaining a key dependency. If signing moves into February, Christian Liebenow and Ryan will confirm revised pricing within several business days because contract economics change in the new financial year. An updated business case will reflect corrected financials and timelines, then proceed through the CTO, Finance, Legal, and Security approval path. Legal review normally takes about two weeks through Ironclad, while security assessment is expected to run in parallel; an additional review may apply because this is a new platform. Gareth Moger will provide security questions, and Christian can prepare questionnaire responses early. The business case presents Q1 content experimentation as immediate value and hybrid-platform adoption as a longer-term benefit. The team also discussed linking Braze message testing with downstream app and website behaviour, though the current approach may require manual work. Daniel Cheng will coordinate internal approvals and governance, with follow-ups on pricing, security, and integration details.\n\n## Keywords\nContract approvals, Ironclad, Experimentation platform, Content experimentation, Security review, Braze integration\n\n## Action Items\n**Christian Liebenow**\nProvide commercial impact of February-or-later signing (01:54)\nPrepare security questionnaire responses (09:03)\n\n**Daniel Cheng**\nResume terms and conditions review (02:02)\nSubmit contract for legal review (03:28)\nCirculate updated business case and financials (04:23)\nConfirm additional security review requirements (08:14)\nAttend follow-up meeting (10:35)\n\n**Gareth Moger**\nSend security assessment questions to GrowthBook (08:27)\n\n**Logan Bates**\nInvestigate Braze data exposure (12:37)\nDefine first-party Braze integration approach (12:57)",
+      "organizer": "christian@growthbook.io",
+      "participants": 5,
       "summary_quality": "good"
     }
   ]

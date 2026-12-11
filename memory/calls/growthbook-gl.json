@@ -1,0 +1,18 @@
+{
+  "company": "GrowthBook & GL",
+  "slug": "growthbook-gl",
+  "last_etl_date": "2026-12-11T15:57:02.412473",
+  "calls": [
+    {
+      "id": "01M9BDQH1N7GWJDDRTYV0GZKAR",
+      "source": "fireflies",
+      "title": "GrowthBook & GL",
+      "date": "2026-12-10",
+      "duration_minutes": 25.31999969482422,
+      "summary": "# GrowthBook & GL\nDate: 2026-12-10 | Duration: 25.31999969482422m\n\n## Summary\nThe team planned a new contract package comprising an order form, customer agreement, and DPA to reduce procurement back-and-forth and strengthen company protections. New customers will use the updated documents at order-form launch, self-serve customers will receive email notice and be treated as accepting after 30 days of continued use, and enterprise customers will transition at renewal with outreach beginning 62 days beforehand. The proposed January 4 communication and February 3 go-live may move later because of tagging and manual-pull risks. Notice records must include email delivery and available banner displays, with communications directed to contract contacts. Free, open-source, and starter-plan treatment remains unresolved. Existing negotiated terms require review, while a tiered playbook will guide deviations and approvals. The DPA addresses GDPR, UK GDPR, US state privacy requirements, and prohibited HIPAA-related data. HubSpot segmentation, Stripe access, implementation documentation, renewal timing, and legal clarification remain key dependencies.\n\n## Keywords\nContract rollout, Customer agreement, Self-service terms, Enterprise renewals, Data processing agreement, Sales tax compliance\n\n## Action Items\n**Kris Kleiner**\nConfirm notice and acceptance requirements (05:09)\nReview open-source and hosted-free agreements (16:41)\n\n**Cary Rakin**\nReview enterprise contracting structures (08:09)\n\n**Lyndsie Berens**\nTag Pro customers (15:04)\nPull California billing data from Stripe (15:04)\nDocument rollout communications (21:02)\nPrepare updated-terms email (21:41)\n\n**Ashley Stirrup**\nCoordinate California sales-tax communications (22:26)",
+      "organizer": "ryan.mcgurk@growthbook.io",
+      "participants": 6,
+      "summary_quality": "good"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "company": "Experimentation 101 +",
+  "slug": "experimentation-101",
+  "last_etl_date": "2026-12-11T15:57:02.412074",
+  "calls": [
+    {
+      "id": "01M913A2NJJMHJ8BZ9V8Z99PRF",
+      "source": "fireflies",
+      "title": "Experimentation 101 + GrowthBook Intro",
+      "date": "2026-12-10",
+      "duration_minutes": 61.279998779296875,
+      "summary": "# Experimentation 101 + GrowthBook Intro\nDate: 2026-12-10 | Duration: 61.279998779296875m\n\n## Summary\nRula plans to invest heavily in experimentation and instrumentation, increasing volume from approximately 27 experiments through November 2026 to three times that in 2027. GrowthBook implementation involved the Platform team, Data Engineering, Analytics, and Jessica Higgins, with further engineering and analytics training scheduled. The session covered experiment design, including hypotheses, deterministic bucketing, targeting, traffic allocation, stable rollout controls, release plans, namespaces, and feature-flag rules. GrowthBook assigns users to variants, while feature flags connect assignments to product behavior; a broader feature-flag rollout is targeted for Q1. Analysis combines warehouse-backed exposure data with fact-table metrics, while Rula migrates from Redshift to Snowflake and formalizes patient and provider identifiers. Teams were advised to calculate power early, size experiments for smaller segments, avoid premature conclusions, monitor experiment health, define decision rules upfront, limit core metrics, and wait for planned power before making final decisions. Roles, responsibilities, documentation, and training are continuing to support broader experimentation adoption.\n\n## Keywords\nGrowthBook experimentation, Feature flags, Experiment bucketing, Statistical power, Experiment metrics, Snowflake migration\n\n## Action Items\n**Chris Sanders**\nProvide experimentation training (06:08)\n\n**Cris/Chris De Zahn**\nSend MCP documentation (48:43)\n\n**Jessica Higgins**\nBuild feature flag pilot (49:39)\n\n**Katie Ernst**\nDeliver data and analytics training (54:30)\n\n**Rula Data Engineering and Analytics teams**\nBuild provider exposure data (55:01)\nMigrate experimentation metrics to Snowflake (57:52)\n\n**Rula experiment owners**\nDefine decision rules (59:03)\nFollow planned experiment runtimes (59:03)\nMonitor experiment bucketing and health (59:03)\nPower experiments for smaller segments (01:00:16)\nLimit tracked metrics (01:00:16)\n\n**Pallabi Barua**\nShare session recording (01:00:42)\nCoordinate GrowthBook sessions (01:00:42)",
+      "organizer": "chris@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    }
+  ]
+}

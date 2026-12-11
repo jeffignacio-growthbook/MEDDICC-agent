@@ -1,7 +1,7 @@
 {
   "company": "Growthbook",
   "slug": "growthbook",
-  "last_etl_date": "2026-11-26T09:01:12.530739",
+  "last_etl_date": "2026-12-11T15:57:02.410188",
   "calls": [
     {
       "id": "01KGHY46Z2XRQ494JJYXYSJ57B",
@@ -297,6 +297,17 @@
       "summary": "# Growthbook - Offline test set up\nDate: 2026-11-25 | Duration: 65.94999694824219m\n\n## Summary\nThe discussion covered configuring experiment data using MC Visit ID, exposure records, order facts, revenue fields, device type, and market dimensions. A conversion-rate metric was created for exposed users with orders, and revenue per visitor was configured using order revenue and an exposed-user denominator. Historical experiment 1540, a gallery calendar-size test, was imported with dates from October 28 to November 5 and a 50/50 control-variant split. Validation showed GrowthBook conversion rates near 21% for control and 20% for variant, with revenue results broadly aligned with existing dashboards. Chance-to-win results differed slightly, with GrowthBook showing 8.3 and the existing dashboard 7.8, partly linked to date differences. Device and market slicing was demonstrated, Bayesian analysis was retained, and broader historical data expansion is planned. Adobe and S3 exposure routes remain under discussion. Daniel, Rémy, and technical participants will support hands-on GrowthBook testing, while AI features are available through settings.\n\n## Keywords\nGrowthBook, Historical A/B testing, Snowflake data integration, Experiment exposure events, Conversion rate metrics, Bayesian experimentation\n\n## Action Items\n**Adam Borlase**\nRemove CRO 1540 filter (31:39)\nExpand historical dataset (01:00:40)\nCompare GrowthBook results (01:00:40)\n\n**Rémy Marin**\nInvestigate unknown dimensions (39:38)\nCheck support configuration (48:46)\nShare pricing use-case information (01:03:30)\n\n**Jacco Sijnesael**\nTest historical experiments (01:01:19)\nReview experiment results (01:01:19)",
       "organizer": "remy@growthbook.io",
       "participants": 10,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M9JDJVT4HG1DXE5VSV7WVHT8",
+      "source": "fireflies",
+      "title": "Growthbook - Jacco Storio",
+      "date": "2026-12-11",
+      "duration_minutes": 38.689998626708984,
+      "summary": "# Growthbook - Jacco Storio\nDate: 2026-12-11 | Duration: 38.689998626708984m\n\n## Summary\nThe discussion defined dashboard priorities including revenue by product category, control-versus-variant comparisons, RPV driver identification, market and device comparisons, and article-category breakdowns. The funnel explorer should show control and variant views across all steps, including results-page comparisons. GrowthBook’s AI assistant is enabled for testing with store-group settings, OpenAI technology, and anonymous aggregate experiment data, but variant analysis is blocked because variant data is held in fact tables and exposure events alone are insufficient. A possible solution is to join exposure results containing variant ID, visitor ID, and experiment ID with the order fact table and article-category data, subject to data-science review. Funnel logic should count any details-page visit, regardless of visit order, without a session restriction or conversion time limit; timestamps may be needed because the current boolean-style structure may limit analysis. Follow-ups include sharing dashboard screenshots and summaries, providing funnel data examples, approving data-engineer access, and having Rémy escalate feasibility and implementation options.\n\n## Keywords\nGrowthBook dashboards, A/B testing, Variant dimensions, Funnel analysis, Fact table joins, Revenue by product category\n\n## Action Items\n**Rémy Marin**\n- Ask data engineer colleague (17:00)\n- Grant organisation access (17:00)\n- Investigate dashboard implementation (21:19)\n- Review funnel event representation (31:58)\n\n**Jacco Sijnesael**\n- Provide external dashboard screenshots (21:54)\n- Send dashboard requirements summary (21:54)\n- Provide funnel data examples (31:37)\n- Send consolidated requirements list (37:54)",
+      "organizer": "remy@growthbook.io",
+      "participants": 2,
       "summary_quality": "good"
     }
   ]

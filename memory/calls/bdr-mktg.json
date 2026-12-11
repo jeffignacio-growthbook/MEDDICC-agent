@@ -1,0 +1,18 @@
+{
+  "company": "BDR <> Mktg",
+  "slug": "bdr-mktg",
+  "last_etl_date": "2026-12-11T15:57:02.412173",
+  "calls": [
+    {
+      "id": "01M99ADTA4K3KF3WHMEVCH9KJT",
+      "source": "fireflies",
+      "title": "BDR <> Mktg Weekly Syncs",
+      "date": "2026-12-10",
+      "duration_minutes": 20.6299991607666,
+      "summary": "# BDR <> Mktg Weekly Syncs\nDate: 2026-12-10 | Duration: 20.6299991607666m\n\n## Summary\nThe team reviewed Apollo inbox warming, DMARC fixes, and a Microsoft 365 test that showed 0% deliverability, with further monitoring planned. Jake Stangl, Christian, and Jake H. are conducting a two-week Nooks trial for cold calling, comparing its enrichment with Apollo and assessing whether its LinkedIn integration could replace Dripify, while meetings remain in Fireflies. For Rio allocation, the team discussed using HubSpot MQLs, but scoring is blocked by enrichment issues Aaron is addressing. Ashley Stirrup is building a Claude-based account prioritizer as an interim solution, with an initial target of 10–12 accounts per week and emphasis on high-employee-count ICP accounts. Podcast follow-up will involve reviewing past meetings, contacting AEs, taking ownership where needed, and considering outreach approximately every three months, with account-specific treatment. Lyndsie Berens is finalizing event ROI 2027, while conference records, lead ownership, contact-to-deal associations, and HubSpot opportunity stages require validation.\n\n## Keywords\nNooks trial, Apollo enrichment, HubSpot MQL routing, Rio account prioritisation, Podcast lead follow-up, Event ROI attribution\n\n## Action Items\n**Jake Stangl**\nContinue Nooks trial (02:20)\nCompare Nooks enrichment capabilities with Apollo (04:13)\nContact AEs about podcast follow-up (12:10)\nReview event ROI spreadsheet (16:39)\nUpdate conference attribution records (19:33)\n\n**Aaron**\nFix HubSpot lead-scoring enrichment (05:38)\n\n**Ashley Stirrup**\nShare Claude Account prioritizer skill (09:10)\nReview podcast lead list (15:44)",
+      "organizer": "lyndsie@growthbook.io",
+      "participants": 6,
+      "summary_quality": "good"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
-  "company": "Growthbook <> Goes",
+  "company": "Growthbook <> GOES",
   "slug": "growthbook-goes",
-  "last_etl_date": "2026-11-25T09:23:09.880947",
+  "last_etl_date": "2026-12-11T15:57:02.411938",
   "calls": [
     {
       "id": "01M82HQWNRK1KB234JQABEGQQ5",
@@ -10,6 +10,17 @@
       "date": "2026-11-24",
       "duration_minutes": 67.5,
       "summary": "# Growthbook <> Goes - Intro\nDate: 2026-11-24 | Duration: 67.5m\n\n## Summary\nGrowthBook was invited to support a government digitalization program covering health, education, and natural-disaster ecosystems. The central challenge is manual production deployment, which creates country-wide rollback risks when failures occur. Feature flags, staged rollouts, canary releases, comparisons between feature versions, and rollback capabilities were discussed as ways to reduce exposure and measure impact. Education was identified as the likely starting environment because it offers greater deployment control and faster iteration than health. GrowthBook also presented experimentation, analytics, governance, permissions, and feature-level impact measurement, distinguishing these capabilities from application-wide observability. Cloud and self-hosted deployment models remain under review, with self-hosting recommended for sensitive data and organizational separation. Adoption may begin with 30–40 developers or engineers and potentially expand to 120 users. Next steps include an early-next-week product demo, infrastructure review, and follow-up technical questions by email.\n\n## Keywords\nFeature flagging, A/B testing, Controlled releases, Self-hosted deployment, Government digitalisation, Product experimentation\n\n## Action Items\n**Dan Wathne**\nSend follow-up email (28:11)\nSchedule technical product demonstration (28:11)\nSend recommendation (35:08)\n\n**Unassigned**\nConsult infrastructure personnel (13:51)",
+      "organizer": "dan@growthbook.io",
+      "participants": 8,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M96K9Y7MB3E7TSQ61WQ2JT8A",
+      "source": "fireflies",
+      "title": "Growthbook <> GOES - Demo",
+      "date": "2026-12-10",
+      "duration_minutes": 15.289999961853027,
+      "summary": "# Growthbook <> GOES - Demo\nDate: 2026-12-10 | Duration: 15.289999961853027m\n\n## Summary\nThe session was planned as a product demonstration, with English delivery accepted and Spanish translation support discussed. Noel raised concerns about the team’s English comprehension and suggested using Spanish questions in chat, a recording, or translated presentation materials. The product walkthrough did not proceed because Josue’s attendance was considered important and additional team members were still expected; Noel had contacted Josue but had not received confirmation. Dan agreed to reschedule the demo for the following day or the following week, depending on participant availability, and committed to emailing a booking link so everyone could coordinate schedules. Noel also requested materials explaining the product’s focus and operation, and Dan agreed to send those artifacts by email before the next session.\n\n## Keywords\nProduct demo, GrowthBook, GOES, Rescheduling, Spanish translation, Product materials\n\n## Action Items\n**Noel Evelio Mena Amaya**\nCoordinate participant availability (13:54)\nArrange rescheduled product demo (13:54)\nShare confirmed meeting time (13:54)\n\n**Dan Wathne**\nProvide demo booking link (13:54)\nCoordinate selected meeting time (13:54)\nCompile product information (14:31)\nEmail product materials (14:31)",
       "organizer": "dan@growthbook.io",
       "participants": 8,
       "summary_quality": "good"

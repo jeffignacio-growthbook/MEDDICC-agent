@@ -1,0 +1,18 @@
+{
+  "company": "Boston Globe &",
+  "slug": "boston-globe",
+  "last_etl_date": "2026-12-11T15:57:02.412401",
+  "calls": [
+    {
+      "id": "01M8WK89QKP9JQ1TTFFF9PC51B",
+      "source": "fireflies",
+      "title": "Boston Globe & GrowthBook Experimentation Training",
+      "date": "2026-12-10",
+      "duration_minutes": 49.33000183105469,
+      "summary": "# Boston Globe & GrowthBook Experimentation Training\nDate: 2026-12-10 | Duration: 49.33000183105469m\n\n## Summary\nThe discussion explained how experimentation isolates feature impact from broader metric movement through deterministic user bucketing, configurable traffic allocation, controls, variants, and holdouts. Incorrect unit IDs can cause exposure or assignment errors, while rollout changes should use traffic allocation rather than variant weights. Experiment setup includes reusable templates, checklists, targeting by attributes or saved groups, prerequisites, feature-flag integration, and rule ordering. Cached SDK payloads support efficient evaluation, while namespaces, release plans, audit history, and approval flows help manage governance. Analysis combines exposure events with warehouse fact tables and includes health checks for imbalance, bias, insufficient power, and query errors. Bayesian results use a 95% win threshold, with guardrails supporting rollback or stopping decisions. Power planning showed that detecting a 5% effect may require approximately nine weeks, while more variants require additional traffic and runtime. Projects, bandits, contextual bandits, and additional follow-up topics were also discussed. Boston’s team will define experimentation policies and start with a simple test, with GrowthBook support available through Slack.\n\n## Keywords\nGrowthBook experimentation, Feature flags, Experiment targeting, Statistical power, Holdout groups, Contextual bandits\n\n## Action Items\n**Jim Bodor**\nRegroup with Boston Globe team (47:49)\nBegin experimentation with simple test (47:49)",
+      "organizer": "chris@growthbook.io",
+      "participants": 12,
+      "summary_quality": "good"
+    }
+  ]
+}

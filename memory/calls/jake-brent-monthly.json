@@ -1,7 +1,7 @@
 {
   "company": "Jake Brent monthly",
   "slug": "jake-brent-monthly",
-  "last_etl_date": "2026-10-02T06:25:29.670637",
+  "last_etl_date": "2026-12-11T15:57:02.414841",
   "calls": [
     {
       "id": "01M3QC1MJF03WGDFZ7V1BR3GHE",
@@ -10,6 +10,17 @@
       "date": "2026-10-01",
       "duration_minutes": 15,
       "summary": "# Jake Brent monthly catchup\nDate: 2026-10-01 | Duration: 15m\n\n## Summary\nCursor has an active 500-user evaluation and requested pricing and migration details, with its VP of Engineering engaged and procurement involved. The opportunity could consolidate Statsig usage into GrowthBook under SpaceX. Strong proof points include the Grok team’s migration from Statsig to GrowthBook, supported by existing champions and viewed as feasible. The decision has stalled after more than one week without a buyer response. GrowthBook proposed $458K for 500 seats at $666 per seat plus a $125K platform fee, while Cursor requested a greater volume discount. Statsig pricing creates leverage: a prior approximately $275K contract may be revised to $500K–$800K after expanded usage. SpaceX’s increasing on-premises requirement may also weaken Statsig’s position. Next steps are to document the Grok migration timeline, customer effort, and GrowthBook-owned work, while considering platform-fee flexibility, migration support, and potentially unused Grok licenses.\n\n## Keywords\nGrowthBook, Cursor, Statsig migration, Enterprise pricing, Feature flags, On-premises deployment\n\n## Action Items\n**Jake Heier**\nCreate migration one-pager (13:36)\nContact Graham and Jeremy (15:06)\n\n**Brent Holloway**\nEvaluate Cursor opportunity (14:47)",
+      "organizer": "jake@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M8SK2XYYHN5SCCQ71YWCC7SQ",
+      "source": "fireflies",
+      "title": "Jake Brent monthly catchup",
+      "date": "2026-12-10",
+      "duration_minutes": 14.3100004196167,
+      "summary": "# Jake Brent monthly catchup\nDate: 2026-12-10 | Duration: 14.3100004196167m\n\n## Summary\nThe discussion covered validated buyout structures, including three-year terms with a free first year that create an effective 33% discount and help pull deals into the quarter. Growth Book is seeing migration interest from EPO, Statsig, Optimizely, and companies with mature in-house experimentation platforms, where prospects value managed capabilities, flexibility, and the ability to build without vendor lock-in. Sales performance remains broadly balanced, with approximately $300K expected before year-end, including Atlantic at $100K and Genius AI at $70K; J Crew could support a $500K quarter if completed. Jake estimated needing roughly $388K to reach the annual target of 1.3. AWS re:Invent generated qualified follow-ups involving Booking.com, Snapchat, and Comcast. Dinners, podcasts, and Rio signals are outperforming generic calls, while Dripify outreach metrics remained unresolved. Sources: 00:12–12:18.\n\n## Keywords\nContract buyouts, Growth Book, Experimentation platforms, AWS re:Invent, Outbound sales, Pipeline acceleration\n\n## Action Items\n**Brent Holloway**\nDiscuss Equilar buyout structure (02:51)\n\n**Jake Heier**\nAsk Christian for Kajabi deal details (04:31)\nFollow up with Booking.com (06:07)\nConduct Comcast call (07:34)\nComplete J Crew proof of concept (09:21)",
       "organizer": "jake@growthbook.io",
       "participants": 2,
       "summary_quality": "good"

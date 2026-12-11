@@ -1,0 +1,18 @@
+{
+  "company": "Freie Presse &",
+  "slug": "freie-presse",
+  "last_etl_date": "2026-12-11T15:57:02.415536",
+  "calls": [
+    {
+      "id": "01M8Y6BF9X1YEW2HB83897BSG7",
+      "source": "fireflies",
+      "title": "Freie Presse & GrowthBook Experimentation Training",
+      "date": "2026-12-10",
+      "duration_minutes": 52.27000045776367,
+      "summary": "# Freie Presse & GrowthBook Experimentation Training\nDate: 2026-12-10 | Duration: 52.27000045776367m\n\n## Summary\nThe session covered how GrowthBook supports experimentation from setup through analysis and governance. SDK bucketing uses deterministic hashing based on experiment and unit IDs, so backend and frontend systems must use consistent IDs to avoid exposing users to different variants. Experiments assign audiences and variants, while feature flags, visual changes, or redirects apply behavior. Configuration includes reusable templates, attribute and CSV-based targeting, prerequisites, holdouts, and rollout controls; variant weights should remain stable during rollouts. Analysis joins exposure and assignment events with business data, supports user dimensions and metric slices, and offers Bayesian analysis by default with Frequentist settings available. Health checks, raw query inspection, release plans, projects, audit history, and deployment approvals support safe operation. Namespaces can prevent overlap, while bandits dynamically allocate traffic but require cautious confirmation through standard A/B tests. Freie Presse received backend access, and documentation, recordings, Teams support, and 24/7 assistance were offered for implementation questions.\n\n## Keywords\nGrowthBook experimentation, Feature flags, Statistical analysis, Experiment bucketing, Namespaces, Contextual bandits\n\n## Action Items\n**Pierre Franz**\nMaintain GrowthBook backend access (02:11)\n\n**Chris Sanders**\nShare training session recording (20:03)\nShare presentation deck (20:03)\n\n**Freie Presse team**\nUse Microsoft Teams channel for implementation support (50:29)",
+      "organizer": "chris@growthbook.io",
+      "participants": 11,
+      "summary_quality": "good"
+    }
+  ]
+}

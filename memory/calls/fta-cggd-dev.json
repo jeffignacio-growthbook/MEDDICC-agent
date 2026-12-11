@@ -1,0 +1,18 @@
+{
+  "company": "fta-cggd-dev",
+  "slug": "fta-cggd-dev",
+  "last_etl_date": "2026-12-11T15:57:02.414630",
+  "calls": [
+    {
+      "id": "01M9GE8154TNDMKVJ705KJBAR8",
+      "source": "fireflies",
+      "title": "fta-cggd-dev",
+      "date": "2026-12-10",
+      "duration_minutes": 1,
+      "summary": "# fta-cggd-dev\nDate: 2026-12-10 | Duration: 1m\n\n## Summary\nNo summary available",
+      "organizer": "scott.keller@growthbook.io",
+      "participants": 1,
+      "summary_quality": "good"
+    }
+  ]
+}

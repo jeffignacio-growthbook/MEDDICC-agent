@@ -1,0 +1,18 @@
+{
+  "company": "Scott / Ella",
+  "slug": "scott-ella",
+  "last_etl_date": "2026-12-11T15:57:02.414468",
+  "calls": [
+    {
+      "id": "01M9GEDHVM2H1FF8QRNYW5F7VR",
+      "source": "fireflies",
+      "title": "Scott / Ella Sync",
+      "date": "2026-12-10",
+      "duration_minutes": 25,
+      "summary": "# Scott / Ella Sync\nDate: 2026-12-10 | Duration: 25m\n\n## Summary\nElla’s first week is progressing positively through team introductions, product demos, access to the demo page, and hands-on learning. She is expected to complete a rough pitch and discovery exercise with Ryan by the end of next week, while initially focusing on prospecting, learning, and meeting generation. Scott identified Amplitude accounts such as Chick-fil-A, Burger King, the National Basketball Association, Delta Airlines, and The New York Times as potential sources, emphasizing outreach to technical product stakeholders and review of existing activity. Account ownership between Ella and Jake S. remains unresolved, so Ella should clarify assignments with Ryan. Accounts with active deals or contact within the previous 90 days should be avoided, with Rio and HubSpot available for review. Scott encouraged controlled prospecting, call shadowing, and collaboration through a shared planning document. Ella also needs to configure Claude, HubSpot connectivity, and MCP access, with Ashley and Scott Bailey providing setup and workflow support.\n\n## Keywords\nGrowthBook, Account prospecting, Amplitude accounts, Claude, HubSpot, Sales onboarding\n\n## Action Items\n**Scott Keller**\nSend former Amplitude accounts list (08:44)\nCreate collaboration document (09:43)\n\n**Ella Candage**\nContact Ashley for Claude access (15:44)\nContact Ryan about account ownership (20:01)\nBegin prospecting activity (20:14)\nConduct practice pitch and discovery session (22:13)",
+      "organizer": "scott.keller@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    }
+  ]
+}

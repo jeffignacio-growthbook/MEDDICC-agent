@@ -1,7 +1,7 @@
 {
   "company": "Growthbook/Focus Lab PM",
   "slug": "growthbook-focus-lab-pm",
-  "last_etl_date": "2026-12-05T08:37:40.032660",
+  "last_etl_date": "2026-12-11T15:57:02.412277",
   "calls": [
     {
       "id": "01M78Y8EFFVQ21XC7S33BVN5V6",
@@ -23,6 +23,17 @@
       "summary": "# Growthbook/Focus Lab PM Check-in\nDate: 2026-12-04 | Duration: 11.350000381469727m\n\n## Summary\nProgress was described as slower because of travel, shows, and holiday timing, including client travel, but acceleration is expected after the upcoming workshop. Anna’s edits were forwarded by Lyndsie Berens - GrowthBook, though the team had not yet reviewed them. The visual strategy workshop was moved to Wednesday, with Alvaro leading an interactive session and no preparation required. The first visual identity round is planned for December 18th, before a two-week end-of-year rest. After the break, a brand voice workshop will begin verbal identity work alongside the visual identity process, with reviews expected to increase to two deliverables per week. Mason Hawkins shared the strategy document in Slack and requested an upload location for AWS booth photos. Photos of booths from Wiz, Snowflake, and other exhibitors may inform future event-space concepts, including possible booth mockups. Lyndsie noted that strongly themed booths were less common than expected and questioned whether GrowthBook’s themed approach remains appropriate.\n\n## Keywords\nVisual identity, Visual strategy workshop, Brand voice, AWS re:Invent, Booth inspiration, Slack coordination\n\n## Action Items\n**Alvaro**\nLead interactive visual strategy workshop (04:34)\n\n**GrowthBook team**\nAttend visual strategy workshop (04:34)\nReview Anna’s edits (06:20)\nReview AWS re:Invent booth photographs (07:29)\n\n**Mason Hawkins**\nDeliver first visual identity round (05:06)\nRun brand voice workshop (05:41)\nPlace strategy document link in Slack (07:11)\n\n**Lyndsie Berens**\nShare AWS re:Invent booth photographs (07:29)",
       "organizer": "ashley@growthbook.io",
       "participants": 3,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M8ZS2WM60XF7VPD6SDPGMR1T",
+      "source": "fireflies",
+      "title": "Growthbook/Focus Lab PM Check-in",
+      "date": "2026-12-10",
+      "duration_minutes": 3.319999933242798,
+      "summary": "# Growthbook/Focus Lab PM Check-in\nDate: 2026-12-10 | Duration: 3.319999933242798m\n\n## Summary\nThe team defined the round-one feedback process, with delivery planned by the end of next week and Ashley’s feedback needed before her absence from the fourth through the seventh. Work can continue while Ashley is away if her feedback is submitted in advance and incorporated into the group’s collective review. Brand direction is expected to become clearer through the second or third review round, while late January remains a flexible target dependent on limited pushback and revisions. Mason will send the invitation for the voice workshop scheduled at 10:00 AM PT. Rebranded swag ordering should be paused because potential changes to colors or the logo could cause rework; Lyndsie will coordinate timing with Jennifer, who may need advance notice for orders requiring lead time. Branding work should also account for the February 21st offsite without forcing completion if the work is not ready.\n\n## Keywords\nBrand refresh, Round-one feedback, Voice workshop, Swag ordering, GrowthBook off-site, Project scheduling\n\n## Action Items\n**Ashley Stirrup**\nProvide round-one feedback (00:31)\n\n**Mason Hawkins**\nRecord Ashley’s planned absence (01:02)\nSend voice workshop invitation (01:14)\n\n**Lyndsie Berens - GrowthBook**\nInform Jennifer about branding timeline (02:26)",
+      "organizer": "ashley@growthbook.io",
+      "participants": 4,
       "summary_quality": "good"
     }
   ]
