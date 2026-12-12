@@ -1,0 +1,18 @@
+{
+  "company": "Onboarding Alignment Sync",
+  "slug": "onboarding-alignment-sync",
+  "last_etl_date": "2026-12-12T15:12:56.983975",
+  "calls": [
+    {
+      "id": "01M9BBD7KH591RRFVVKQ2JAH6R",
+      "source": "fireflies",
+      "title": "Onboarding Alignment Sync",
+      "date": "2026-12-11",
+      "duration_minutes": 35.29999923706055,
+      "summary": "# Onboarding Alignment Sync\nDate: 2026-12-11 | Duration: 35.29999923706055m\n\n## Summary\nThe discussion focused on defining onboarding around production usage and ongoing free-user retention, while keeping Pro conversion as a separate goal. Existing initiatives include the install wizard, onboarding interviews, and a demo environment, with in-app onboarding requiring explicit tracking. The preferred activation metric combines SDK connection, a populated data source, and a published feature revision into one percentage, while teammate invitations remain a seriousness signal rather than a primary target. Product improvements include clearer discovery of experimentation, better recovery from interrupted flows, and guided starts for invited users. Measurement requires improved event coverage, metric-calculation enablement, and dashboards supporting weekly visibility through reporting, Slack, and adjustable meeting cadence. Onboarding emails will be revisited using role and product-usage segmentation, although the product-usage segmentation approach remains unresolved. Next steps include reviewing email strategy and user flows, with content support from Alyssa before the final meeting next week.\n\n## Keywords\nOnboarding activation, Production usage, Feature flags, SDK connection, Managed warehouse, Onboarding emails\n\n## Action Items\n**Emmy Sharp**\nClarify onboarding scope (02:51)\nSchedule next onboarding meeting (33:57)\nCreate onboarding Slack channel (33:57)\n\n**Jeremy Dorn**\nVerify feature revision tracking (15:55)\n\n**Scott Bailey**\nCreate activation dashboard (16:58)\nConfigure weekly activation reporting (16:58)\nRevisit onboarding email sequence (32:18)\n\n**Gabe Melean**\nDesign invited-user onboarding flow (32:40)",
+      "organizer": "emmy@growthbook.io",
+      "participants": 8,
+      "summary_quality": "good"
+    }
+  ]
+}

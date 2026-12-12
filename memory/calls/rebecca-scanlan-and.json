@@ -1,0 +1,18 @@
+{
+  "company": "Rebecca Scanlan and",
+  "slug": "rebecca-scanlan-and",
+  "last_etl_date": "2026-12-12T15:12:56.980870",
+  "calls": [
+    {
+      "id": "01M9GRGVFE3VRJQWX36K0P2C19",
+      "source": "fireflies",
+      "title": "Rebecca Scanlan and Ashley Stirrup",
+      "date": "2026-12-11",
+      "duration_minutes": 29.770000457763672,
+      "summary": "# Rebecca Scanlan and Ashley Stirrup\nDate: 2026-12-11 | Duration: 29.770000457763672m\n\n## Summary\nGrowth Book, founded in 2020, has grown from approximately $5 million before Ashley joined to a goal of exceeding $18 million in the fiscal year ending in January. Its expanding customer base includes Anthropic, xAI, Mistral, Sony, Dropbox, and Wikipedia, with Anthropic renewed as a public reference. The company wants greater brand awareness through earned media, trend commentary, expert pitching, contributed articles, and thought leadership aimed at product teams familiar with experimentation, A/B testing, or feature flags. Rebecca proposed a baseline media-relations program, supported by product launches, customer wins, selected technical content, podcast repurposing, and planned market research. Broad AI conferences and large booths appear less suitable than niche events and targeted press meetings. Ashley requested a proposal covering time, deliverables, and program components. Rebecca plans to propose an initial three-month engagement, potentially beginning in mid-January, with a review afterward.\n\n## Keywords\nA/B testing, Feature flags, Media relations, Thought leadership, Market research, Podcast marketing\n\n## Action Items\n**Rebecca Scanlan**\nPrepare PR proposal for GrowthBook (29:19)",
+      "organizer": "ashley@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    }
+  ]
+}

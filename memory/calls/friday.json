@@ -1,7 +1,7 @@
 {
   "company": "Friday",
   "slug": "friday",
-  "last_etl_date": "2026-12-09T12:10:19.337302",
+  "last_etl_date": "2026-12-12T15:12:56.981385",
   "calls": [
     {
       "id": "01M509E060V0SHK6BQ3MPXPFXE",
@@ -76,6 +76,17 @@
       "date": "2026-12-08",
       "duration_minutes": 10.960000038146973,
       "summary": "# Jake <> Brent weekly 1:1 (Friday)\nDate: 2026-12-08 | Duration: 10.960000038146973m\n\n## Summary\nNo summary available",
+      "organizer": "jake.stangl@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M9DX519GCW1ZZMP5RD6CNNQZ",
+      "source": "fireflies",
+      "title": "Jake <> Brent weekly 1:1 (Friday)",
+      "date": "2026-12-11",
+      "duration_minutes": 27.219999313354492,
+      "summary": "# Jake <> Brent weekly 1:1 (Friday)\nDate: 2026-12-11 | Duration: 27.219999313354492m\n\n## Summary\nThe meeting reviewed the newly launched, two-week Nooks trial as a possible Apollo replacement, with the decision depending on whether it justifies the investment. Three meetings came from separate campaigns: Varisc from a conference follow-up, Glean from Ashley’s podcast, and Puma Energy from the Rio campaign; Jake considered all three good, while Glean was described as a large, high-profile opportunity. Rio enrichment added active-developer, de-anonymized-developer, and de-anonymized-buyer signals to HubSpot, while planned MQL routing and AE assignments should improve lead distribution. Jake presented a Call Prep project connected to HubSpot, Gmail, and Apollo, and planned to share it with Chris and Ryan. The JCS Call Guide project aims to provide simple, adaptable discovery-call prompts for AEs and other team members. Fireflies already supports post-call coaching, and opportunity-management workflows were deferred to the next meeting on Tuesday.\n\n## Keywords\nNooks Apollo replacement, Rio intent signals, HubSpot MQLs, Call preparation, Discovery call guide, Fireflies coaching\n\n## Action Items\n**Jake Stangl**\nRun Nooks trial (00:28)\nRename call-preparation project (18:19)\nSend note to Ryan and Chris (19:17)\nCreate JCS Call Guide project (20:26)\nConvert call-evaluation document (25:45)\nDiscuss Card opportunity-management project (26:53)\n\n**Ryan**\nRoute high-intent Rio companies into HubSpot (03:11)\nDivide AE coverage between Jake and Ella (04:18)",
       "organizer": "jake.stangl@growthbook.io",
       "participants": 2,
       "summary_quality": "good"

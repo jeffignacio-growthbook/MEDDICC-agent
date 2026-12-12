@@ -1,0 +1,18 @@
+{
+  "company": "GB x CR",
+  "slug": "gb-x-cr",
+  "last_etl_date": "2026-12-12T15:12:56.985938",
+  "calls": [
+    {
+      "id": "01M9K07DSJWWAFEZW6N8HJ7GH5",
+      "source": "fireflies",
+      "title": "GB x CR - Data Discussion",
+      "date": "2026-12-11",
+      "duration_minutes": 27.760000228881836,
+      "summary": "# GB x CR - Data Discussion\nDate: 2026-12-11 | Duration: 27.760000228881836m\n\n## Summary\nThe discussion confirmed a warehouse-native Databricks connection using a service account or service principal, with separate configuration for assignment and metric tables. Exposure events can flow through an SDK callback or event forwarder, while existing analytics pipelines are generally preferred. GrowthBook presented experimentation capabilities comparable to or stronger than Statsig, including Bayesian and frequentist analysis, custom SQL filters, activation metrics, conversion windows, bandits, holdouts, sequential-testing correction, power analysis, and beta interleaving. Targeting and governance include namespaces, traffic allocation, eligibility rules, saved groups, identifier lists, approval checklists, roles, audit history, rollback, and templates. Metrics can be automated, manually managed, or synchronized with a semantic layer, and results provide visible SQL with refresh controls. Bethany Baker expressed interest in an autonomous experiment agent, repository review, and pull requests. Access was extended, further technical review is planned with additional stakeholders, and a phased rollout is under consideration. PlayStation cross-organization experimentation remains exploratory, with self-hosting, air-gapped deployment, and shared-store models requiring further security and policy review.\n\n## Keywords\nDatabricks integration, warehouse-native experimentation, experiment namespaces, global holdouts, feature flags, AI experimentation agents\n\n## Action Items\n**Bethany Baker**\n- Set up GrowthBook connections (09:38)\n- Open GitHub pull requests (24:58)\n\n**Charles Vinis**\n- Review GrowthBook documentation (10:07)\n\n**James Long**\n- Add Bethany Baker to project (23:58)\n- Start Databricks integration (23:58)\n- Schedule follow-up meeting (24:36)",
+      "organizer": "cary@growthbook.io",
+      "participants": 13,
+      "summary_quality": "good"
+    }
+  ]
+}

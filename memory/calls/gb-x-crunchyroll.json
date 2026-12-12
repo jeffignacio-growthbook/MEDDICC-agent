@@ -1,0 +1,18 @@
+{
+  "company": "GB x Crunchyroll",
+  "slug": "gb-x-crunchyroll",
+  "last_etl_date": "2026-12-12T15:12:56.981897",
+  "calls": [
+    {
+      "id": "01M9K07JV9NWSHRYJ7AVME3PK2",
+      "source": "fireflies",
+      "title": "GB x Crunchyroll - Demo",
+      "date": "2026-12-11",
+      "duration_minutes": 47.9900016784668,
+      "summary": "# GB x Crunchyroll - Demo\nDate: 2026-12-11 | Duration: 47.9900016784668m\n\n## Summary\nCrunchyroll is evaluating GrowthBook as a standardised feature-flag platform that connects cross-product releases with experimentation. The platform supports staged rollouts, cascading rules, Boolean and JSON configurations, fallbacks, sticky bucketing, rollback, guardrail metrics, Bayesian and frequentist analysis, and sequential testing. Its warehouse-native model can use Crunchyroll’s Databricks data for cohorts, joins, funnels, dashboards, and metrics such as watch time, conversions, latency, and loads. AI-assisted workflows may support metric creation, experiment setup, flag cleanup, and historical-learning searches. POC testing is progressing across client platforms: Jon Abulencia reported positive Android results, streaming support, and flag changes reaching clients in approximately five seconds, while Renuka Eluri is preparing a client-side fallback demo. Open issues include Okta/SCIM role mapping, rule-priority guidance, direct publishing controls, permissions, and whether to use Crunchyroll’s internal event pipeline instead of the optional Event Forwarder. Further testing, data coordination, and feedback are planned.\n\n## Keywords\nFeature flagging, Experimentation, Databricks, Sticky bucketing, Okta governance, Product analytics\n\n## Action Items\n**Cary Rakin**\nCheck Okta and SCIM integration guidance (09:59)\nCover governance topics during post-sale handoff (10:19)\nInvestigate “shadowed by admin” role behaviour (42:48)\nConfirm role mapping explanation with GrowthBook team (44:02)\nCoordinate data-focused call (46:45)\n\n**Renuka Eluri**\nPrepare client-side demonstration (46:09)\nProvide client-side testing updates (46:09)\n\n**Logan Bates**\nSend sticky-bucketing documentation to Crunchyroll (18:08)\nShare GrowthBook agent skills (29:05)",
+      "organizer": "cary@growthbook.io",
+      "participants": 16,
+      "summary_quality": "good"
+    }
+  ]
+}

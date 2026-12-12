@@ -1,7 +1,7 @@
 {
   "company": "Sales Onboarding",
   "slug": "sales-onboarding",
-  "last_etl_date": "2026-12-10T14:56:26.332537",
+  "last_etl_date": "2026-12-12T15:12:56.983071",
   "calls": [
     {
       "id": "01M0TD2PTQP23YB9BKXP1TX4SA",
@@ -43,6 +43,17 @@
       "date": "2026-12-09",
       "duration_minutes": 39.47999954223633,
       "summary": "# Sales Onboarding: Overview of Current Sales Process and Sales Tools\nDate: 2026-12-09 | Duration: 39.47999954223633m\n\n## Summary\nThe discussion prepared Ella to begin GrowthBook prospecting. Rio provides account- and individual-level activity signals, including engaged organizations, developers, buyers, titles, and sometimes contact details; these signals should prioritize outreach rather than qualify opportunities. Ella will combine AE-provided account lists with Rio activity, route assigned accounts to their owners, and use round robin for unassigned accounts. Priority personas include experimentation, product, and engineering leaders, with messaging focused on increasing testing scale and velocity, improving growth, retention, and revenue outcomes, reducing engineering dependencies, addressing tool sprawl, and providing SQL transparency. GrowthBook can be positioned against homegrown platforms through lower internal maintenance burden, and against Optimizely, EPO, and Statsig through technical depth, independence, support, roadmap progress, and predictable seat-based pricing. Migration is supported by scripts and documentation for EPO, Statsig, and LaunchDarkly. Target industries include e-commerce, retail, media, gaming, online gambling, and fintech, where self-hosting may support regulated-industry requirements. Jake will share prospecting materials and an Apollo call recording, and remains available for follow-up support.\n\n## Keywords\nRio prospecting, Sales onboarding, Experimentation personas, Objection handling, Feature flags, GrowthBook competitors\n\n## Action Items\n**Ella Candage**\nUse Rio signals to prioritize prospecting opportunities (09:37)\nReview Apollo call recording (38:37)\n\n**Jake Heier**\nShare prospecting deck (34:24)\nShare Apollo call recording (38:43)",
+      "organizer": "jennifer@growthbook.io",
+      "participants": 3,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M990PMNYSB6MKV53XAK29QF1",
+      "source": "fireflies",
+      "title": "Sales Onboarding: Marketing",
+      "date": "2026-12-11",
+      "duration_minutes": 40,
+      "summary": "# Sales Onboarding: Marketing\nDate: 2026-12-11 | Duration: 40m\n\n## Summary\nElla Candage’s transition from Oracle into a new role is progressing, supported by prior BDR experience. She is developing her pitch, objection handling, and discovery skills, with a target of rough pitch and discovery readiness by the end of next week; outreach may begin before Ryan’s January expectation if she feels comfortable. Product onboarding included an introduction to Rio with Jake H., Jake Stangle, and Brent, plus a test workflow, though more tool and account-review practice is needed. Sales enablement access was resolved, and Elise and Scott Bailey were identified as product-marketing resources. Ella also received podcast content covering experimentation, engineering, business, and product perspectives. Prospecting should emphasize experimentation professionals and engineers using signals such as A/B testing, experimentation, and feature flags. The proposed workflow is to review Daily Account Prioritizer results in Rio, validate accounts and existing engagement in HubSpot, and use Hex for product-usage research. BDR ownership in HubSpot remains undecided, while odd/even account allocation was proposed to reduce overlap. Ella will document the workflow for review with Ashley Stirrup during a follow-up session next week.\n\n## Keywords\nSales onboarding, BDR prospecting, Sales enablement, HubSpot, Rio, Experimentation personas\n\n## Action Items\n**Ella Candage**\nPractise company pitch and discovery process with Ryan (02:09)\nBegin account outreach (02:09)\nReview sales pitch deck (06:10)\nObtain and review persona deck (14:38)\nListen to four podcast episodes (17:17)\nReview target accounts in Rio (24:47)\nDocument prospecting workflow (28:24)\nFact-check prioritised accounts in HubSpot (29:10)\nPractise dividing account coverage with Jake (29:31)\n\n**Ashley Stirrup**\nConfirm BDR owner field setup in HubSpot (10:36)\nCreate account-level BDR owner field in HubSpot (10:53)\nSchedule onboarding follow-up session (29:51)",
       "organizer": "jennifer@growthbook.io",
       "participants": 3,
       "summary_quality": "good"

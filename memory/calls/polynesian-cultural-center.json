@@ -1,0 +1,18 @@
+{
+  "company": "Polynesian Cultural Center",
+  "slug": "polynesian-cultural-center",
+  "last_etl_date": "2026-12-12T15:12:56.986510",
+  "calls": [
+    {
+      "id": "6b1c6017c95a61000d5b79e2",
+      "source": "apollo",
+      "title": "Polynesian Cultural Center + GrowthBook",
+      "date": "2026-12-11",
+      "duration_minutes": 42,
+      "summary": "Call on [date not specified] with Chika Amechi (Experimentation Lead, Polynesian Cultural Center, Dallas), Alema Stone (Leadership/Decision Maker, Hawaii-based team), Christian Liebenow (GrowthBook Sales), and Chris Sanders (Solution Architect, GrowthBook).\n\n**Quantifiable Outcomes & Pain Points:**\nThe prospect team identified a critical workflow gap: after A/B tests conclude with a winning variation, they needed capability to deploy winners without immediately forcing 100% traffic allocation. Previously using Optimizely, they struggled with deployment flexibility post-test completion. The team emphasized ease of implementation comparable to legacy platforms (VWO, Optimizely, Google Optimize) and sought confirmation that feature parity existed across all core experimentation functionality.\n\n**Budget Authority & Decision Signals:**\nAlema Stone demonstrated strong champion signals, having independently encountered GrowthBook representatives (Graham and Scott) at a San Francisco conference approximately 1.5 months prior and immediately advocating internally for adoption. His recommendation carried sufficient weight to position GrowthBook \"at the top of the list\" among competing solutions. The organization had already committed to migrating away from Optimizely, indicating budgetary allocation was predetermined and decision-making was progressing toward vendor selection.\n\n**Technical Requirements & Decision Process:**\nThe organization was executing a simultaneous platform migration: transitioning from Optimizely to Payload (headless CMS). This dependency established a critical technical integration requirement. Chika Amechi, the hands-on experimentation lead responsible for day-to-day platform usage, required validation that GrowthBook's feature flag architecture could manage post-test winner deployment scenarios. Chris Sanders clarified that GrowthBook's feature flag system allowed forcing flag values to match winning variation configurations, addressing the stated concern.\n\n**Competitive Landscape:**\nOptimizely was explicitly named as the incumbent platform being replaced. The evaluation process involved multiple solutions, though no other specific competitors were mentioned during the recorded discussion.\n\n**Next Steps & Timeline:**\nGrowthBook scheduled post-sales onboarding sessions covering: experimentation training (setup, execution, analysis), integration training (SDK implementation, event pipeline configuration, query management), and personalization/feature flag deployment workflows. Chika requested a live demonstration of feature flag functionality and experimentation workflows before formal engagement. The sales team positioned Chris Sanders as the dedicated solution architect for onboarding, with implementation training scheduled to follow contract execution.\n\n**Champion Dynamics:**\nClear role delineation emerged: Alema Stone secured buy-in and sponsored the initiative; Chika Amechi, as the technical practitioner, retained decision authority over platform usability and feature parity. This dual-stakeholder approval structure indicated readiness to advance subject to addressing Chika's technical validation concerns regarding feature flag deployment capabilities.",
+      "host": "Christian Liebenow",
+      "participants": 129,
+      "summary_quality": "good"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "company": "Growthbook <> OpenTable",
   "slug": "growthbook-opentable",
-  "last_etl_date": "2026-12-05T08:37:40.033215",
+  "last_etl_date": "2026-12-12T15:12:56.983434",
   "calls": [
     {
       "id": "69de6935c1f9eb0011fa27dc",
@@ -245,6 +245,17 @@
       "date": "2026-12-04",
       "duration_minutes": 56.369998931884766,
       "summary": "# Growthbook <> OpenTable - Weekly POC Sync\nDate: 2026-12-04 | Duration: 56.369998931884766m\n\n## Summary\nBackend AB and AA testing achieved parity between the internal tool and GrowthBook, with an approximately 0.01 percentage-point difference considered negligible. A frontend test remains under evaluation because it has limited runtime and requires further validation of configuration, bucketing, and tracking; two metrics were added, with more planned. GrowthBook was configured to stop refreshing terminated experiment results, preserving aggregated historical snapshots indefinitely while custom reports remain available. Separate QA and production experiments, SDK configurations, data sources, and real QA bucketing are required to prevent contamination of production analysis. The team identified gaps in feature-level templates, flexible variant and traffic allocation support, environment-aware workflows, and visible grouping of related gross, net, and cancelled metrics. GrowthBook’s Health view and Chrome extension can support QA checks, while broader exposure reporting still has limitations. Logan will seek product-team responses, and the team will continue sharing feedback through Slack, with onboarding support available.\n\n## Keywords\nGrowthBook POC, Experiment parity, QA and production environments, Stopped-experiment results, Metric grouping, Exposure-event validation\n\n## Action Items\n**Logan Bates**\nReview QA and production experiment workflow (27:17)\nProvide definitive GrowthBook support answer (29:50)\nReview metric grouping and non-cumulative metrics (44:07)\nConfirm separate QA and production data sources (48:36)\n\n**Rahul Bhatia**\nAdd additional metrics to front-end test (11:02)\nTest metric-slice configuration (39:10)\n\n**Dan Wathne**\nCollect GrowthBook team responses (52:29)\nProvide analytics roadmap updates (52:29)\n\n**Saranya HV**\nShare product feedback through Slack (53:59)",
+      "organizer": "dan@growthbook.io",
+      "participants": 10,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M9E4FZ1FVBDGHQ9DA3NVHEDJ",
+      "source": "fireflies",
+      "title": "Growthbook <> OpenTable - Weekly POC Sync",
+      "date": "2026-12-11",
+      "duration_minutes": 21.280000686645508,
+      "summary": "# Growthbook <> OpenTable - Weekly POC Sync\nDate: 2026-12-11 | Duration: 21.280000686645508m\n\n## Summary\nFront-end testing was approximately six days from completion, with raw results close to back-end testing and considered acceptable by Rahul Bhatia. Dan Wathne said internal work was progressing toward signing an agreement within December, although the CTO’s absence and Justin’s workload affected timing; he also extended the trial through month-end to support experiments and paperwork. Contract completion remains the next major milestone for Q1 implementation planning, with additional training and support expected. Dan planned aggressive January onboarding support and offered Slack assistance for configuration or product questions. Rahul requested reusable experiment templates with approved default configurations and automatic QA and production environments. Saranya HV requested a better way to group related metrics such as net, gross, and cancelled bookings, while Rahul proposed calculating net bookings as gross minus cancelled. Logan Bates explained virtual columns, located the column-level auto-slice setting, and committed to investigate unclear slicing workflows. Separate data sources and version 5.3 QA improvements remained under review.\n\n## Keywords\nExperimentation, Front-end test, Metric configuration, Metric slicing, Virtual columns, QA overrides\n\n## Action Items\n**Dan Wathne**\nPrepare onboarding support strategy (05:56)\n\n**Logan Bates**\nFollow up on grouped metrics (09:54)\nClarify data source support (10:08)\nCommunicate QA override improvements (10:08)\nInvestigate slicing configuration interface (14:42)\nRaise auto-slice usability feedback (15:48)\nDiscuss cross-metric calculations (19:11)",
       "organizer": "dan@growthbook.io",
       "participants": 10,
       "summary_quality": "good"

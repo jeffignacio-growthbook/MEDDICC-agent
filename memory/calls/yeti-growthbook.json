@@ -1,7 +1,7 @@
 {
   "company": "YETI + GrowthBook",
   "slug": "yeti-growthbook",
-  "last_etl_date": "2026-11-17T08:40:23.067971",
+  "last_etl_date": "2026-12-12T15:12:56.986369",
   "calls": [
     {
       "id": "01M7DNZA03ZM2V10PT22EW54CT",
@@ -12,6 +12,17 @@
       "summary": "# YETI + GrowthBook\nDate: 2026-11-16 | Duration: 39.75m\n\n## Summary\nYETI is rebuilding its experimentation foundation after a decentralized model left ownership, workflow, documentation, and learning storage unclear. The company runs approximately 50–100 experiments annually, usually 5–10 per month, but most tests require front-end development, creating capacity constraints. Visual-editor self-service testing is being considered for smaller initiatives, while developer involvement remains important for larger tests. Optimizely remains the incumbent platform under contract through at least 2027, with no immediate switch planned; GrowthBook is being evaluated for future fit. Its warehouse-native analysis aligns with YETI’s BigQuery workflow, while support for YETI’s iframe-based product customizer requires technical review. Val also valued GrowthBook’s learning repository, AI-accessible experiment history, automated summaries, and potential Microsoft Teams integrations. Follow-up materials and a possible developer session were planned, while leadership changes could trigger a broader platform review.\n\n## Keywords\nExperimentation maturity, Optimizely, GrowthBook, Warehouse-native analytics, Experiment learnings, MCP server\n\n## Action Items\n**Logan Bates**\nInvestigate GrowthBook support for YETI customiser (11:36)\n\n**Christian Liebenow**\nSend follow-up email to Valeria Palana (38:44)",
       "organizer": "christian@growthbook.io",
       "participants": 3,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M9DPZ9RY2E531C3R1XTJZDQ7",
+      "source": "fireflies",
+      "title": "YETI + GrowthBook",
+      "date": "2026-12-11",
+      "duration_minutes": 42.220001220703125,
+      "summary": "# YETI + GrowthBook\nDate: 2026-12-11 | Duration: 42.220001220703125m\n\n## Summary\nYETI evaluated GrowthBook as a capability review while expecting to retain Optimizely through at least 2027, making migration urgency low and pricing secondary to product and technical fit. YETI runs about 100 developer-built dot-com experiences annually and is expanding experimentation to custom pages, iframe experiences, and potential B2B testing in 2027. Its stack includes Optimizely, Salesforce Commerce Cloud, Segment, GA4, BigQuery, and a homegrown reporting sheet. GrowthBook presented warehouse-native analysis, reusable metric governance, segmentation, feature flags, audience targeting, guardrail metrics, Bayesian and frequentist statistics, experiment-history insights, and AI-assisted ideation and analysis. YETI does not currently use feature flags and showed greater interest in AI for analysis and idea generation than automated test construction. Open questions include reporting integration with GA4, Segment, and BigQuery; product analytics; custom dimensions; data portability; and practical ecosystem fit. A follow-up will include an analytics stakeholder and may cover deeper reporting and product analytics workflows.\n\n## Keywords\nWarehouse Native experimentation, Optimizely migration, A/B testing, Feature flags, Experiment analytics, AI-assisted experimentation\n\n## Action Items\n**Brooks Lyford**\nConfirm YETI’s Optimizely contract expiration date (06:20)\n\n**Christian Liebenow**\nCoordinate follow-up session with Valeria Palana (41:50)",
+      "organizer": "christian@growthbook.io",
+      "participants": 5,
       "summary_quality": "good"
     }
   ]

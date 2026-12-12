@@ -1,0 +1,18 @@
+{
+  "company": "discover if a",
+  "slug": "discover-if-a",
+  "last_etl_date": "2026-12-12T15:12:56.981787",
+  "calls": [
+    {
+      "id": "01M9HB4H2DDN38EC0W9N79R3A3",
+      "source": "fireflies",
+      "title": "discover if a white background works or does not work, this Friday! on google meet",
+      "date": "2026-12-11",
+      "duration_minutes": 22.959999084472656,
+      "summary": "# discover if a white background works or does not work, this Friday! on google meet\nDate: 2026-12-11 | Duration: 22.959999084472656m\n\n## Summary\nThe review approved a neutral main background and identified darker card outlines as a nice-to-have, while suggesting fewer cards and a neutral palette as future direction. List views looked good, but feature-page boxes were considered awkward, and the dashboard editor and product analytics need attention. Dashboards may use Slate 2; dark-mode mapping looked good, the token audit was deferred, and sidebar colors were confirmed. The release scope is limited to the new app shell, with the feature flag remaining active during a brief internal review. The target is an end-year release. Gabe is responsible for testing and PR approval, while Adriel will address dashboard editor fixes. Lightweight analytics proposals are preferred, and merging will happen after review feedback.\n\n## Keywords\nApp shell, Background colours, Design system, Dark mode, Product Analytics, Feature flag\n\n## Action Items\n**Gabe Melean**\n- Review organisation invite (03:50)\n- Review app-shell pull request (20:18)\n- Test Product Analytics (21:27)\n\n**Adriel Vieira**\n- Fix dashboard editor styling (22:14)",
+      "organizer": "gabe@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "company": "Product Analytics |",
   "slug": "product-analytics",
-  "last_etl_date": "2026-12-11T15:57:02.413000",
+  "last_etl_date": "2026-12-12T15:12:56.984600",
   "calls": [
     {
       "id": "01KGMVVVST5VWF9HEYV5ZPW8E8",
@@ -846,6 +846,17 @@
       "date": "2026-12-10",
       "duration_minutes": 1,
       "summary": "# Product Analytics | Squad Standup\nDate: 2026-12-10 | Duration: 1m\n\n## Summary\nNo summary available",
+      "organizer": "johnny@growthbook.io",
+      "participants": 6,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M9K31Z75VYKX1524070FY8B9",
+      "source": "fireflies",
+      "title": "Product Analytics | Squad Standup",
+      "date": "2026-12-11",
+      "duration_minutes": 11,
+      "summary": "# Product Analytics | Squad Standup\nDate: 2026-12-11 | Duration: 11m\n\n## Summary\nThe team reviewed progress across data retention, address collection, populations, dashboards, security, and product delivery. The data-retention PR was approved and is planned for Monday’s merge after Mongo index validation; automatic deletion of product analytics after 30 days will remain controlled by feature flags. Address validation PRs cover in-app requirements and license-server checks, with email outreach and an in-app banner targeted before January 1; final banner wording is still needed. Population work advanced through remote saved-group importing, with a demonstration planned later in the day, while UX guidance is still needed for long-running job progress displays. Dashboard work continued through the fifth PR, which includes reviewer feedback, and further testing is planned. Fact-table fixes, grip tiles, metrics auto-onboarding, homepage redesign preparation, and dashboard UI refinements also progressed. GitHub hardening and old API-key revocation were completed, while Terraform monitoring and ingest-related PRs remain under review. Connectivity disruptions affected Johnny Martinez and Alli Leong but did not create ongoing blockers.\n\n## Keywords\nDashboard development, Security hardening, Data retention, Population import, Address validation, Homepage redesign\n\n## Action Items\n##### **Jeremy Dorn**\n\n- Tighten GitHub security controls (02:39)\n- Review population documentation (07:02)\n\n##### **Alli Leong**\n\n- Run dashboard tests (03:11)\n- Continue Terraform pull request (03:11)\n- Coordinate with Johnny Martinez on population-import UX (05:30)\n- Record Loom on population-import UX (06:09)\n- Complete Nobu Ajito review (06:09)\n- Demonstrate population import functionality (06:09)\n- Create population documentation (07:02)\n\n##### **Johnny Martinez**\n\n- Complete current work before vacation (03:45)\n- Adjust dashboard UI (08:52)\n- Finalize metrics layout (08:52)\n- Finish remaining tasks (09:23)\n\n##### **Michael Knowlton**\n\n- Merge data-retention pull request (03:51)\n- Refine address-collection banner (04:41)\n- Send address-collection emails (04:41)\n- Display in-app banner (04:41)\n\n##### **Nobu Ajito**\n\n- Complete bot reviews for fact-table work (07:25)\n- Prepare fact-table pull requests (07:25)\n- Prepare homepage redesign demonstration (07:25)",
       "organizer": "johnny@growthbook.io",
       "participants": 6,
       "summary_quality": "good"

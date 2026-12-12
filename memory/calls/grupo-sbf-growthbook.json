@@ -1,0 +1,18 @@
+{
+  "company": "Grupo SBF + GrowthBook",
+  "slug": "grupo-sbf-growthbook",
+  "last_etl_date": "2026-12-12T15:12:56.983901",
+  "calls": [
+    {
+      "id": "01M9C4P8AKYRWREEYHKNS9893A",
+      "source": "fireflies",
+      "title": "Grupo SBF + GrowthBook: Kickoff (Holdouts)",
+      "date": "2026-12-11",
+      "duration_minutes": 47.63999938964844,
+      "summary": "# Grupo SBF + GrowthBook: Kickoff (Holdouts)\nDate: 2026-12-11 | Duration: 47.63999938964844m\n\n## Summary\nThe session established team responsibilities: Andy owns the strategic account after client handoff, coordinates with engineering, and serves as a support and commercial contact; Vinnie is the search team product manager and primary GrowthBook contact; and Carlos began reviewing mobile-development documentation for the Centauro application but is not involved in the POC. The walkthrough covered holdout evaluation through SDK payloads, control-group assignment, feature-flag evaluation, treatment identification, and assignment-tracking callbacks. It also reviewed configurable holdouts, Boolean defaults, simple flag releases, backend safeguards, and frozen-version protection. Experiment topics included warehouse integration, SDK evaluation data, tracking callbacks, fact-table metrics, revenue, clicks, day-seven retention, page views per user, conversion windows, north-star metrics, and experiment aggregates. Runtime configuration included callback delivery and cached remote saved groups. Andy offered ongoing support, with questions directed through Slack and a follow-up session available if needed.\n\n## Keywords\nHoldout groups, Feature flags, Experiment analysis, Tracking callbacks, Data warehouse metrics, Remote saved groups\n\n## Action Items\n**Vinicius Maciel De Morais**\nSend holdout questions and examples (46:06)\nNotify GrowthBook team about QBID support (46:06)",
+      "organizer": "marsh@growthbook.io",
+      "participants": 11,
+      "summary_quality": "good"
+    }
+  ]
+}

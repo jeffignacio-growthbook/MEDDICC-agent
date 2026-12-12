@@ -1,0 +1,18 @@
+{
+  "company": "Pro packaging",
+  "slug": "pro-packaging",
+  "last_etl_date": "2026-12-12T15:12:56.981110",
+  "calls": [
+    {
+      "id": "01M9EC3BBYJANNSM7DX97S94CB",
+      "source": "fireflies",
+      "title": "Pro packaging",
+      "date": "2026-12-11",
+      "duration_minutes": 36.20000076293945,
+      "summary": "# Pro packaging\nDate: 2026-12-11 | Duration: 36.20000076293945m\n\n## Summary\nThe discussion covered proposed packaging and pricing changes for managed warehouse and BYOW offerings. Starter BYOW removal was proposed because most Starter accounts use managed warehouse and those accounts convert to Pro at higher rates. Pro managed warehouse would become the default, while BYOW could offer a $150 entry tier with one seat and five experiments, plus proposed charges for additional seats and experiments. The group questioned whether seat and experiment fees should be bundled and whether five experiments is too high. Usage data showed that 68% of Pro accounts never exceeded five experiments monthly, while 187 exceeded ten. A two-week, no-credit-card BYOW trial was supported. Managed warehouse-to-BYOW migration appears technically feasible through an event forwarder, but some customers could face cost increases of 10x to 50x. Existing customers may be grandfathered, and product-supported history export is needed. Elyse will rework pricing models, with review planned for Thursday or Friday, while Release 1.5.3 is tentatively planned for January 15 or later.\n\n## Keywords\nPro packaging, Managed Warehouse, Bring Your Own Warehouse, Experiment-based pricing, Event Forwarder, Enterprise pricing\n\n## Action Items\n**Elyse Fox**\nShare staged AI MCP pages (00:22)\nModel experiment caps and usage tiers (05:45)\nModel pricing structures (28:00)\nReview product analytics pricing requirements (32:15)\nRegroup on packaging decision (34:49)",
+      "organizer": "elyse@growthbook.io",
+      "participants": 3,
+      "summary_quality": "good"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "company": "GrowthBook + The Church of Jesus Christ",
+  "slug": "growthbook-the-church-of-jesus-christ",
+  "last_etl_date": "2026-12-12T15:12:56.984067",
+  "calls": [
+    {
+      "id": "01M9K3PWS65A7BPNDJTY04ZFEN",
+      "source": "fireflies",
+      "title": "GrowthBook + The Church of Jesus Christ: Intro",
+      "date": "2026-12-11",
+      "duration_minutes": 41,
+      "summary": "# GrowthBook + The Church of Jesus Christ: Intro\nDate: 2026-12-11 | Duration: 41m\n\n## Summary\nThe discussion focused on testing lead-form landing pages used in advertising campaigns, where prospects submit their name, phone number, and physical address so they can be connected with local missionaries. The main experimentation variables are landing-page content, form layout, and page versions, with submitted leads as the likely primary metric and valid addresses as a secondary or guardrail metric. Current options include Brightspot, Unbounce, or custom-built pages; Brightspot has built-in A/B testing, Unbounce is being tested, and custom pages would require feature flags. GrowthBook could use Adobe Analytics data already available in an organizational warehouse to model the funnel from page visits through form submission. Its platform supports primary, secondary, and guardrail metrics, local SDK evaluation, feature flags, product analytics, and historical experiment learnings. However, Jeff said experimentation tools are not an active priority, while landing-page decisions and other initiatives rank higher. Scott offered follow-up materials, a free trial, and an engineering deep dive if priorities change.\n\n## Keywords\nGrowthBook, Feature flags, A/B testing, Landing-page experimentation, Warehouse-native analytics, Lead-collection forms\n\n## Action Items\n**Scott Keller**\nSend presentation deck (21:43)\nSend follow-up email (37:21)\n\n**Jeff**\nEvaluate A/B-testing tools (36:49)",
+      "organizer": "scott.keller@growthbook.io",
+      "participants": 1,
+      "summary_quality": "good"
+    }
+  ]
+}
