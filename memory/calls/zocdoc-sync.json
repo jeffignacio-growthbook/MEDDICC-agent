@@ -1,0 +1,18 @@
+{
+  "company": "Zocdoc Sync",
+  "slug": "zocdoc-sync",
+  "last_etl_date": "2026-12-15T19:55:50.438833",
+  "calls": [
+    {
+      "id": "01M9V21Q1P504F0AKSGEMSPFMF",
+      "source": "fireflies",
+      "title": "Zocdoc Sync",
+      "date": "2026-12-14",
+      "duration_minutes": 3.490000009536743,
+      "summary": "# Zocdoc Sync\nDate: 2026-12-14 | Duration: 3.490000009536743m\n\n## Summary\nNo summary available",
+      "organizer": "christian@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    }
+  ]
+}

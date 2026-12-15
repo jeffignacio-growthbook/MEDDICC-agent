@@ -1,7 +1,7 @@
 {
   "company": "Nooks + Growthbook",
   "slug": "nooks-growthbook",
-  "last_etl_date": "2026-12-10T14:56:26.321799",
+  "last_etl_date": "2026-12-15T19:55:50.439132",
   "calls": [
     {
       "id": "01M9BBQFWEPGYN710CT24R9N2Y",
@@ -11,6 +11,28 @@
       "duration_minutes": 5.210000038146973,
       "summary": "# Nooks + Growthbook Trial Kickoff\nDate: 2026-12-09 | Duration: 5.210000038146973m\n\n## Summary\nNooks’ initial workflow progressed successfully, including agreement acceptance and review of the Create and Private options, with Christian completing the initial configuration quickly. HubSpot integration was identified as the next step through Nooks Settings, Integrations, and Connect HubSpot, while Apollo and HubSpot connections are needed before a full walkthrough. Slack access remains partially unresolved because Christian could not add Jeff Ignacios without admin permissions, so Lauren planned to try. The team accepted Lauren’s Loom recordings as an interim setup path, with Slack available for follow-up questions. Tomorrow’s sync will remain optional and may be replaced by asynchronous work if integrations are completed. Remaining setup includes selecting phone numbers, configuring the dialer, and confirming that sequence steps and overdue Apollo call tasks pull into Nooks. Task syncing must be validated because sequence configuration may affect behavior.\n\n## Keywords\nNooks, Apollo integration, HubSpot integration, RevOps, Loom setup videos, Sales dialler\n\n## Action Items\n**Lauren Zernov**\nAdd Jeff Ignacios to Slack channel (02:14)\nProvide Jake with Loom videos (02:27)\nHelp Jeff resolve integration issues (03:26)\nReview Jake’s Nooks configuration (04:31)\n\n**Jeff Ignacios**\nConnect Apollo integration (02:27)\nConnect HubSpot integration (02:27)\n\n**Jake Stangl**\nReview Loom setup videos (02:45)\nConfigure Nooks workspace (02:45)\nSelect phone numbers (04:01)\nConfigure dialler (04:01)\nVerify Apollo sequence steps (04:01)",
       "organizer": "jake@growthbook.io",
+      "participants": 4,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M9KCNP0WF36C6GF2G6QQK6N3",
+      "source": "fireflies",
+      "title": "Nooks + Growthbook AE Training",
+      "date": "2026-12-14",
+      "duration_minutes": 26.469999313354492,
+      "summary": "# Nooks + Growthbook AE Training\nDate: 2026-12-14 | Duration: 26.469999313354492m\n\n## Summary\nGrowthbook evaluated Nooks as a potential improvement over existing Salesloft, Apollo, Outreach, and other outbound tools. LinkedIn and calling steps are currently manual, while Nooks aims to automate multichannel sequences, including LinkedIn requests, follow-ups, InMails, and agent-drafted email. AI messaging can use CRM history, prior relationships, mutual connections, web activity, job postings, product launches, funding, and news, but human review remains important because unsupported claims or inaccurate product details could reduce trust. Nooks can use CRM data, Claude MCP, and Notion, while rep feedback and preferences can shape future messaging. Deal Agents monitor calls, extract MEDPIC and other criteria, track blockers and next steps, support pipeline reviews, and identify org charts or warm internal connections. Parallel dialing can call up to five prospects, with Nooks claiming average connection lag below half a second, although user experience remains a concern. Growthbook wants an ICP-specific trial for data science and engineering audiences that demonstrates better messaging, time savings, outbound results, and value compared with current tools. Pricing and quantified comparisons were not established, and no purchase decision was made.\n\n## Keywords\nNooks outbound automation, LinkedIn sequencing, AI personalisation, Deal intelligence, MEDPIC automation, Parallel dialler\n\n## Action Items\n**Lauren Zernov**\nSubmit follow-up questions (26:10)",
+      "organizer": "jake.stangl@growthbook.io",
+      "participants": 8,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M9NNG40G3H9CPGS86ME9JHE4",
+      "source": "fireflies",
+      "title": "Nooks + GrowthBook EMEA Training",
+      "date": "2026-12-14",
+      "duration_minutes": 27.170000076293945,
+      "summary": "# Nooks + GrowthBook EMEA Training\nDate: 2026-12-14 | Duration: 27.170000076293945m\n\n## Summary\nGrowthBook began a two-week, dialer-first Nooks trial expected to run until approximately December 22, while retaining Apollo for sequencing and list building. Lauren Zernov provided workspace access, demonstrated Power Dial, parallel dialing, Adaptive mode, Smart Presence, AI call classification, and prospect context. UK number approval was blocked after rejection during setup, while US approval succeeded; Lauren agreed to investigate. James Shannon planned primarily UK calling, and Marcel Geldner planned Germany and Spain calling, with local-number availability and German cold-calling restrictions discussed. Christian Liebenow had nearly 300 CSV contacts, which were to be uploaded into Apollo, added to a call sequence, and assigned as Apollo call tasks for Nooks. The team was encouraged to begin with Power Dial, then test two or three simultaneous lines. Current outbound phone meetings were described as close to zero, with three to five daily conversations and three to five weekly meetings discussed as possible evaluation benchmarks. The team would track dialing, conversations, meetings, workflow experience, and potential Q1 pipeline impact before considering broader Nooks sequencing.\n\n## Keywords\nNooks dialer, Parallel dialing, Smart Presence, Apollo integration, EMEA cold calling, Phone-number enrichment\n\n## Action Items\n**Christian Liebenow**\nImport CSV into Apollo (10:34)\nPlace contacts in Apollo call sequence (10:34)\n\n**Lauren Zernov**\nInvestigate UK number rejection (12:08)\nAnswer GrowthBook questions (26:37)\n\n**James Shannon**\nTest Nooks dialer (20:44)\nBuild prospect lists in Apollo (23:34)",
+      "organizer": "christian@growthbook.io",
       "participants": 4,
       "summary_quality": "good"
     }

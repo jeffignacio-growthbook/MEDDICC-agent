@@ -1,0 +1,18 @@
+{
+  "company": "Dimension Analysis Boogaloo",
+  "slug": "dimension-analysis-boogaloo",
+  "last_etl_date": "2026-12-15T19:55:50.435979",
+  "calls": [
+    {
+      "id": "01M9X5KZVQGSRHZJEKMGTZVX8Q",
+      "source": "fireflies",
+      "title": "Dimension Analysis Boogaloo vol 2",
+      "date": "2026-12-15",
+      "duration_minutes": 42,
+      "summary": "# Dimension Analysis Boogaloo vol 2\nDate: 2026-12-15 | Duration: 42m\n\n## Summary\nThe discussion examined how the current experiment-analysis model combines snapshots, data requirements, dimensions, and analyses, creating coupling, unclear ownership, and unnecessary data loading. Pre-computed exposure dimensions are stored on the main snapshot, while standalone SQL dimensions create separate snapshots. The Results screen reads analysis entries from snapshots, and requests may load unrelated analyses. Participants favored separating data acquisition from analysis execution, treating dimension data availability and analysis choices as separate decisions, and using smaller independent analysis documents where practical. The Results API should resolve requests across snapshots and analyses, reuse existing analyses when possible, and determine when new warehouse data is required. Before implementation, the team will create a “golden child” target design, map dimension use cases, clarify settings ownership, and document the desired results flow. Luke committed to prepare follow-up material covering the core dimension problem and proposed request and execution flow.\n\n## Keywords\nDimension analysis, Results API, Snapshot data model, Pre-computed dimensions, Post-stratification, Analysis settings\n\n## Action Items\n**Luke Sonnet**\n- Document dimension and snapshot-model problems (32:24)\n- Define results API request-and-resolution flow (32:24)\n- Map settings to data fetching and analysis execution (32:24)\n- Share planning document with team (32:24)",
+      "organizer": "lillia@growthbook.io",
+      "participants": 4,
+      "summary_quality": "good"
+    }
+  ]
+}

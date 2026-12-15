@@ -1,7 +1,7 @@
 {
   "company": "BlaBlaCar & GrowthBook",
   "slug": "blablacar-growthbook",
-  "last_etl_date": "2026-12-05T08:37:40.036381",
+  "last_etl_date": "2026-12-15T19:55:50.438593",
   "calls": [
     {
       "id": "01M05TK8MEMKSQCJEH81W9XK08",
@@ -37,6 +37,17 @@
       "date": "2026-12-04",
       "duration_minutes": 26.1200008392334,
       "summary": "# BlaBlaCar & GrowthBook Onboarding Kickoff\nDate: 2026-12-04 | Duration: 26.1200008392334m\n\n## Summary\nThe discussion aligned customer expectations with the onboarding plan and confirmed that experimentation training should be the primary focus. The session will cover feature flags, experiment creation, execution, and analysis, with developers, data teams, and experiment users attending. Integration training on SDK implementation, warehouse connectivity, queries, GrowthBook setup, and access controls may be skipped because an existing POC and prior A/B testing experience provide a foundation, although gaps may remain. Advanced topics such as bandits, interleaving, and contextual bandits will be deferred until practical questions arise. The audience includes approximately 150 developers and potentially 200 people overall, so two duplicate English-language sessions are planned to keep attendance below Google Meet’s estimated 100-person capacity. Data setup knowledge will be transferred internally, while the Visual Editor will be mentioned and may receive follow-up support after a product-manager POC.\n\n## Keywords\nGrowthBook onboarding, Experimentation training, Feature flags, A/B testing, Data warehouse integration, Visual Editor\n\n## Action Items\n**Chris Sanders**\n- Include GrowthBook Visual Editor overview (24:27)\n- Send calendar links (25:13)\n\n**Adrien LOISON**\n- Coordinate training sessions (16:55)\n- Ask setup owner for internal explanation (23:09)\n- Evaluate product manager onboarding (24:46)",
+      "organizer": "chris@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M9ACHE3YM16BQV73DK0DDYYQ",
+      "source": "fireflies",
+      "title": "BlaBlaCar & GrowthBook Experimentation Training 1",
+      "date": "2026-12-15",
+      "duration_minutes": 87.05999755859375,
+      "summary": "# BlaBlaCar & GrowthBook Experimentation Training 1\nDate: 2026-12-15 | Duration: 87.05999755859375m\n\n## Summary\nThe session explained how controlled experimentation isolates feature impact from broader conversion trends, noting that roughly one-third of shipped features help, one-third have no meaningful effect, and one-third harm the product. GrowthBook uses stable identifiers and deterministic hashing for consistent bucketing, while targeting, rollout settings, feature flags, redirects, and application logic determine exposure and behavior. Assignment events are combined with outcome data to calculate metrics, while dimensions and metric slices support different forms of segmentation. Health checks detect uneven exposure, multiple exposures, insufficient power, and pre-exposure bias. Results require attention to uncertainty: one example showed a 7% lift and 99% chance to win but a wide uncertainty range. Governance features include readiness checklists, templates, namespaces, release plans, projects, and audit history. Power planning estimates sample size and runtime, while bandits and contextual bandits support experiments with many variants or different user contexts. GrowthBook support access is currently routed through a limited internal group.\n\n## Keywords\nExperimentation, Feature flags, User bucketing, Holdout groups, Bayesian analysis, Contextual bandits\n\n## Action Items\n##### **Chris Sanders**\n\n- Provide data-science support (02:24)\n- Continue supporting BlaBlaCar GrowthBook questions (47:57)\n\n##### **Adrien LOISON**\n\n- Monitor meeting chat (03:29)\n\n##### **Unassigned**\n\n- Ensure consistent experiment IDs and unit IDs (08:06)\n- Configure user attributes (13:02)\n- Use rollout control (14:41)\n- Review GrowthBook release plan (24:28)\n- Inspect underlying GrowthBook queries (37:51)\n- Scope GrowthBook projects (40:57)\n- Route future GrowthBook questions (47:57)",
       "organizer": "chris@growthbook.io",
       "participants": 2,
       "summary_quality": "good"

@@ -1,7 +1,7 @@
 {
   "company": "Ashley Stirrup",
   "slug": "ashley-stirrup",
-  "last_etl_date": "2026-09-03T06:04:10.831458",
+  "last_etl_date": "2026-12-15T19:55:50.435563",
   "calls": [
     {
       "id": "01KRJM8GNK1SPEE09WGQ21P2E2",
@@ -25,6 +25,17 @@
       "summary": "# 30 Minute Meeting fs (Ashley Stirrup)\nDate: 2026-08-19 | Duration: 25.709999084472656m\n\n## Summary\nSpeero and Growth Book discussed potential collaboration to leverage their respective customer bases and marketing efforts. Jonny Longden and Ashley Stirrup emphasized mutual interest in joint account-based marketing strategies and exploring overlapping customers for growth. Event sponsorship and lead generation were highlighted as key avenues, including Speero's international events and Growth Book's eagerness to sponsor. Speero also proposed supporting Growth Book's clients with free consulting to enhance client success and tool adoption. Both companies shared insights on product strategies, with Speero focusing on automation and experimentation, while Growth Book emphasized AI integration. The conversation concluded with plans for co-creating marketing content and regular knowledge-sharing sessions to align efforts.\n\n## Keywords\nExperimentation agency, Feature flagging, Partnership development, Server-side testing, Client engagement, Event sponsorship\n\n## Action Items\n\n**Jonny Longden**\nProvide Growth Book with an updated list of clients using Growth Book and common accounts (20:18)\nSend Growth Book a general partnership approach document including acquisition, customer retention, and media engagement strategies (21:22)\nShare Speero’s conference prospectus and sponsorship investment details with Growth Book (15:11)\nSchedule and conduct a free “lunch and learn” presentation on experimentation philosophy for Growth Book and their clients (17:59)\nArrange for Growth Book to present during Speero’s upcoming weekly all-hands meeting (24:13)\n\n**Ashley Stirrup**\nShare draft partner directory page with Speero for review and edits, including links to case studies and vendor diagrams (20:18)\nCoordinate with Growth Book’s CRO to identify joint client opportunities and drive co-selling efforts with Speero (23:39)\nInvite Jonny to participate in the Growth Book podcast and determine podcast format to highlight his expertise and experimentation insights (22:56)\n",
       "organizer": "ashley@growthbook.io",
       "participants": 2,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M9W33M56RQRHWFVZN7DVZPNE",
+      "source": "fireflies",
+      "title": "Ashley Stirrup - 30 minutes meeting",
+      "date": "2026-12-15",
+      "duration_minutes": 22.219999313354492,
+      "summary": "# Ashley Stirrup - 30 minutes meeting\nDate: 2026-12-15 | Duration: 22.219999313354492m\n\n## Summary\nThe discussion covered strong business growth, with Gross Book approximately tripling year over year and an ambition to triple again next year, alongside customers including Anthropic, Sony, Dropbox, Wikipedia, Khan Academy, xAI, and Mistral. Buyer priorities differ: engineering leaders focus on safe releases and feature shutdowns, product teams need stronger education on measuring changes through A/B testing, and experimentation teams advocate gradual rollouts and iteration. Potential content includes an engineering-focused feature-flags white paper, an A/B testing ROI calculator, and a State of Experimentation report. IDC described support spanning awareness, lead generation, nurturing, business value, white papers, primary research, and campaign bundles. Ashley’s separate research cannot be combined directly with IDC data. Next steps include sharing IDC’s resource guide, evaluating commercial options, checking whether Devin Pratt’s article summary can be shared, and arranging an analyst discussion after Ashley returns on January 8.\n\n## Keywords\nFeature flags, A/B testing, Experimentation teams, Third-party validation, ROI calculator, IDC content strategy\n\n## Action Items\n**Gaurav Patil**\nSend Devin Pratt’s LinkedIn profile (17:17)\nCoordinate follow-up discussion (17:40)\nConfirm article summary sharing permission (18:49)\nSend IDC follow-up materials (21:38)\n\n**Wendell Weaver**\nReconnect with Ashley (17:49)",
+      "organizer": "ashley@growthbook.io",
+      "participants": 3,
       "summary_quality": "good"
     }
   ]

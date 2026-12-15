@@ -1,0 +1,18 @@
+{
+  "company": "Acado Feature Flag",
+  "slug": "acado-feature-flag",
+  "last_etl_date": "2026-12-15T19:55:50.435821",
+  "calls": [
+    {
+      "id": "01M9XEJWQ0ENYKD41HR32PBX46",
+      "source": "fireflies",
+      "title": "Acado Feature Flag Platform Trial Planning",
+      "date": "2026-12-15",
+      "duration_minutes": 30.270000457763672,
+      "summary": "# Acado Feature Flag Platform Trial Planning\nDate: 2026-12-15 | Duration: 30.270000457763672m\n\n## Summary\nThe discussion covered contracting, modernization goals, platform capabilities, and commercial evaluation. Acado will support agreement and contract processing through Google Marketplace because direct engagement could require months of legal and government approval. Initiative adoption is targeted for January, with testing and MVPs around February, depending on the full scope. Modernization aims to improve citizen-facing applications, beginning with education, while reducing the negative impact of production releases. The proposed warehouse-native, open-source platform supports SQL-based and point-and-click metrics, natural-language metric creation, feature flags, controlled releases, rollbacks within approximately 10 seconds, targeted user groups, monitored rollouts, experiments, automatic pauses or rollbacks, and integrations across server, frontend, mobile, edge, API, agents, and Google Analytics 4. Managed SaaS is preferred, with an initial scope of feature flagging and experiments. The starting user count may be 30–40, potentially expanding to 200, while education is expected to involve no more than 20 experiments annually. Dan will review pricing and internal approval, and a three-to-four-week trial was proposed. Josue requested that contract or payment start next year, allowing 30–60 days for government payment processing.\n\n## Keywords\nFeature flags, Warehouse-native experimentation, Multi-arm bandits, Google Marketplace procurement, Managed SaaS deployment, Safe rollouts\n\n## Action Items\n**Dan Wathne**\nObtain internal approval for pricing options (26:11)\nPrepare pricing options (26:11)\nMeet with Josue (26:36)\nClarify Google Marketplace process (28:33)\nConsult GrowthBook team on payment terms (29:20)",
+      "organizer": "logan.bates@growthbook.io",
+      "participants": 1,
+      "summary_quality": "good"
+    }
+  ]
+}

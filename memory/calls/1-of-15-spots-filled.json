@@ -1,0 +1,18 @@
+{
+  "company": "1 of 15 spots filled",
+  "slug": "1-of-15-spots-filled",
+  "last_etl_date": "2026-12-15T19:55:50.436089",
+  "calls": [
+    {
+      "id": "01M9RE2M112NPCNST91ZTD7MW5",
+      "source": "fireflies",
+      "title": "45min with Dan and Logan  (1 of 15 spots filled)",
+      "date": "2026-12-15",
+      "duration_minutes": 9.949999809265137,
+      "summary": "# 45min with Dan and Logan  (1 of 15 spots filled)\nDate: 2026-12-15 | Duration: 9.949999809265137m\n\n## Summary\nThe discussion covered a Grand Theft Auto vault-heist route using a GPS path, parking-garage access, an outfit change, and a no-tracker escape vehicle; a failed attempt triggered a five-star chase, while a six-star pursuit was described as nearly impossible to escape. Open-world activities included stealing a commercial plane, kayaking, fishing, scuba-diving, treasure missions, and golf, which requires knocking out guards first. The group planned an English demo with Spanish translation, with Josue identified as a bilingual CTO. Google Meet live translation requires a plan upgrade, while external translation tools and recorded conversations require security and privacy review. Concerns also covered visual inference, phone-login surveillance scenarios, voice-cloning scams affecting less technically savvy and rural residents, and stronger access controls or regulation for advanced AI capabilities.\n\n## Keywords\nGrand Theft Auto, Live translation, Spanish-speaking team, AI privacy, AI regulation, Voice impersonation scams\n\n## Action Items\n**Dan Wathne**\nCoordinate demo participation (09:44)\nPrepare English demo (09:44)\nArrange translation support (09:44)",
+      "organizer": "dan@growthbook.io",
+      "participants": 3,
+      "summary_quality": "good"
+    }
+  ]
+}
