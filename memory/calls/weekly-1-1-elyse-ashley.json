@@ -1,7 +1,7 @@
 {
   "company": "Weekly 1:1 Elyse/Ashley",
   "slug": "weekly-1-1-elyse-ashley",
-  "last_etl_date": "2026-12-09T12:10:19.337837",
+  "last_etl_date": "2026-12-16T11:59:20.563601",
   "calls": [
     {
       "id": "01KMNXNAFYXZRY8GREHENGMFMS",
@@ -132,6 +132,17 @@
       "date": "2026-12-08",
       "duration_minutes": 30.1299991607666,
       "summary": "# Weekly 1:1 Elyse/Ashley\nDate: 2026-12-08 | Duration: 30.1299991607666m\n\n## Summary\nThe discussion focused on redesigning pricing and packaging, especially for BYOW and enterprise expansion. A tiered model with 10 or 15 monthly experiments was considered, with 10 viewed as a reasonable starting point; usage above the cap could lead to a higher tier or a sales conversation. A BYOW model may include a $150 platform fee and $100 per seat, while an offer between Pro and Enterprise could address approximately $35,000–$40,000 accounts. Managed warehouse pricing would remain $150 per month for 5 million events, with usage-based charges beyond that. The team also discussed high-usage accounts, including one with 68 experiments, possible shared-logins, stronger managed warehouse onboarding, warehouse switching, and a free trial through the company site and AWS Marketplace. Analytics views should separate managed warehouse and BYOW revenue, while marketing tests will evaluate calls to action, sign-in designs, and customer segmentation. Elyse will prepare proposal slides and recommendations for Jeremy’s Friday review.\n\n## Keywords\nPricing strategy, Managed warehouse, Experiment usage, Usage-based billing, Onboarding optimisation, Contextual bandit\n\n## Action Items\n**Elyse Fox**\nConfirm managed warehouse usage percentage (06:59)\nPrepare pricing proposal slides (07:55)\nSend pricing proposal to Jeremy (07:55)\nReview high experiment usage accounts (10:36)\nInclude onboarding recommendations in proposal (13:57)\nSchedule pricing review with Jeremy (16:39)\nCreate warehouse adoption views (23:29)\nPush segmented experiment reporting (29:15)\n\n**Ashley Stirrup**\nAdjust calendar details for Jeremy pricing meeting (17:22)\nShare Hex adoption analysis with Elyse (23:41)",
+      "organizer": "ashley@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M9HAAANKVY8S4VSQR538M5AA",
+      "source": "fireflies",
+      "title": "Weekly 1:1 Elyse/Ashley",
+      "date": "2026-12-15",
+      "duration_minutes": 29.43000030517578,
+      "summary": "# Weekly 1:1 Elyse/Ashley\nDate: 2026-12-15 | Duration: 29.43000030517578m\n\n## Summary\nThe discussion covered pricing, AI pages, website positioning, and initiative planning. Elyse will prepare materials for Ashley before the Friday meeting with Jeremy, with the goal of reaching a pricing decision. The current model may become costly for high-seat customers, with an enterprise ceiling discussed around $20k–$30k. Proposed changes included volume discounts, cheaper incremental seats, seat packs, a $25k–$30k talk-to-sales threshold, and evaluating a roughly 30% premium cap over managed warehouse pricing. Product analytics may require a separate seat type around $50 per month, while managed warehouse pricing would retain the applicable $25 event-related charge. The MCP page is substantially complete but needs design cleanup and stronger visibility for metric creation. The AI-native development page requires staging, layout, typography, link, and proof-point refinements. The broader website should clarify MCP’s connection to the software development lifecycle, simplify mobile presentation, and support January planning for next year’s initiatives.\n\n## Keywords\nPricing strategy, Product analytics, Bring-your-own warehouse, Seat-based pricing, MCP, AI-native development\n\n## Action Items\n**Elyse Fox**\nPrepare pricing proposal (00:00)\nSend reviewed proposal to Jeremy (00:00)\nRefine pricing model (12:00)\nDevelop recommended pricing model (20:00)\nUpdate AI and MCP pages (24:00)\nReview AI page presentation (25:00)\nAssess lifecycle visual (27:00)\nFinalize FAQ list (28:00)\nUpdate page FAQs (28:00)\nPrepare pages for review (28:00)\nPlan major initiatives with Scott (28:00)\nDocument major initiatives (28:00)\nPrepare January planning meetings (28:00)\n\n**Ashley Stirrup**\nReview pricing proposal (05:00)\nParticipate in Friday pricing decision review (05:00)",
       "organizer": "ashley@growthbook.io",
       "participants": 2,
       "summary_quality": "good"

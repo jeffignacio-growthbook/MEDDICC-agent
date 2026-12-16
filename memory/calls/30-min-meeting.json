@@ -1,0 +1,18 @@
+{
+  "company": "30 Min Meeting",
+  "slug": "30-min-meeting",
+  "last_etl_date": "2026-12-16T11:59:20.562443",
+  "calls": [
+    {
+      "id": "01M9HAAANQPVZ17H2NFGWA3JSF",
+      "source": "fireflies",
+      "title": "30 Min Meeting w/ROB",
+      "date": "2026-12-15",
+      "duration_minutes": 22.56999969482422,
+      "summary": "# 30 Min Meeting w/ROB\nDate: 2026-12-15 | Duration: 22.56999969482422m\n\n## Summary\nGrowth Book proposed a shared content model in which it drafts most content while Ashley’s team reviews, edits, finalizes, and potentially posts it, supported by brand guidelines and access to technical subject-matter experts through Slack or Teams. Reddit activity would combine owned-sub​​reddit content with helpful posts and comments in relevant communities, building authority before pursuing external subreddit AMAs featuring customer SMEs. Measurement would focus first on AI visibility and citation growth during the initial 90 days, with clearer link-driven traffic expected around four to six months, alongside tracking mentions, sentiment, karma, market share of voice, subreddit coverage, and estimated reach. Content would target engineers, product managers, and data scientists, while incorporating strategic initiatives, releases, and the live free feature-flag product. The proposed cadence includes 30 minutes of weekly review and weekly meetings for six to eight weeks, potentially moving to biweekly meetings. Ashley is leaning toward moving forward, pending internal review and two or three comparable customer examples from Growth Book.\n\n## Keywords\nReddit content strategy, AI citation growth, Subreddit engagement, Ask Me Anything, Content approval workflow, Audience persona targeting\n\n## Action Items\n**Ashley Stirrup**\nProvide persona prioritisation feedback (19:19)\nReview proposal with stakeholder (21:00)\n\n**Rob Harrison**\nSend comparable customer examples (21:23)",
+      "organizer": "ashley@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    }
+  ]
+}

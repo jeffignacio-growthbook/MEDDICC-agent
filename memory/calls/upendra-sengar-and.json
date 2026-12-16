@@ -1,0 +1,18 @@
+{
+  "company": "Upendra Sengar and",
+  "slug": "upendra-sengar-and",
+  "last_etl_date": "2026-12-16T11:59:20.562263",
+  "calls": [
+    {
+      "id": "01M9TS6T7N37BSH1ZAK4266VVP",
+      "source": "fireflies",
+      "title": "Upendra Sengar and Ashley Stirrup",
+      "date": "2026-12-15",
+      "duration_minutes": 12.489999771118164,
+      "summary": "# Upendra Sengar and Ashley Stirrup\nDate: 2026-12-15 | Duration: 12.489999771118164m\n\n## Summary\nNo summary available",
+      "organizer": "ashley@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    }
+  ]
+}

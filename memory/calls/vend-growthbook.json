@@ -1,0 +1,18 @@
+{
+  "company": "Vend & Growthbook",
+  "slug": "vend-growthbook",
+  "last_etl_date": "2026-12-16T11:59:20.562064",
+  "calls": [
+    {
+      "id": "01M9Z2RWT87X46Y4M2BKP3NW2C",
+      "source": "fireflies",
+      "title": "Vend & Growthbook",
+      "date": "2026-12-16",
+      "duration_minutes": 66.05999755859375,
+      "summary": "# Vend & Growthbook\nDate: 2026-12-16 | Duration: 66.05999755859375m\n\n## Summary\nThe discussion covered the current experimentation setup and a potential GrowthBook approach. Vend renewal is underway across e-commerce, jobs, and real estate in four countries and about thirty product teams. Amplitude is established for analytics and experiments, while Snowflake is becoming the source of truth because of data ownership and concerns about Amplitude’s black-box limitations. Unleash will remain the feature-flagging layer. Requirements include trusted assignments at user, organization, pricing, and account levels, retention of the existing internal proxy architecture and SDKs, and support for analysis-only adoption. GrowthBook can make local SDK decisions, send exposure events through Pulse, and use Snowflake as its data store. Costs depend on query complexity rather than traffic or monthly users, with Snowflake costs separate. Enterprise support includes onboarding, training, collaboration channels, and a documented one-hour response. A decision is needed before summer, but privacy review and United States hosting concerns may block the proof of concept. Proposed next steps are a Snowflake demo and delivery of data-flow, data-processing-agreement, nondisclosure, and privacy-review documentation.\n\n## Keywords\nSnowflake-native experimentation, Amplitude migration, Unleash feature flags, Experiment exposure data, Warehouse-native analysis, Privacy and data residency\n\n## Action Items\n**Monica Solberg**\nInitiate privacy review (59:11)\nSend requirements to GrowthBook (01:04:09)\n\n**James Shannon**\nPrepare GrowthBook demonstration (59:11)\nProvide privacy documentation (01:05:17)",
+      "organizer": "remy@growthbook.io",
+      "participants": 4,
+      "summary_quality": "good"
+    }
+  ]
+}

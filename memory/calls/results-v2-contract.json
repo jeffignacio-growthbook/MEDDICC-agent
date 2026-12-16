@@ -1,0 +1,18 @@
+{
+  "company": "Results V2 Contract",
+  "slug": "results-v2-contract",
+  "last_etl_date": "2026-12-16T11:59:20.564055",
+  "calls": [
+    {
+      "id": "01M9XMP1D6PCJPPB72NJ1QNF8N",
+      "source": "fireflies",
+      "title": "Results V2 Contract Proposal and Product Direction",
+      "date": "2026-12-15",
+      "duration_minutes": 58.58000183105469,
+      "summary": "# Results V2 Contract Proposal and Product Direction\nDate: 2026-12-15 | Duration: 58.58000183105469m\n\n## Summary\nThe discussion identified major Results API gaps: requests cannot vary analysis settings, snapshot workflows lack reliable completion status and version stability, and results do not clearly support selecting multiple analysis types. Results V2 should distinguish reading existing data from computing analysis, clarify data and computation timing, reuse experiment data, and avoid unintended notifications, webhooks, or experiment state changes. Custom reports support focused analyses with flexible settings and isolation, but have freshness, caching, and configuration-drift problems. Dashboards can combine analyses and context but have difficult execution, refresh, synchronization, and UX behavior. Results V2 is the immediate priority for REST clients and agents, while the future relationship between reports and dashboards remains unresolved. Lillia Jackson will draft an iterative proposal covering endpoint shape, payloads, supported scenarios, and the results contract; Luke Sonnet will provide historical materials and answer functionality questions. Poor workflows may frustrate users and push analysis needs toward Hex.\n\n## Keywords\nResults API v2, Ephemeral analysis, Custom reports, Experiment dashboards, Incremental refresh, Analysis lifecycle\n\n## Action Items\n**Lillia Jackson**\nCreate living Results API proposal (50:00)\nCompile API design history (54:00)\n\n**Luke Sonnet**\nAnswer Results API questions (51:00)\nReview Slack discussions (52:00)\nShare analysis model materials (55:00)",
+      "organizer": "luke@growthbook.io",
+      "participants": 1,
+      "summary_quality": "good"
+    }
+  ]
+}
