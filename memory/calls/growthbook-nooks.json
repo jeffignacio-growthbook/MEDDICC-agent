@@ -1,0 +1,18 @@
+{
+  "company": "Growthbook + Nooks",
+  "slug": "growthbook-nooks",
+  "last_etl_date": "2026-12-17T06:46:14.513320",
+  "calls": [
+    {
+      "id": "01M9NS3GG5X9J7GC7NDM3DTRHE",
+      "source": "fireflies",
+      "title": "Growthbook + Nooks - Leadership",
+      "date": "2026-12-16",
+      "duration_minutes": 29.700000762939453,
+      "summary": "# Growthbook + Nooks - Leadership\nDate: 2026-12-16 | Duration: 29.700000762939453m\n\n## Summary\nGrowthBook is evaluating Nooks after Christian reported strong connect rates, several meetings, and a day with 67 minutes calling and 42 minutes speaking. Adoption remains limited mainly to Christian and Jake Stengle, while James Shannon and Jake Hire need help with sequencing issues. Lauren and Ryan planned troubleshooting office hours, with an EMEA session targeted for 09:00 Central and broader US enablement after 10:00 Central. Christian’s working sequence and intent-driven account approach will be shared to make outbound activity more repeatable. Lyndsie will explore marketing support for intent signals and data-safe workflows, while Lauren will review marketing automation needs. GrowthBook is considering Nooks as a replacement for Apollo sequencing and potentially sales-specific Fireflies use, while HubSpot remains embedded across the organization. The evaluation also requires review of Apollo data, duplicate-contact risks, workflow dependencies, pricing, implementation impacts, and a potential January decision.\n\n## Keywords\nNooks sequencing, Outbound adoption, Apollo replacement, CRM data integrity, Call recording consolidation, Sales enablement\n\n## Action Items\n**Lauren Zernov**\nReview marketing workflows (05:27)\nRun enablement session (16:46)\nSchedule EMEA troubleshooting session (18:23)\nSchedule US enablement session (18:23)\n\n**Ryan Getz**\nUnblock sequencing representatives (09:34)\nPrepare Nooks pricing (21:19)\nInvestigate Apollo-to-CRM data flow (24:49)\nDocument Nooks system interactions (28:38)\n\n**Christian Liebenow**\nShare outbound success examples (13:49)\nCoordinate GrowthBook evaluation (25:35)\n\n**Lyndsie Berens - GrowthBook**\nInvestigate non-sales Fireflies needs (20:57)\nReview Apollo enrichment workflow (23:29)\n\n**Jeff Ignacio**\nInvestigate Apollo contract status (22:52)\nVerify historical Apollo call data (24:27)\nReview GrowthBook workflows (28:38)",
+      "organizer": "christian@growthbook.io",
+      "participants": 6,
+      "summary_quality": "good"
+    }
+  ]
+}

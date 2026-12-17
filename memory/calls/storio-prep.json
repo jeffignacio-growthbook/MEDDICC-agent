@@ -1,0 +1,18 @@
+{
+  "company": "Storio Prep",
+  "slug": "storio-prep",
+  "last_etl_date": "2026-12-17T06:46:14.519834",
+  "calls": [
+    {
+      "id": "01M9TSBEDB2A1Y10TKRCWQTAK6",
+      "source": "fireflies",
+      "title": "Storio Prep",
+      "date": "2026-12-16",
+      "duration_minutes": 36.58000183105469,
+      "summary": "# Storio Prep\nDate: 2026-12-16 | Duration: 36.58000183105469m\n\n## Summary\nThe discussion focused on preparing a senior Storio audience for a conversation about the business value of list-price testing, GrowthBook’s broader experimentation vision, and the technical gaps needed to run pricing and promotion experiments. The recommended flow starts with discovery of Storio’s strategic bets, pricing priorities, and promotion objectives before product detail. Experiments could begin with controlled pricing options, compare outcomes across markets and traffic sources, and later progress from A/B testing to bandits and contextual bandits. The main technical priority is connecting GrowthBook with Storio’s pricing service or catalog so variant-specific prices flow across the full customer journey, while discount-code integration is considered easier. Identity stitching is not a launch prerequisite, existing promotions can remain active, and gradual traffic ramping can reduce risk. Rémy owns the simplified architecture diagram, Cris owns slide simplification, and James owns final assembly, with demo improvements focused on dimensions, market results, and bandit behavior.\n\n## Keywords\nPricing experimentation, GrowthBook, Bandits, Market segmentation, SDK architecture, Promotions\n\n## Action Items\n**Rémy Marin**\nCreate architecture diagram (14:47)\nUpdate live demo (35:24)\nPrepare bandit demonstration (35:24)\n\n**James Shannon**\nFinalise presentation structure (26:50)\nAdd opening positioning slides (26:50)\nImport Canva slides (33:10)\nReview architecture diagram (34:34)\n\n**Cris Dizon**\nSimplify presentation slides (31:55)\nUpdate shared presentation materials (33:47)",
+      "organizer": "james.shannon@growthbook.io",
+      "participants": 3,
+      "summary_quality": "good"
+    }
+  ]
+}

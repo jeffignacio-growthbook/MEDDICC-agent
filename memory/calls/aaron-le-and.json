@@ -1,7 +1,7 @@
 {
   "company": "Aaron Le and",
   "slug": "aaron-le-and",
-  "last_etl_date": "2026-09-03T06:04:10.799872",
+  "last_etl_date": "2026-12-17T06:46:14.513064",
   "calls": [
     {
       "id": "01KZXX7KBAQRZMRQ99DYPESKSP",
@@ -26,6 +26,17 @@
       "date": "2026-08-31",
       "duration_minutes": 13.279999732971191,
       "summary": "# Aaron Le and Ashley Stirrup\nDate: 2026-08-31 | Duration: 13.279999732971191m\n\n## Summary\nThe team refined company data enrichment by switching from Aviato to Semrush, which costs less than half and produced better results. The target segment was narrowed from around 4,000 companies to 309, focusing on companies with more than 249 employees and created after September 1st. Companies are automatically excluded once their web traffic data is known, keeping enrichment focused on unknown profiles and avoiding duplication. To improve lead scoring, the team planned web traffic, mobile traffic, and combined traffic fields in HubSpot. Aaron guided Ashley through creating a number field for mobile traffic and a calculated field that sums mobile and web traffic, with both grouped under Company information and positioned near existing web traffic properties. Aaron will validate the calculation, review Ashley’s existing tables, and take ownership of populating mobile traffic data. The team also agreed to use approximate traffic tiers rather than exact monthly refreshes to balance useful scoring insights with lower system load and cost.\n\n## Keywords\nHubSpot, data enrichment, web traffic, mobile traffic, Semrush, CRM integration\n\n## Action Items\n\n**Ashley Stirrup**\nShare the current data enrichment table with Aaron for review and possible enhancements (11:34)\n\n**Aaron Le**\nValidate newly created mobile traffic and combined traffic fields in HubSpot and assist with any calculation or data issues (11:01)\nReview Ashley’s enrichment table for refinements and prepare to proceed to the next phase of the project (11:26)\n",
+      "organizer": "ashley@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M9VCX7DZNESPVWCXNBG46ZVV",
+      "source": "fireflies",
+      "title": "Aaron Le and Ashley Stirrup",
+      "date": "2026-12-16",
+      "duration_minutes": 19.350000381469727,
+      "summary": "# Aaron Le and Ashley Stirrup\nDate: 2026-12-16 | Duration: 19.350000381469727m\n\n## Summary\nThe AI BDR workflow is nearing test readiness, with Aaron expecting email-sending capability within days and Ashley approving five test companies from Chris. The qualification flow sources companies and senior contacts through keyword and title filters, excludes HubSpot contacts from outreach, and evaluates others against the GrowthBook ICP and LinkedIn activity. Capacity increased from three to up to eight contacts per company, with automatic Apollo enrollment and planned response notifications for Jake. The team is considering Nooks as a broader sales tool and possible Apollo replacement, while LinkedIn outreach remains a later phase. The AI BDR’s placement between nurturing and active prospecting is still unresolved, with a human-in-the-loop model favored for high-fit accounts. Messaging should become more conversational, reply-focused, and based on low-lift offers. Website, GitHub, documentation, pricing-page, and social signals may improve personalization. Ashley will review contact fit and sequences before sends, while contact volume and HubSpot routing remain open issues.\n\n## Keywords\nAI BDR, Lead scoring, Apollo, Nooks, HubSpot, LinkedIn outreach\n\n## Action Items\n**Aaron Le**\nResearch Nooks capabilities (02:30)\nRun five test companies (07:08)\nPrepare Google Sheet (17:34)\n\n**Ashley Stirrup**\nReview proposed contacts (07:23)\nIdentify HubSpot field or tagging approach (15:17)",
       "organizer": "ashley@growthbook.io",
       "participants": 2,
       "summary_quality": "good"

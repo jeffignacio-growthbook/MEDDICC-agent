@@ -1,7 +1,7 @@
 {
   "company": "GrowthBook & PodMe",
   "slug": "growthbook-podme",
-  "last_etl_date": "2026-08-05T15:57:31.316784",
+  "last_etl_date": "2026-12-17T06:46:14.520488",
   "calls": [
     {
       "id": "6a0eba587cf5fb00143619aa",
@@ -11,7 +11,19 @@
       "duration_minutes": 14,
       "summary": "[Summary failed] [Rami Daghlawi]: Yeah, no worries. No worries. So you're doing the evaluation on the SDK, is what I've gathered. And then you're sending anonymous data to. Or is that correct?\n[James Shannon]: That is",
       "host": "James Shannon",
-      "participants": 3
+      "participants": 3,
+      "summary_quality": "corrupted"
+    },
+    {
+      "id": "01M9JZM11XFE7RC75STCA28TQ7",
+      "source": "fireflies",
+      "title": "GrowthBook & PodMe Experimentation Training",
+      "date": "2026-12-16",
+      "duration_minutes": 47.439998626708984,
+      "summary": "# GrowthBook & PodMe Experimentation Training\nDate: 2026-12-16 | Duration: 47.439998626708984m\n\n## Summary\nChris Sanders provided GrowthBook onboarding covering data pipelines, experiment setup, feature delivery, analysis, UI workflows, governance, and advanced methods. The session explained why controlled experiments are needed: roughly one-third of product features improve outcomes, one-third have no measurable effect, and one-third may harm users or the product. It covered deterministic bucketing, identifier consistency across SDKs, layered targeting, holdouts, rollout allocation, variant weighting, feature flags, Visual Editor changes, URL redirects, rule precedence, namespaces, release plans, approvals, and audit history. Analysis topics included exposure events, fact tables, dimensions, metric slices, warehouse joins, health checks, goal and guardrail metrics, Bayesian lift uncertainty, diagnostic queries, and custom reports. The example showed a 99% chance of winning and 7% lift, while emphasizing that statistical results do not alone establish business value. Power calculations, multi-variant testing, bandits, contextual bandits, context windows, retention, and future implementation support were also discussed.\n\n## Keywords\nGrowthBook, A/B testing, Feature flags, Experiment bucketing, Bayesian analysis, Contextual bandits\n\n## Action Items\n**Chris Sanders**\nProvide support for experimentation questions (46:15)\n\n**Amin Ojani**\nDesign experimentation use cases (46:44)\nSend practical questions and edge cases (46:44)",
+      "organizer": "chris@growthbook.io",
+      "participants": 16,
+      "summary_quality": "good"
     }
   ]
 }

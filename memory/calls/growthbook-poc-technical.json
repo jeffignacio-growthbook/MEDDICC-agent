@@ -1,7 +1,7 @@
 {
   "company": "GrowthBook POC Technical",
   "slug": "growthbook-poc-technical",
-  "last_etl_date": "2026-08-05T15:57:31.364406",
+  "last_etl_date": "2026-12-17T06:46:14.513933",
   "calls": [
     {
       "id": "01KS81ZJNZPX9P4DFS0J8N9057",
@@ -13,7 +13,19 @@
       "organizer": "scott.keller@growthbook.io",
       "participants": 3,
       "keywords": "POC, Redshift schema, enterprise license, GrowthBook, data pipeline, compliance",
-      "action_items": "\n**Scott Keller**\nCreate a Slack Connect channel by Monday to facilitate direct communication among legal, contract, and technical teams during the POC preparation and clearance phases (05:59)\nSend the Master Service Agreement (MSA), order form, and instructions for refreshing the enterprise license to Jeff Knight ahead of the POC kickoff to enable early legal review and contract redlining (06:25)\nCoordinate adding relevant members from GrowthBook and Change.org teams to the Slack channel as needed to support schema discussions, legal, and compliance collaboration (07:11)\n\n**Jeff Knight**\nLead the setup and spin-up of the POC environment starting mid-June after internal training and offsite events, coordinating with Change.org teams for technical preparation (08:16)\nReview and manage legal, infosec, and GDPR compliance requirements as a third-party vendor, involving Change.org stakeholders and GrowthBook; add relevant personnel to Slack channel after the offsite event (06:40)\nCollaborate with Change.org data science and site platform teams to understand Redshift schemas, Terraform updates, and data coverage to validate analytics during the POC (09:16)\nInitiate contract and order form review with legal and security teams to complete redlines promptly before technical work begins (10:38)\n\n**Logan Bates**\nSupport GrowthBook team efforts in schema setup, technical configuration, and experiment design; add team members to Slack channel for collaboration as needed (08:55)\nConfirm use of GrowthBook cloud instance for the POC to ensure speed and simplicity in initial testing phases (05:41)\n"
+      "action_items": "\n**Scott Keller**\nCreate a Slack Connect channel by Monday to facilitate direct communication among legal, contract, and technical teams during the POC preparation and clearance phases (05:59)\nSend the Master Service Agreement (MSA), order form, and instructions for refreshing the enterprise license to Jeff Knight ahead of the POC kickoff to enable early legal review and contract redlining (06:25)\nCoordinate adding relevant members from GrowthBook and Change.org teams to the Slack channel as needed to support schema discussions, legal, and compliance collaboration (07:11)\n\n**Jeff Knight**\nLead the setup and spin-up of the POC environment starting mid-June after internal training and offsite events, coordinating with Change.org teams for technical preparation (08:16)\nReview and manage legal, infosec, and GDPR compliance requirements as a third-party vendor, involving Change.org stakeholders and GrowthBook; add relevant personnel to Slack channel after the offsite event (06:40)\nCollaborate with Change.org data science and site platform teams to understand Redshift schemas, Terraform updates, and data coverage to validate analytics during the POC (09:16)\nInitiate contract and order form review with legal and security teams to complete redlines promptly before technical work begins (10:38)\n\n**Logan Bates**\nSupport GrowthBook team efforts in schema setup, technical configuration, and experiment design; add team members to Slack channel for collaboration as needed (08:55)\nConfirm use of GrowthBook cloud instance for the POC to ensure speed and simplicity in initial testing phases (05:41)\n",
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M9VBP1M96Y8NX843QRRM4J3J",
+      "source": "fireflies",
+      "title": "GrowthBook POC Technical Call",
+      "date": "2026-12-16",
+      "duration_minutes": 31.90999984741211,
+      "summary": "# GrowthBook POC Technical Call\nDate: 2026-12-16 | Duration: 31.90999984741211m\n\n## Summary\nJ. Crew is evaluating GrowthBook as a possible replacement for Monetate, with goals including eliminating visual flicker, supporting web and native iOS experimentation, improving previews and reporting, and preserving flexibility for personalization. Web discussions covered running the SDK at the Akamai edge, server-side rendering, HTML modification, caching, hydration, and assignment persistence, but the correct Next.js and Redux architecture remains unresolved and requires testing. Cache fragmentation is a key risk: three simultaneous two-variant experiments could create eight cache combinations. The native Swift app would need logic for both experiences, while feature flags and dynamic payloads could support configurable behavior without redeployment in some cases. Open integration questions remain around Braze, GA4, GTM, BigQuery, and warehouse-owned measurement. GrowthBook will provide documentation, and J. Crew will test caching, hydration, HTML changes, assignment persistence, and flicker prevention before selecting an architecture.\n\n## Keywords\nGrowthBook, A/B testing, Edge workers, Server-side rendering, iOS feature flags, Google Analytics integration\n\n## Action Items\n**Unassigned**\nAssess hydration behaviour (10:45)\nTest server-side rendering and caching approach (12:49)\nEvaluate edge-worker implementation path (13:15)\nAssess cache-key design (14:02)\nContinue evaluating GrowthBook integration with Braze (25:26)\n\n**Jake Heier**\nProvide server-side rendering, caching, and edge-worker documentation (13:48)\nSend follow-up documentation (31:18)",
+      "organizer": "jake@growthbook.io",
+      "participants": 11,
+      "summary_quality": "good"
     }
   ]
 }

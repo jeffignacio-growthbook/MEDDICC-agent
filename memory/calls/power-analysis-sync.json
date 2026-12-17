@@ -1,0 +1,18 @@
+{
+  "company": "Power Analysis Sync",
+  "slug": "power-analysis-sync",
+  "last_etl_date": "2026-12-17T06:46:14.513456",
+  "calls": [
+    {
+      "id": "01M9XY26BZ9XW2A07BFKR1C0W1",
+      "source": "fireflies",
+      "title": "Power Analysis Sync",
+      "date": "2026-12-16",
+      "duration_minutes": 48.84000015258789,
+      "summary": "# Power Analysis Sync\nDate: 2026-12-16 | Duration: 48.84000015258789m\n\n## Summary\nManual scheduling remains the default, while scheduling and power analysis stay separate and minimum and maximum runtimes continue as guardrails. Power analysis is hidden when unattached, the fully-powered option is disabled without an analysis, and the recommended sample size is prefilled but editable. The definition of the progress metric remains unresolved. Progress and health placement also need resolution, while live-state calculations require a product rethink. The behind-plan section was removed from scope, and informational updates were deferred for follow-up. Power calculations work without saving, generic units replace user labels, and dot separators were removed from the drawer. Luke Smith is testing the next build. (Sources: 03:02, 04:14, 06:01, 10:13, 11:30, 14:38, 20:46, 27:16, 27:46, 30:30, 35:12, 36:30, 43:19, 46:51, 47:09, 48:20.)\n\n## Keywords\nPower analysis, Experiment scheduling, Sample size, Full power, Minimum runtime, Experiment health\n\n## Action Items\n**Gabe Melean**\n- Add tooltip explaining target MDE (06:51)\n\n**Teresa Yung**\n- Remove dot-separated formatting (35:33)\n- Update scheduling labels and badges (40:11)\n- Change estimated-power copy (45:12)\n- Remove live power calculations (46:29)\n- Send simplified implementation to Luke Smith (48:15)\n\n**Luke Smith**\n- Test simplified scheduling changes (48:15)\n- Review Bayesian alpha source (36:10)",
+      "organizer": "gabe@growthbook.io",
+      "participants": 4,
+      "summary_quality": "good"
+    }
+  ]
+}

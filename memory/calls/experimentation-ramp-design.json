@@ -1,0 +1,18 @@
+{
+  "company": "Experimentation Ramp Design",
+  "slug": "experimentation-ramp-design",
+  "last_etl_date": "2026-12-17T06:46:14.513559",
+  "calls": [
+    {
+      "id": "01MA0AME0H1F9N89XRD7QMCZQA",
+      "source": "fireflies",
+      "title": "Experimentation Ramp Design Alignment",
+      "date": "2026-12-16",
+      "duration_minutes": 28.040000915527344,
+      "summary": "# Experimentation Ramp Design Alignment\nDate: 2026-12-16 | Duration: 28.040000915527344m\n\n## Summary\nThe discussion confirmed that two-sided tests remain supported, while guardrails will default to one-sided testing with two-sided options retained. Metric-level configuration is needed, but the definition of one-tailed testing and the do-no-harm test remain unresolved. Ramp schedules were identified as a prominent feature request, with advancement requiring data signals, consideration of goal failures, and an option for human approval. Product design should use a unified analysis-plan model, simplify progressive ramp configuration, support changes to targeting conditions, and distinguish safe rollouts separately. Next steps include aligning on the design before exploration, proposing ramp flows, and scoping the complexity associated with statistical power. Sources: decision framework, ramp scheduling, product design, and open-question notes.\n\n## Keywords\nExperiment decision framework, Ramp schedules, One-sided testing, Guardrail metrics, Safe rollouts, Progressive configuration\n\n## Action Items\n**Gabe Melean**\nDevelop ramping UX concepts (17:04)\n\n**Luke Smith**\nClarify safe rollout differences (26:57)\nPropose ramp-up flows (27:23)\nDefine ramp-up parameters (27:23)",
+      "organizer": "gabe@growthbook.io",
+      "participants": 1,
+      "summary_quality": "good"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "company": "Weekly GrowthBook and",
   "slug": "weekly-growthbook-and",
-  "last_etl_date": "2026-12-02T22:13:31.657548",
+  "last_etl_date": "2026-12-17T06:46:14.514453",
   "calls": [
     {
       "id": "01KKA2YRZYW6WA7Q0DFFT230Z3",
@@ -240,6 +240,17 @@
       "date": "2026-12-02",
       "duration_minutes": 34.36000061035156,
       "summary": "# Weekly GrowthBook and Mastiff Software Meeting\nDate: 2026-12-02 | Duration: 34.36000061035156m\n\n## Summary\nGrowthBook expects to finish the quarter above $5M ARR, excluding Anthropic, and reach roughly $20M ARR after approximately tripling during the year. Enterprise hiring remains necessary because sales conversations, security reviews, and decision-making are still time-intensive, while Pro growth is viewed as promising but underinvested in marketing, advertising, onboarding, and customer training. Tyler is being considered for a high-leverage growth role, Alan is progressing toward a role-play, and GrowthBook needs an external SE and experienced sales manager; the manager search could take about eight weeks with a potential February 1 start. Pro and Enterprise positioning remains unresolved, with Pro potentially focused on customers running fewer than 20 experiments annually. Brent also discussed PE firms as a possible larger-account segment and proposed connecting Massive to Claude through MCP, although organization permissions and monthly data updates remain blockers.\n\n## Keywords\nPLG growth, Enterprise sales, Sales hiring, AI productivity, Mastiff MCP, Open-source pricing\n\n## Action Items\n**Brent Holloway**\nProvide third-party data (06:46)\nShare findings with Ryan and GrowthBook (06:46)\nMaintain communication with Madeline (12:52)\nRevisit OEM discussion (12:52)\nPromote sales-engineer opening (24:53)\nSend qualified prospects to Ryan (24:53)\nSource sales-manager candidates (28:15)\nDedicate recruiting bandwidth (28:15)\nShare qualified candidates with Ryan (28:15)\n\n**Ryan McGurk**\nIntroduce Tyler to Graham (07:51)\nCollect feedback on Tyler’s fit (07:51)\nCollect Graham’s feedback on Alan (12:45)\nAssess Alan’s closing intensity (12:45)\nPublish sales-engineer opening (24:53)\nOpen external sales-manager requisition (26:33)\nObtain organisation-level permissions (33:30)\nAdd Mastiff connector to Claude (33:30)\nTest Mastiff prompts (33:30)",
+      "organizer": "ryan.mcgurk@growthbook.io",
+      "participants": 3,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M9EM5VCY6PPSEEXHJA7C20CK",
+      "source": "fireflies",
+      "title": "Weekly GrowthBook and Mastiff Software Meeting",
+      "date": "2026-12-16",
+      "duration_minutes": 18.5,
+      "summary": "# Weekly GrowthBook and Mastiff Software Meeting\nDate: 2026-12-16 | Duration: 18.5m\n\n## Summary\nHiring discussions advanced Beth as a strong operations candidate, while Sean Martin was unlikely to progress; Mike, Justin, and Tyler remained under review, with some decisions potentially moving to January. Ryan and Ali planned financial modeling to weigh 100% year-over-year growth against maintaining two years of cash runway, while an urgent need for frontline sales leadership and an Eastern time zone sales engineer remained. GrowthBook considered testing value-first LinkedIn outreach using 15–20 Ronnie Kohavi books, costing an estimated $300–$400, with Jennifer potentially handling fulfillment. The team also discussed stronger sales-to-success handoffs, documented swim lanes, QBR steps, and HubSpot expansion tracking. Massive’s pipeline beta added rep-level, ICP, non-ICP, and open-pipeline views but still required validation. Enterprise performance was described as strong; Anthropic represented $1.6 million of the referenced $2.2 million, while ClickHouse discussions remained exploratory.\n\n## Keywords\nSales hiring, Pipeline planning, Sales operations, Customer success handoff, Outbound prospecting, Revenue growth\n\n## Action Items\n**Ryan McGurk**\nContinue conversation with Beth (04:08)\nReview financial plan with Ali (07:00)\nSpeak with ClickHouse (08:06)\nReview book-based outreach test (12:11)\nOrganize territory assignments (13:19)\nLocate sales-to-success handoff document (15:43)\nExplore Massive pipeline analytics beta (16:59)\n\n**Brent Holloway**\nSource sales-engineering candidate (06:42)\nDiscuss book-based prospecting test (12:48)",
       "organizer": "ryan.mcgurk@growthbook.io",
       "participants": 3,
       "summary_quality": "good"

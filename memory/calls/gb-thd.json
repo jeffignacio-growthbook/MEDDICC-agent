@@ -1,0 +1,18 @@
+{
+  "company": "GB + THD",
+  "slug": "gb-thd",
+  "last_etl_date": "2026-12-17T06:46:14.515001",
+  "calls": [
+    {
+      "id": "01M9V35D0NG4WHB2WSEKAGZ2TE",
+      "source": "fireflies",
+      "title": "GB + THD | POC & review planning",
+      "date": "2026-12-16",
+      "duration_minutes": 67,
+      "summary": "# GB + THD | POC & review planning\nDate: 2026-12-16 | Duration: 67m\n\n## Summary\nGrowthBook received strong feedback and is being seriously considered as Home Depot’s next experimentation platform, potentially expanding into product analytics. Leadership will review the broader platform strategy on January 4, including architecture, self-hosting, cloud transition, pricing, consulting, integrations, and three-to-five-year fit. PSRB approval is required before production-site access, with review scheduled for January 27 and architecture materials targeted for January 25. The initial approach favors GrowthBook Cloud, with a future move to Home Depot infrastructure remaining possible. BigQuery is the primary initial data dependency, while Growth Loop, Customer Journey Analytics, Contentful, SDKs, and permissions require validation. The POC will test Contentful experiments, client-side performance, Adobe experiment analysis, and a server-side migration plan. Q1 is reserved for the POC and platform decision; if approved, Adobe Target migration would occur from Q2 through Q4 before its planned year-end sunset. Sandbox preparation, technical documentation, security support, and shared collaboration processes will begin beforehand.\n\n## Keywords\nGrowthBook POC, PSRB security review, Adobe Target migration, BigQuery warehouse integration, Contentful experimentation, Growth Loop CDP\n\n## Action Items\n**Apurva Sandbhor**\nConfirm GrowthBook attendance (07:46)\nCompile PSRB intake materials (07:46)\nConfirm Slack onboarding (49:42)\nProvide PSRB example format (41:34)\nProvide ecosystem view (42:41)\n\n**Scott Keller**\nArrange customer references (08:35)\nPrepare leadership discussion (09:32)\nConfirm CJA integration (26:06)\nUpdate POC document (34:04)\nSend collaboration document (35:55)\nEstablish enterprise sandbox (47:50)\nSend SDK documentation (48:41)\nCreate shared Slack channel (51:14)\nFrame cloud-first discussion (53:45)\nSend POC follow-up materials (55:13)\n\n**Logan Bates**\nSend Adobe import documentation (32:20)\nConfirm Growth Loop integration (27:27)\nSupport SDK workflow evaluation (48:26)\nProvide BigQuery access requirements (45:14)",
+      "organizer": "scott.keller@growthbook.io",
+      "participants": 3,
+      "summary_quality": "good"
+    }
+  ]
+}

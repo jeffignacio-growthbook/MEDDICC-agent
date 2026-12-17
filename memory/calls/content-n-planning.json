@@ -1,0 +1,18 @@
+{
+  "company": "Content N Planning",
+  "slug": "content-n-planning",
+  "last_etl_date": "2026-12-17T06:46:14.513653",
+  "calls": [
+    {
+      "id": "01M9GG2RZJPGAQD43VFSCYBY3R",
+      "source": "fireflies",
+      "title": "Content N Planning",
+      "date": "2026-12-16",
+      "duration_minutes": 62.86000061035156,
+      "summary": "# Content N Planning\nDate: 2026-12-16 | Duration: 62.86000061035156m\n\n## Summary\nThe discussion reviewed GrowthBook’s documentation traffic decline, noting that it began before the Mintlify migration while keyword rankings remained strong and branded searches declined across the market. Increasing agent and LLM usage, especially Claude Code access, will be assessed through Mintlify reporting. SEO and AEO improvements should focus on clear titles, descriptive headings, complete introductions, and extractable takeaways while preserving author voice and selectively optimizing strategic content. Proposed workflow changes include Content Ops reviews, reusable author checklists, intent-based CTAs, and deeper review for high-priority material. The Gem Ops calendar, weekly publishing mix, and experimental landing-page strategy require further review and evidence. The group also identified a need for clearer content success criteria and improved Compy attribution. Finally, participants discussed use-case content for free feature flags, clearer open-source, cloud, and agent-oriented entry paths, and reusable website components linked to appropriate upgrade paths.\n\n## Keywords\nDocumentation SEO, Answer-engine optimisation, Content strategy, Landing pages, Feature flags, Mintlify\n\n## Action Items\n**Jason Faber**\nComplete documentation performance audit (00:21)\nSend Mintlify traffic screenshots (02:22)\nReview content calendar (20:05)\nReview landing-page strategy (34:15)\n\n**Jack Virag**\nAdd editorial review step (09:11)\nCreate article-optimisation resource (10:44)\nReview one-shot guide titles (18:12)\nShare content-format guidance (26:24)\nAdd Jason Faber to content calendar (34:23)\nClarify landing-page CTAs (36:57)\nReview content batches (41:27)\nAdd free feature-flag use cases (48:01)\nMap free feature-flag content (56:46)\nImprove pricing-and-plans component (58:52)\n\n**Karen Henke**\nReview landing-page strategy (34:23)\nReview weekly content batches (41:27)\n\n**Ashley Stirrup**\nSend free feature-flag notes (58:15)",
+      "organizer": "ashley@growthbook.io",
+      "participants": 7,
+      "summary_quality": "good"
+    }
+  ]
+}

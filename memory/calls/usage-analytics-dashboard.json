@@ -1,0 +1,18 @@
+{
+  "company": "Usage Analytics Dashboard",
+  "slug": "usage-analytics-dashboard",
+  "last_etl_date": "2026-12-17T06:46:14.515125",
+  "calls": [
+    {
+      "id": "01MA02MNCMK66NX07RCRQ95NAE",
+      "source": "fireflies",
+      "title": "Usage Analytics Dashboard V1 Review",
+      "date": "2026-12-16",
+      "duration_minutes": 30.850000381469727,
+      "summary": "# Usage Analytics Dashboard V1 Review\nDate: 2026-12-16 | Duration: 30.850000381469727m\n\n## Summary\nThe discussion defined a single-environment usage view with selectable ranges of 24 hours, seven days, and 30 days. Live view will use polling, with caching and reduced refresh activity when tabs are inactive. V1 focuses on at-a-glance usage, while larger time ranges may use aggregated data. Possible grouping dimensions include value, source, and rule, although the stacked-chart toggle remains undecided. Visual decisions include matching Product Analytics colors, listing top contributors first, redesigning the legend with side placement, and adding a collapsible sparkline whose state is remembered. Environment sparklines were deferred to V2. Rule editing remains crowded, mobile support is limited, and JSON popovers require a mobile alternative.\n\n## Keywords\nFeature diagnostics, live polling, query caching, chart visualisations, legend design, responsive UI\n\n## Action Items\n**Andy White**\nVerify live-view caching (03:44)\nDetermine longer-range aggregation (07:56)\nSend local setup prompt (29:46)\n\n**Gabe Melean**\nReview JSON flag presentation (29:34)",
+      "organizer": "gabe@growthbook.io",
+      "participants": 1,
+      "summary_quality": "good"
+    }
+  ]
+}

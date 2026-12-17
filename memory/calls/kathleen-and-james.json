@@ -1,0 +1,18 @@
+{
+  "company": "Kathleen and James",
+  "slug": "kathleen-and-james",
+  "last_etl_date": "2026-12-17T06:46:14.520628",
+  "calls": [
+    {
+      "id": "01M9TT9M8K179NXAXSA8JP2TMY",
+      "source": "fireflies",
+      "title": "Kathleen and James Shannon",
+      "date": "2026-12-16",
+      "duration_minutes": 23.100000381469727,
+      "summary": "# Kathleen and James Shannon\nDate: 2026-12-16 | Duration: 23.100000381469727m\n\n## Summary\nVWO remains the primary A/B testing tool, while GrowthBook is mainly used for engineering feature flags and some product experiments. Product testing is expected to shift gradually toward GrowthBook for algorithm changes, personalization, and recommender systems, while marketing testing will likely remain in VWO. The main obstacle is inconsistent reporting: VWO and company systems track metrics separately, and GrowthBook is not currently connected to BigQuery. Connecting BigQuery would allow GrowthBook to display experiment results from records containing the experiment, variant, exposure time, and user ID, creating a shared reporting layer. Implementation also requires confirming event availability, clarifying access, and considering the Pro plan’s 30-user capacity. Legal must review privacy and cookie-consent treatment; customer data would remain in BigQuery while GrowthBook displays aggregated outcomes. James will provide enablement and legal materials, and follow-up is planned for January after internal planning.\n\n## Keywords\nGrowthBook, Feature flagging, A/B testing, BigQuery, Experiment analytics, Data privacy\n\n## Action Items\n**James Shannon**\nSend privacy and legal documentation (19:54)\nProvide slide deck or supporting materials (21:28)\nFollow up with Kathleen by email (22:15)\n\n**Kathleen Riginding**\nDiscuss GrowthBook expansion with manager (21:39)\nReconnect with James after planning discussions (21:39)\nIntroduce James to data-team contact (21:39)",
+      "organizer": "james.shannon@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    }
+  ]
+}

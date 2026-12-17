@@ -1,7 +1,7 @@
 {
   "company": "Demo Call with",
   "slug": "demo-call-with",
-  "last_etl_date": "2026-12-15T19:55:50.446439",
+  "last_etl_date": "2026-12-17T06:46:14.517272",
   "calls": [
     {
       "id": "01KVQXF41EXDVS8JGZYMQR0H74",
@@ -1456,6 +1456,17 @@
       "summary": "# Demo Call with Eduardo Milhomen from ZapSign\nDate: 2026-12-09 | Duration: 21.299999237060547m\n\n## Summary\nZapSign is evaluating GrowthBook because LaunchDarkly pricing increases and security concerns prompted a search for alternatives. The primary need is feature-flag management with SSO, encrypted SDK access, role-based access control, rollback, and support for multiple projects. Self-hosted Enterprise keeps data on ZapSign’s infrastructure, avoids usage-based pricing, and includes enterprise security features, unlimited projects, support, and a private support channel. Pro Cloud costs $40 per user monthly but lacks required Enterprise capabilities and includes usage charges. Enterprise pricing starts at $20,000 annually, with estimates slightly above $40,000 to approximately $45,000 annually for 20 users. User scope remains unresolved because discussions referenced approximately 20 users and 200 engineering seats. ZapSign will test Enterprise, potentially using a flexible one-to-six-week evaluation period around the holidays, then review budget approval. Cloud Enterprise usage pricing, licensed users, trial timing, and final plan selection remain open.\n\n## Keywords\nFeature flags, LaunchDarkly migration, GrowthBook Enterprise, Self-hosted deployment, Role-based access control, SSO\n\n## Action Items\n**Eduardo Milhomen**\nBegin evaluating GrowthBook Enterprise plan (12:46)\nAssess Enterprise plan (12:46)\nInclude ZapSign teammates in evaluation session (16:59)\nSchedule follow-up evaluation session (17:12)\n\n**Dan Wathne**\nPrepare draft order form (17:12)\nShare customer agreement and terms of service (17:12)\nInvestigate December signing incentive (17:12)\nProvide Enterprise license key (18:26)\nCreate external Slack channel (19:34)",
       "organizer": "dan@growthbook.io",
       "participants": 4,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M9V6RXMK2068EAFYPT2RY3RG",
+      "source": "fireflies",
+      "title": "Demo Call with Bill Sowa from Krispy Kreme",
+      "date": "2026-12-16",
+      "duration_minutes": 36.369998931884766,
+      "summary": "# Demo Call with Bill Sowa from Krispy Kreme\nDate: 2026-12-16 | Duration: 36.369998931884766m\n\n## Summary\nThe discussion focused on replacing LaunchDarkly because its cost is viewed as excessive, with feature flags mainly supporting risky releases, permanent flags, and contractor development. Experimentation has been limited to 12–15 tests over the past year and approximately five this year, with purchase metric as the primary measure. Requirements include using Snowflake for warehouse-native measurement, a SQL-backed metrics catalog, guardrail monitoring, automatic rollback, development environments, Boolean and JSON flags, rollout targeting, identity stitching from guest to known users, secondary identifiers, and sticky bucketing documentation. GrowthBook was presented as a flexible, open-source option with advanced targeting, configuration inheritance, revision rollback, deeper Bayesian or frequentist analysis, funnel and segment breakdowns, and API-based flag migration. LaunchDarkly costs more than $100,000, while the preferred spend is $50,000 or less; GrowthBook was estimated at approximately $65,000 annually, including a $50,000 platform fee and $1,000 per user for 10–15 users. Pricing and technical materials will support gradual stakeholder review before an end-January follow-up and the April renewal milestone.\n\n## Keywords\nFeature flagging, Experimentation, LaunchDarkly, Warehouse-native analytics, Snowflake, Sticky bucketing\n\n## Action Items\n**Logan Bates**\nSend identity documentation (26:41)\n\n**Kris Washburn**\nProvide pricing information (33:54)\nFollow up with Bill Sowa (35:07)\n\n**Bill Sowa**\nCompare capabilities and pricing (34:22)\nShare evaluation with stakeholders (34:22)\nShare identity documentation (34:58)",
+      "organizer": "kris@growthbook.io",
+      "participants": 3,
       "summary_quality": "good"
     }
   ]
