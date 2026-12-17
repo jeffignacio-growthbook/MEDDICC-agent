@@ -1,6 +1,6 @@
 {
-  "last_etl_date": "2026-12-16T10:42:51.784909",
-  "total_deals": 187,
+  "last_etl_date": "2026-12-17T04:04:53.982254",
+  "total_deals": 184,
   "excluded_closed_stages": [
     "closedwon",
     "closedlost",
@@ -33,7 +33,7 @@
       "close_date": null,
       "owner": "",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:45.811394"
+      "last_modified": "2026-12-17T04:04:49.646985"
     },
     "58029773373": {
       "deal_id": "58029773373",
@@ -51,7 +51,7 @@
       "close_date": "2026-09-30T13:24:08.702Z",
       "owner": "cary@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:45.844666"
+      "last_modified": "2026-12-17T04:04:49.672236"
     },
     "60786197152": {
       "deal_id": "60786197152",
@@ -69,25 +69,7 @@
       "close_date": "2026-09-30T17:55:29.318Z",
       "owner": "cary@growthbook.io",
       "sdr_owner_email": "marsh@growthbook.io",
-      "last_modified": "2026-12-16T10:42:45.876539"
-    },
-    "58939926620": {
-      "deal_id": "58939926620",
-      "deal_name": "OpenTable- Demo Request",
-      "company_name": "OpenTable",
-      "company_slug": "opentable",
-      "company_id": "43574617373",
-      "company_domain": "opentable.com",
-      "company_employee_count": 1450,
-      "segment": "Mid-Market",
-      "segment_reason": null,
-      "pipeline": "default",
-      "stage": "presentationscheduled",
-      "arr": "220000.0",
-      "close_date": "2026-11-27T21:59:03.264Z",
-      "owner": "dan@growthbook.io",
-      "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:45.908392"
+      "last_modified": "2026-12-17T04:04:49.696722"
     },
     "43476197521": {
       "deal_id": "43476197521",
@@ -105,7 +87,7 @@
       "close_date": "2026-11-30T18:00:00Z",
       "owner": "jennifer@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:45.940511"
+      "last_modified": "2026-12-17T04:04:49.723061"
     },
     "64885894788": {
       "deal_id": "64885894788",
@@ -123,7 +105,7 @@
       "close_date": "2026-11-30T19:35:18.505Z",
       "owner": "jake@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:45.973508"
+      "last_modified": "2026-12-17T04:04:49.748196"
     },
     "58956770692": {
       "deal_id": "58956770692",
@@ -141,7 +123,7 @@
       "close_date": "2026-11-30T19:35:25.892Z",
       "owner": "jake@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:46.005801"
+      "last_modified": "2026-12-17T04:04:49.772845"
     },
     "66227389030": {
       "deal_id": "66227389030",
@@ -159,7 +141,7 @@
       "close_date": "2026-12-15T00:00:00Z",
       "owner": "james.shannon@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:46.037900"
+      "last_modified": "2026-12-17T04:04:49.797536"
     },
     "60178287462": {
       "deal_id": "60178287462",
@@ -177,7 +159,7 @@
       "close_date": "2026-12-15T09:51:30.264Z",
       "owner": "james.shannon@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:46.070138"
+      "last_modified": "2026-12-17T04:04:49.822176"
     },
     "65354875455": {
       "deal_id": "65354875455",
@@ -195,7 +177,7 @@
       "close_date": "2026-12-18T08:44:03.729Z",
       "owner": "marcel@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:46.102759"
+      "last_modified": "2026-12-17T04:04:49.847283"
     },
     "66612687714": {
       "deal_id": "66612687714",
@@ -213,7 +195,7 @@
       "close_date": "2026-12-18T15:20:36.637Z",
       "owner": "marcel@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:46.134963"
+      "last_modified": "2026-12-17T04:04:49.872015"
     },
     "65291792291": {
       "deal_id": "65291792291",
@@ -231,25 +213,7 @@
       "close_date": "2026-12-18T15:21:43.478Z",
       "owner": "marcel@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:46.167187"
-    },
-    "65189883743": {
-      "deal_id": "65189883743",
-      "deal_name": "Eon Dental - Demo Request",
-      "company_name": "Eon Dental",
-      "company_slug": "eon-dental",
-      "company_id": "58553140753",
-      "company_domain": "eondental.com",
-      "company_employee_count": 351,
-      "segment": "Mid-Market",
-      "segment_reason": null,
-      "pipeline": "default",
-      "stage": "appointmentscheduled",
-      "arr": "0",
-      "close_date": "2026-12-22T00:00:00Z",
-      "owner": "james.shannon@growthbook.io",
-      "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:46.200009"
+      "last_modified": "2026-12-17T04:04:49.896664"
     },
     "66778191209": {
       "deal_id": "66778191209",
@@ -267,7 +231,7 @@
       "close_date": "2026-12-23T08:14:51.837Z",
       "owner": "marcel@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:46.232846"
+      "last_modified": "2026-12-17T04:04:49.921317"
     },
     "61437846967": {
       "deal_id": "61437846967",
@@ -285,7 +249,7 @@
       "close_date": "2026-12-23T18:00:00Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:46.264597"
+      "last_modified": "2026-12-17T04:04:49.946099"
     },
     "68277507103": {
       "deal_id": "68277507103",
@@ -303,7 +267,7 @@
       "close_date": "2026-12-25T21:06:54.694Z",
       "owner": "dan@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:46.296356"
+      "last_modified": "2026-12-17T04:04:49.970759"
     },
     "66642475320": {
       "deal_id": "66642475320",
@@ -321,7 +285,7 @@
       "close_date": "2026-12-26T21:07:04Z",
       "owner": "dan@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:46.328313"
+      "last_modified": "2026-12-17T04:04:49.995572"
     },
     "65355068471": {
       "deal_id": "65355068471",
@@ -339,7 +303,7 @@
       "close_date": "2026-12-28T15:12:34.267Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:46.360189"
+      "last_modified": "2026-12-17T04:04:50.020180"
     },
     "66304698694": {
       "deal_id": "66304698694",
@@ -357,7 +321,7 @@
       "close_date": "2026-12-30T14:32:08.698Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:46.392255"
+      "last_modified": "2026-12-17T04:04:50.045083"
     },
     "63433718401": {
       "deal_id": "63433718401",
@@ -375,7 +339,7 @@
       "close_date": "2026-12-31T00:00:00Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:46.423976"
+      "last_modified": "2026-12-17T04:04:50.069725"
     },
     "69264318469": {
       "deal_id": "69264318469",
@@ -393,7 +357,7 @@
       "close_date": "2026-12-31T00:00:00Z",
       "owner": "james.shannon@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:46.456174"
+      "last_modified": "2026-12-17T04:04:50.094449"
     },
     "62678252395": {
       "deal_id": "62678252395",
@@ -411,7 +375,7 @@
       "close_date": "2026-12-31T15:55:54.166Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:46.493308"
+      "last_modified": "2026-12-17T04:04:50.120052"
     },
     "63834925459": {
       "deal_id": "63834925459",
@@ -429,7 +393,7 @@
       "close_date": "2026-12-31T16:13:04.607Z",
       "owner": "marsh@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:46.525158"
+      "last_modified": "2026-12-17T04:04:50.144865"
     },
     "66137517447": {
       "deal_id": "66137517447",
@@ -447,7 +411,7 @@
       "close_date": "2026-12-31T18:00:17.259Z",
       "owner": "cary@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:46.557523"
+      "last_modified": "2026-12-17T04:04:50.175996"
     },
     "60667714821": {
       "deal_id": "60667714821",
@@ -465,7 +429,7 @@
       "close_date": "2026-12-31T21:08:33.369Z",
       "owner": "cary@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:46.589547"
+      "last_modified": "2026-12-17T04:04:50.198262"
     },
     "66277169494": {
       "deal_id": "66277169494",
@@ -483,7 +447,25 @@
       "close_date": "2026-12-31T22:00:13.331Z",
       "owner": "cary@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:46.621408"
+      "last_modified": "2026-12-17T04:04:50.220586"
+    },
+    "58939926620": {
+      "deal_id": "58939926620",
+      "deal_name": "OpenTable- Demo Request",
+      "company_name": "OpenTable",
+      "company_slug": "opentable",
+      "company_id": "43574617373",
+      "company_domain": "opentable.com",
+      "company_employee_count": 1450,
+      "segment": "Mid-Market",
+      "segment_reason": null,
+      "pipeline": "default",
+      "stage": "presentationscheduled",
+      "arr": "230000",
+      "close_date": "2026-12-31T22:43:06.139Z",
+      "owner": "dan@growthbook.io",
+      "sdr_owner_email": null,
+      "last_modified": "2026-12-17T04:04:50.243224"
     },
     "66021670762": {
       "deal_id": "66021670762",
@@ -501,7 +483,7 @@
       "close_date": "2026-12-31T23:20:51.492Z",
       "owner": "kris@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:46.653267"
+      "last_modified": "2026-12-17T04:04:50.265613"
     },
     "69383057523": {
       "deal_id": "69383057523",
@@ -519,7 +501,7 @@
       "close_date": "2027-01-01T03:30:31.056Z",
       "owner": "dan@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:46.685138"
+      "last_modified": "2026-12-17T04:04:50.288590"
     },
     "69313944210": {
       "deal_id": "69313944210",
@@ -537,7 +519,7 @@
       "close_date": "2027-01-09T03:30:52.914Z",
       "owner": "dan@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:46.717363"
+      "last_modified": "2026-12-17T04:04:50.310921"
     },
     "65886188216": {
       "deal_id": "65886188216",
@@ -555,7 +537,7 @@
       "close_date": "2027-01-10T00:00:00Z",
       "owner": "kris@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:46.749474"
+      "last_modified": "2026-12-17T04:04:50.333363"
     },
     "65809261846": {
       "deal_id": "65809261846",
@@ -573,7 +555,7 @@
       "close_date": "2027-01-12T14:13:08.184Z",
       "owner": "james.shannon@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:46.781222"
+      "last_modified": "2026-12-17T04:04:50.356257"
     },
     "68837657883": {
       "deal_id": "68837657883",
@@ -591,7 +573,7 @@
       "close_date": "2027-01-15T08:15:17.712Z",
       "owner": "marcel@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:46.812873"
+      "last_modified": "2026-12-17T04:04:50.379848"
     },
     "68036147827": {
       "deal_id": "68036147827",
@@ -609,7 +591,7 @@
       "close_date": "2027-01-15T10:19:52.098Z",
       "owner": "marcel@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:46.844578"
+      "last_modified": "2026-12-17T04:04:50.402915"
     },
     "66733132638": {
       "deal_id": "66733132638",
@@ -627,7 +609,7 @@
       "close_date": "2027-01-15T15:30:59.155Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:46.876447"
+      "last_modified": "2026-12-17T04:04:50.425739"
     },
     "66500029570": {
       "deal_id": "66500029570",
@@ -645,7 +627,7 @@
       "close_date": "2027-01-19T00:00:00Z",
       "owner": "james.shannon@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:46.908052"
+      "last_modified": "2026-12-17T04:04:50.448170"
     },
     "66505364784": {
       "deal_id": "66505364784",
@@ -663,7 +645,7 @@
       "close_date": "2027-01-19T00:00:00Z",
       "owner": "kris@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:46.939851"
+      "last_modified": "2026-12-17T04:04:50.470841"
     },
     "66558617665": {
       "deal_id": "66558617665",
@@ -681,7 +663,7 @@
       "close_date": "2027-01-20T00:00:00Z",
       "owner": "kris@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:46.972032"
+      "last_modified": "2026-12-17T04:04:50.493555"
     },
     "66544445750": {
       "deal_id": "66544445750",
@@ -699,7 +681,7 @@
       "close_date": "2027-01-20T18:05:17.205Z",
       "owner": "jake@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:47.004020"
+      "last_modified": "2026-12-17T04:04:50.516287"
     },
     "63327879453": {
       "deal_id": "63327879453",
@@ -717,25 +699,25 @@
       "close_date": "2027-01-22T11:43:29.010Z",
       "owner": "james.shannon@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:47.035790"
+      "last_modified": "2026-12-17T04:04:50.538967"
     },
-    "68281161590": {
-      "deal_id": "68281161590",
-      "deal_name": "Robinhood - Reengage",
-      "company_name": "Robinhood",
-      "company_slug": "robinhood",
-      "company_id": "45253993623",
-      "company_domain": "robinhood.com",
-      "company_employee_count": 4816,
-      "segment": "Enterprise",
-      "segment_reason": null,
+    "69990277512": {
+      "deal_id": "69990277512",
+      "deal_name": "Gobierno de El Salvador - New Deal",
+      "company_name": "Gobierno de El Salvador",
+      "company_slug": "gobierno-de-el-salvador",
+      "company_id": "61035875621",
+      "company_domain": "goes.gob.sv",
+      "company_employee_count": null,
+      "segment": "Unknown",
+      "segment_reason": "no_employee_count",
       "pipeline": "default",
-      "stage": "presentationscheduled",
-      "arr": "250000",
-      "close_date": "2027-01-23T04:45:58.508Z",
+      "stage": "qualifiedtobuy",
+      "arr": "70000",
+      "close_date": "2027-01-22T22:33:28.653Z",
       "owner": "dan@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:47.067507"
+      "last_modified": "2026-12-17T04:04:50.561725"
     },
     "66663955326": {
       "deal_id": "66663955326",
@@ -753,7 +735,7 @@
       "close_date": "2027-01-24T14:15:47.312Z",
       "owner": "jake@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:47.099310"
+      "last_modified": "2026-12-17T04:04:50.584576"
     },
     "67002492294": {
       "deal_id": "67002492294",
@@ -771,7 +753,7 @@
       "close_date": "2027-01-25T00:00:00Z",
       "owner": "kris@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:47.131138"
+      "last_modified": "2026-12-17T04:04:50.607522"
     },
     "59021351952": {
       "deal_id": "59021351952",
@@ -789,7 +771,7 @@
       "close_date": "2027-01-25T16:15:30.370Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:47.163651"
+      "last_modified": "2026-12-17T04:04:50.631332"
     },
     "66948976744": {
       "deal_id": "66948976744",
@@ -807,25 +789,7 @@
       "close_date": "2027-01-25T16:58:01.332Z",
       "owner": "jake@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:47.195511"
-    },
-    "55475383924": {
-      "deal_id": "55475383924",
-      "deal_name": "Deepgram / Pro --> Enterprise / Liebenow",
-      "company_name": "Deepgram",
-      "company_slug": "deepgram",
-      "company_id": "50593354627",
-      "company_domain": "deepgram.com",
-      "company_employee_count": 125,
-      "segment": "SMB",
-      "segment_reason": null,
-      "pipeline": "default",
-      "stage": "presentationscheduled",
-      "arr": "50000",
-      "close_date": "2027-01-25T18:17:26.249Z",
-      "owner": "marsh@growthbook.io",
-      "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:47.227562"
+      "last_modified": "2026-12-17T04:04:50.653902"
     },
     "62985360945": {
       "deal_id": "62985360945",
@@ -843,7 +807,7 @@
       "close_date": "2027-01-25T21:06:51.605Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:47.259464"
+      "last_modified": "2026-12-17T04:04:50.679090"
     },
     "9092472450": {
       "deal_id": "9092472450",
@@ -861,7 +825,7 @@
       "close_date": "2027-01-25T21:27:26.320Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:47.290997"
+      "last_modified": "2026-12-17T04:04:50.704188"
     },
     "14545547901": {
       "deal_id": "14545547901",
@@ -879,7 +843,7 @@
       "close_date": "2027-01-25T22:58:12.385Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:47.322532"
+      "last_modified": "2026-12-17T04:04:50.731782"
     },
     "9092495692": {
       "deal_id": "9092495692",
@@ -897,7 +861,7 @@
       "close_date": "2027-01-25T22:58:57.964Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:47.355680"
+      "last_modified": "2026-12-17T04:04:50.758790"
     },
     "9092495281": {
       "deal_id": "9092495281",
@@ -915,7 +879,7 @@
       "close_date": "2027-01-25T22:59:22.531Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:47.387311"
+      "last_modified": "2026-12-17T04:04:50.783702"
     },
     "66966069519": {
       "deal_id": "66966069519",
@@ -933,7 +897,7 @@
       "close_date": "2027-01-26T18:45:00.450Z",
       "owner": "jake@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:47.419265"
+      "last_modified": "2026-12-17T04:04:50.808586"
     },
     "67177567137": {
       "deal_id": "67177567137",
@@ -951,7 +915,7 @@
       "close_date": "2027-01-28T00:00:00Z",
       "owner": "jake@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:47.451311"
+      "last_modified": "2026-12-17T04:04:50.835255"
     },
     "55660576681": {
       "deal_id": "55660576681",
@@ -969,7 +933,7 @@
       "close_date": "2027-01-29T00:00:00Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:47.483426"
+      "last_modified": "2026-12-17T04:04:50.860431"
     },
     "62875661161": {
       "deal_id": "62875661161",
@@ -987,7 +951,7 @@
       "close_date": "2027-01-29T00:00:00Z",
       "owner": "james.shannon@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:47.516375"
+      "last_modified": "2026-12-17T04:04:50.888642"
     },
     "66012494957": {
       "deal_id": "66012494957",
@@ -1005,7 +969,7 @@
       "close_date": "2027-01-29T09:00:53.103Z",
       "owner": "marcel@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:47.549465"
+      "last_modified": "2026-12-17T04:04:50.914261"
     },
     "68613619464": {
       "deal_id": "68613619464",
@@ -1023,7 +987,7 @@
       "close_date": "2027-01-29T11:32:49.998Z",
       "owner": "marcel@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:47.581469"
+      "last_modified": "2026-12-17T04:04:50.939318"
     },
     "68849744473": {
       "deal_id": "68849744473",
@@ -1041,25 +1005,7 @@
       "close_date": "2027-01-29T11:38:16.835Z",
       "owner": "james.shannon@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:47.613621"
-    },
-    "63191360945": {
-      "deal_id": "63191360945",
-      "deal_name": "CarGurus Inc - Demo Request",
-      "company_name": "CarGurus Inc",
-      "company_slug": "cargurus-inc",
-      "company_id": "50970581630",
-      "company_domain": "cargurus.com",
-      "company_employee_count": 1408,
-      "segment": "Mid-Market",
-      "segment_reason": null,
-      "pipeline": "default",
-      "stage": "qualifiedtobuy",
-      "arr": "290000",
-      "close_date": "2027-01-29T12:00:00Z",
-      "owner": "scott.keller@growthbook.io",
-      "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:47.645658"
+      "last_modified": "2026-12-17T04:04:50.964438"
     },
     "65763614042": {
       "deal_id": "65763614042",
@@ -1077,7 +1023,7 @@
       "close_date": "2027-01-29T14:37:06.892Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:47.677860"
+      "last_modified": "2026-12-17T04:04:50.989722"
     },
     "68591537786": {
       "deal_id": "68591537786",
@@ -1095,25 +1041,7 @@
       "close_date": "2027-01-29T16:11:58.426Z",
       "owner": "marcel@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:47.709623"
-    },
-    "60670278001": {
-      "deal_id": "60670278001",
-      "deal_name": "Zocdoc / Homegrown Replacement (Formerly Optimizely) / Liebenow",
-      "company_name": "Zocdoc",
-      "company_slug": "zocdoc",
-      "company_id": "55327182123",
-      "company_domain": "zocdoc.com",
-      "company_employee_count": 3000,
-      "segment": "Enterprise",
-      "segment_reason": null,
-      "pipeline": "default",
-      "stage": "qualifiedtobuy",
-      "arr": "250000",
-      "close_date": "2027-01-29T16:23:03.635Z",
-      "owner": "christian@growthbook.io",
-      "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:47.742119"
+      "last_modified": "2026-12-17T04:04:51.015028"
     },
     "65897717371": {
       "deal_id": "65897717371",
@@ -1131,7 +1059,7 @@
       "close_date": "2027-01-29T16:32:35.810Z",
       "owner": "james.shannon@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:47.773852"
+      "last_modified": "2026-12-17T04:04:51.040227"
     },
     "66477640829": {
       "deal_id": "66477640829",
@@ -1149,7 +1077,7 @@
       "close_date": "2027-01-29T16:37:08.604Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:47.805589"
+      "last_modified": "2026-12-17T04:04:51.065202"
     },
     "63535729507": {
       "deal_id": "63535729507",
@@ -1167,7 +1095,7 @@
       "close_date": "2027-01-29T16:38:20.986Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:47.837691"
+      "last_modified": "2026-12-17T04:04:51.090390"
     },
     "62622458398": {
       "deal_id": "62622458398",
@@ -1185,7 +1113,7 @@
       "close_date": "2027-01-29T16:38:55.870Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:47.869586"
+      "last_modified": "2026-12-17T04:04:51.115292"
     },
     "9087197490": {
       "deal_id": "9087197490",
@@ -1203,7 +1131,7 @@
       "close_date": "2027-01-29T17:00:27.335Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:47.906207"
+      "last_modified": "2026-12-17T04:04:51.140184"
     },
     "64576827032": {
       "deal_id": "64576827032",
@@ -1221,7 +1149,7 @@
       "close_date": "2027-01-29T17:02:22.530Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:47.938616"
+      "last_modified": "2026-12-17T04:04:51.165398"
     },
     "63189506622": {
       "deal_id": "63189506622",
@@ -1239,7 +1167,7 @@
       "close_date": "2027-01-29T17:17:25.800Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:47.972179"
+      "last_modified": "2026-12-17T04:04:51.190729"
     },
     "62756829850": {
       "deal_id": "62756829850",
@@ -1257,7 +1185,7 @@
       "close_date": "2027-01-29T17:22:11.599Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:48.004339"
+      "last_modified": "2026-12-17T04:04:51.216220"
     },
     "60964814258": {
       "deal_id": "60964814258",
@@ -1275,7 +1203,7 @@
       "close_date": "2027-01-29T17:34:48.087Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:48.036187"
+      "last_modified": "2026-12-17T04:04:51.248401"
     },
     "47879623775": {
       "deal_id": "47879623775",
@@ -1293,7 +1221,7 @@
       "close_date": "2027-01-29T18:25:10.704Z",
       "owner": "jake@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:48.068039"
+      "last_modified": "2026-12-17T04:04:51.273358"
     },
     "60053279602": {
       "deal_id": "60053279602",
@@ -1311,7 +1239,7 @@
       "close_date": "2027-01-29T18:25:14.950Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:48.099727"
+      "last_modified": "2026-12-17T04:04:51.298338"
     },
     "67358157324": {
       "deal_id": "67358157324",
@@ -1329,7 +1257,7 @@
       "close_date": "2027-01-29T19:29:39.297Z",
       "owner": "jake@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:48.131680"
+      "last_modified": "2026-12-17T04:04:51.323323"
     },
     "51157244284": {
       "deal_id": "51157244284",
@@ -1347,7 +1275,7 @@
       "close_date": "2027-01-29T19:54:48.553Z",
       "owner": "jake@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:48.163966"
+      "last_modified": "2026-12-17T04:04:51.347915"
     },
     "56258367868": {
       "deal_id": "56258367868",
@@ -1365,7 +1293,7 @@
       "close_date": "2027-01-29T20:54:58.330Z",
       "owner": "jake@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:48.195823"
+      "last_modified": "2026-12-17T04:04:51.372627"
     },
     "54074159735": {
       "deal_id": "54074159735",
@@ -1383,7 +1311,7 @@
       "close_date": "2027-01-29T21:42:11.686Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:48.227693"
+      "last_modified": "2026-12-17T04:04:51.398527"
     },
     "68287901703": {
       "deal_id": "68287901703",
@@ -1401,7 +1329,7 @@
       "close_date": "2027-01-29T21:44:21.691Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:48.260711"
+      "last_modified": "2026-12-17T04:04:51.423267"
     },
     "63220208693": {
       "deal_id": "63220208693",
@@ -1419,7 +1347,7 @@
       "close_date": "2027-01-29T22:47:47.654Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:48.292737"
+      "last_modified": "2026-12-17T04:04:51.447833"
     },
     "65868008221": {
       "deal_id": "65868008221",
@@ -1437,25 +1365,7 @@
       "close_date": "2027-01-29T22:47:56.071Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:48.324782"
-    },
-    "63064855552": {
-      "deal_id": "63064855552",
-      "deal_name": "Boldin - Demo Request",
-      "company_name": "Boldin",
-      "company_slug": "boldin",
-      "company_id": "56931003223",
-      "company_domain": "boldin.com",
-      "company_employee_count": 450000,
-      "segment": "Enterprise",
-      "segment_reason": null,
-      "pipeline": "default",
-      "stage": "appointmentscheduled",
-      "arr": "50000",
-      "close_date": "2027-01-30T00:00:00Z",
-      "owner": "scott.keller@growthbook.io",
-      "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:48.356669"
+      "last_modified": "2026-12-17T04:04:51.472484"
     },
     "65354946386": {
       "deal_id": "65354946386",
@@ -1473,7 +1383,7 @@
       "close_date": "2027-01-30T00:00:00Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:48.388479"
+      "last_modified": "2026-12-17T04:04:51.497259"
     },
     "66021733035": {
       "deal_id": "66021733035",
@@ -1491,7 +1401,7 @@
       "close_date": "2027-01-30T01:00:29.118Z",
       "owner": "kris@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:48.420465"
+      "last_modified": "2026-12-17T04:04:51.521919"
     },
     "54956375177": {
       "deal_id": "54956375177",
@@ -1509,25 +1419,7 @@
       "close_date": "2027-01-30T02:26:48.409Z",
       "owner": "jake@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:48.452250"
-    },
-    "68022950212": {
-      "deal_id": "68022950212",
-      "deal_name": "Hallmark Media - Demo Request",
-      "company_name": "Hallmark Media",
-      "company_slug": "hallmark-media",
-      "company_id": "61111116661",
-      "company_domain": "hallmarkmedia.com",
-      "company_employee_count": null,
-      "segment": "Unknown",
-      "segment_reason": "no_employee_count",
-      "pipeline": "default",
-      "stage": "appointmentscheduled",
-      "arr": "20000",
-      "close_date": "2027-01-30T03:28:32.421Z",
-      "owner": "dan@growthbook.io",
-      "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:48.484642"
+      "last_modified": "2026-12-17T04:04:51.546457"
     },
     "65027251300": {
       "deal_id": "65027251300",
@@ -1541,11 +1433,11 @@
       "segment_reason": null,
       "pipeline": "default",
       "stage": "24682892",
-      "arr": "221000",
+      "arr": "208000",
       "close_date": "2027-01-30T13:03:52.258Z",
       "owner": "james.shannon@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:48.517352"
+      "last_modified": "2026-12-17T04:04:51.571018"
     },
     "66502711420": {
       "deal_id": "66502711420",
@@ -1563,7 +1455,7 @@
       "close_date": "2027-01-30T15:20:46.665Z",
       "owner": "cary@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:48.549876"
+      "last_modified": "2026-12-17T04:04:51.595488"
     },
     "61024408734": {
       "deal_id": "61024408734",
@@ -1581,7 +1473,7 @@
       "close_date": "2027-01-31T00:00:00Z",
       "owner": "james.shannon@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:48.582063"
+      "last_modified": "2026-12-17T04:04:51.620232"
     },
     "65031041557": {
       "deal_id": "65031041557",
@@ -1599,7 +1491,7 @@
       "close_date": "2027-01-31T00:00:00Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:48.614352"
+      "last_modified": "2026-12-17T04:04:51.645118"
     },
     "66011957864": {
       "deal_id": "66011957864",
@@ -1617,7 +1509,7 @@
       "close_date": "2027-01-31T11:56:50.682Z",
       "owner": "cary@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:48.646867"
+      "last_modified": "2026-12-17T04:04:51.673492"
     },
     "68715660624": {
       "deal_id": "68715660624",
@@ -1635,7 +1527,7 @@
       "close_date": "2027-01-31T13:23:36.409Z",
       "owner": "james.shannon@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:48.679489"
+      "last_modified": "2026-12-17T04:04:51.702974"
     },
     "65162368773": {
       "deal_id": "65162368773",
@@ -1653,7 +1545,7 @@
       "close_date": "2027-01-31T18:28:25.963Z",
       "owner": "cary@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:48.711963"
+      "last_modified": "2026-12-17T04:04:51.729365"
     },
     "67153312825": {
       "deal_id": "67153312825",
@@ -1671,7 +1563,7 @@
       "close_date": "2027-01-31T18:41:41.594Z",
       "owner": "jake@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:48.744730"
+      "last_modified": "2026-12-17T04:04:51.756741"
     },
     "67356789146": {
       "deal_id": "67356789146",
@@ -1689,7 +1581,7 @@
       "close_date": "2027-02-01T00:00:00Z",
       "owner": "jake@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:48.777306"
+      "last_modified": "2026-12-17T04:04:51.781480"
     },
     "63925309448": {
       "deal_id": "63925309448",
@@ -1707,7 +1599,7 @@
       "close_date": "2027-02-01T00:53:03.922Z",
       "owner": "cary@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:48.809668"
+      "last_modified": "2026-12-17T04:04:51.803528"
     },
     "49689180024": {
       "deal_id": "49689180024",
@@ -1725,43 +1617,7 @@
       "close_date": "2027-02-01T01:48:58.839Z",
       "owner": "jake@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:48.841743"
-    },
-    "67650084970": {
-      "deal_id": "67650084970",
-      "deal_name": "BSQ Group Ltd - Enterprise",
-      "company_name": "BSQ Group",
-      "company_slug": "bsq-group",
-      "company_id": "60804077418",
-      "company_domain": "bsqgroup.co.uk",
-      "company_employee_count": 250,
-      "segment": "SMB",
-      "segment_reason": null,
-      "pipeline": "default",
-      "stage": "qualifiedtobuy",
-      "arr": "40000",
-      "close_date": "2027-02-04T00:00:00Z",
-      "owner": "marcel@growthbook.io",
-      "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:48.873813"
-    },
-    "67661245232": {
-      "deal_id": "67661245232",
-      "deal_name": "Apps You Love - Reo/OSS",
-      "company_name": "Apps You Love",
-      "company_slug": "apps-you-love",
-      "company_id": "60706290998",
-      "company_domain": "appsyoulove.com",
-      "company_employee_count": 125,
-      "segment": "SMB",
-      "segment_reason": null,
-      "pipeline": "default",
-      "stage": "appointmentscheduled",
-      "arr": "0",
-      "close_date": "2027-02-04T17:00:34.497Z",
-      "owner": "marcel@growthbook.io",
-      "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:48.906059"
+      "last_modified": "2026-12-17T04:04:51.826886"
     },
     "67723122822": {
       "deal_id": "67723122822",
@@ -1779,7 +1635,7 @@
       "close_date": "2027-02-07T00:00:00Z",
       "owner": "kris@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:48.938392"
+      "last_modified": "2026-12-17T04:04:51.850457"
     },
     "63549963371": {
       "deal_id": "63549963371",
@@ -1797,7 +1653,7 @@
       "close_date": "2027-02-10T18:44:59.919Z",
       "owner": "james.shannon@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:48.971138"
+      "last_modified": "2026-12-17T04:04:51.872765"
     },
     "67927544854": {
       "deal_id": "67927544854",
@@ -1815,7 +1671,7 @@
       "close_date": "2027-02-11T00:00:00Z",
       "owner": "kris@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:49.003446"
+      "last_modified": "2026-12-17T04:04:51.895163"
     },
     "67969945375": {
       "deal_id": "67969945375",
@@ -1833,7 +1689,7 @@
       "close_date": "2027-02-11T19:19:57.571Z",
       "owner": "kris@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:49.035523"
+      "last_modified": "2026-12-17T04:04:51.917613"
     },
     "68392312737": {
       "deal_id": "68392312737",
@@ -1851,7 +1707,7 @@
       "close_date": "2027-02-17T19:07:26.062Z",
       "owner": "kris@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:49.067378"
+      "last_modified": "2026-12-17T04:04:51.939945"
     },
     "68397546506": {
       "deal_id": "68397546506",
@@ -1869,7 +1725,7 @@
       "close_date": "2027-02-18T17:46:18.149Z",
       "owner": "marcel@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:49.099074"
+      "last_modified": "2026-12-17T04:04:51.962338"
     },
     "65156944933": {
       "deal_id": "65156944933",
@@ -1887,7 +1743,7 @@
       "close_date": "2027-02-19T08:12:42.103Z",
       "owner": "marcel@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:49.130839"
+      "last_modified": "2026-12-17T04:04:51.984882"
     },
     "64624160587": {
       "deal_id": "64624160587",
@@ -1905,7 +1761,7 @@
       "close_date": "2027-02-19T08:14:40.587Z",
       "owner": "marcel@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:49.163169"
+      "last_modified": "2026-12-17T04:04:52.007442"
     },
     "68718563400": {
       "deal_id": "68718563400",
@@ -1923,7 +1779,7 @@
       "close_date": "2027-02-19T08:17:11.969Z",
       "owner": "marcel@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:49.195509"
+      "last_modified": "2026-12-17T04:04:52.029810"
     },
     "67099648931": {
       "deal_id": "67099648931",
@@ -1941,7 +1797,7 @@
       "close_date": "2027-02-19T09:17:20.256Z",
       "owner": "marcel@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:49.227784"
+      "last_modified": "2026-12-17T04:04:52.052281"
     },
     "67389883978": {
       "deal_id": "67389883978",
@@ -1954,12 +1810,12 @@
       "segment": "SMB",
       "segment_reason": null,
       "pipeline": "default",
-      "stage": "24682892",
+      "stage": "presentationscheduled",
       "arr": "35000",
       "close_date": "2027-02-19T10:19:00.862Z",
       "owner": "marcel@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:49.259972"
+      "last_modified": "2026-12-17T04:04:52.074957"
     },
     "67886683766": {
       "deal_id": "67886683766",
@@ -1977,7 +1833,7 @@
       "close_date": "2027-02-20T12:58:27Z",
       "owner": "marcel@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:49.292259"
+      "last_modified": "2026-12-17T04:04:52.097633"
     },
     "65264476538": {
       "deal_id": "65264476538",
@@ -1995,7 +1851,7 @@
       "close_date": "2027-02-25T23:00:00Z",
       "owner": "marcel@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:49.330552"
+      "last_modified": "2026-12-17T04:04:52.119977"
     },
     "65027812424": {
       "deal_id": "65027812424",
@@ -2013,25 +1869,25 @@
       "close_date": "2027-02-26T08:16:25.285Z",
       "owner": "marcel@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:49.362646"
+      "last_modified": "2026-12-17T04:04:52.142282"
     },
-    "66440417319": {
-      "deal_id": "66440417319",
-      "deal_name": "Making Science - Enterprise ",
-      "company_name": "Making Science",
-      "company_slug": "making-science",
-      "company_id": "15388319388",
-      "company_domain": "makingscience.com",
-      "company_employee_count": 1000,
-      "segment": "Mid-Market",
+    "55475383924": {
+      "deal_id": "55475383924",
+      "deal_name": "Deepgram / Pro --> Enterprise / Liebenow",
+      "company_name": "Deepgram",
+      "company_slug": "deepgram",
+      "company_id": "50593354627",
+      "company_domain": "deepgram.com",
+      "company_employee_count": 125,
+      "segment": "SMB",
       "segment_reason": null,
       "pipeline": "default",
-      "stage": "appointmentscheduled",
+      "stage": "presentationscheduled",
       "arr": "50000",
-      "close_date": "2027-02-26T13:38:10.136Z",
-      "owner": "marcel@growthbook.io",
+      "close_date": "2027-02-26T16:48:30.251Z",
+      "owner": "marsh@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:49.395009"
+      "last_modified": "2026-12-17T04:04:52.164624"
     },
     "66766323335": {
       "deal_id": "66766323335",
@@ -2049,7 +1905,7 @@
       "close_date": "2027-02-26T17:06:47.667Z",
       "owner": "marcel@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:49.427347"
+      "last_modified": "2026-12-17T04:04:52.187207"
     },
     "65076782964": {
       "deal_id": "65076782964",
@@ -2067,7 +1923,7 @@
       "close_date": "2027-02-26T20:02:43.476Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:49.459515"
+      "last_modified": "2026-12-17T04:04:52.209523"
     },
     "59369997485": {
       "deal_id": "59369997485",
@@ -2085,7 +1941,7 @@
       "close_date": "2027-02-26T20:55:55.500Z",
       "owner": "jake@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:49.492005"
+      "last_modified": "2026-12-17T04:04:52.232031"
     },
     "66502712077": {
       "deal_id": "66502712077",
@@ -2103,7 +1959,7 @@
       "close_date": "2027-02-28T15:35:18.125Z",
       "owner": "cary@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:49.523975"
+      "last_modified": "2026-12-17T04:04:52.254372"
     },
     "68997153035": {
       "deal_id": "68997153035",
@@ -2121,25 +1977,7 @@
       "close_date": "2027-03-03T00:00:00Z",
       "owner": "james.shannon@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:49.556045"
-    },
-    "68976208300": {
-      "deal_id": "68976208300",
-      "deal_name": "JTC Group",
-      "company_name": "JTC Group",
-      "company_slug": "jtc-group",
-      "company_id": "61667906439",
-      "company_domain": "jtcgroup.com",
-      "company_employee_count": 1750,
-      "segment": "Mid-Market",
-      "segment_reason": null,
-      "pipeline": "default",
-      "stage": "qualifiedtobuy",
-      "arr": "20000",
-      "close_date": "2027-03-04T01:33:00.173Z",
-      "owner": "james.shannon@growthbook.io",
-      "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:49.588241"
+      "last_modified": "2026-12-17T04:04:52.276844"
     },
     "69274629245": {
       "deal_id": "69274629245",
@@ -2157,7 +1995,7 @@
       "close_date": "2027-03-05T00:00:00Z",
       "owner": "kris@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:49.620493"
+      "last_modified": "2026-12-17T04:04:52.305995"
     },
     "65524944250": {
       "deal_id": "65524944250",
@@ -2175,7 +2013,25 @@
       "close_date": "2027-03-05T17:15:00.715Z",
       "owner": "jake@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:49.653102"
+      "last_modified": "2026-12-17T04:04:52.328271"
+    },
+    "69639397446": {
+      "deal_id": "69639397446",
+      "deal_name": "Krispy Kreme - LaunchDarkly Displace - KW",
+      "company_name": "Krispy Kreme",
+      "company_slug": "krispy-kreme",
+      "company_id": "62573739943",
+      "company_domain": "krispykreme.com",
+      "company_employee_count": 21000,
+      "segment": "Enterprise",
+      "segment_reason": null,
+      "pipeline": "default",
+      "stage": "qualifiedtobuy",
+      "arr": "65000",
+      "close_date": "2027-03-14T00:00:00Z",
+      "owner": "kris@growthbook.io",
+      "sdr_owner_email": null,
+      "last_modified": "2026-12-17T04:04:52.350319"
     },
     "69766521207": {
       "deal_id": "69766521207",
@@ -2193,7 +2049,43 @@
       "close_date": "2027-03-14T00:00:00Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:49.685207"
+      "last_modified": "2026-12-17T04:04:52.372630"
+    },
+    "63191360945": {
+      "deal_id": "63191360945",
+      "deal_name": "CarGurus Inc - Demo Request",
+      "company_name": "CarGurus Inc",
+      "company_slug": "cargurus-inc",
+      "company_id": "50970581630",
+      "company_domain": "cargurus.com",
+      "company_employee_count": 1408,
+      "segment": "Mid-Market",
+      "segment_reason": null,
+      "pipeline": "default",
+      "stage": "qualifiedtobuy",
+      "arr": "290000",
+      "close_date": "2027-03-17T13:08:04.658Z",
+      "owner": "scott.keller@growthbook.io",
+      "sdr_owner_email": null,
+      "last_modified": "2026-12-17T04:04:52.395174"
+    },
+    "68281161590": {
+      "deal_id": "68281161590",
+      "deal_name": "Robinhood - Reengage",
+      "company_name": "Robinhood",
+      "company_slug": "robinhood",
+      "company_id": "45253993623",
+      "company_domain": "robinhood.com",
+      "company_employee_count": 4816,
+      "segment": "Enterprise",
+      "segment_reason": null,
+      "pipeline": "default",
+      "stage": "presentationscheduled",
+      "arr": "250000",
+      "close_date": "2027-03-19T21:26:15.139Z",
+      "owner": "dan@growthbook.io",
+      "sdr_owner_email": null,
+      "last_modified": "2026-12-17T04:04:52.417433"
     },
     "65204378967": {
       "deal_id": "65204378967",
@@ -2211,7 +2103,7 @@
       "close_date": "2027-03-26T08:15:57.936Z",
       "owner": "marcel@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:49.717137"
+      "last_modified": "2026-12-17T04:04:52.439817"
     },
     "65897288613": {
       "deal_id": "65897288613",
@@ -2229,7 +2121,7 @@
       "close_date": "2027-03-26T13:37:33.266Z",
       "owner": "marcel@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:49.749271"
+      "last_modified": "2026-12-17T04:04:52.462049"
     },
     "62620904729": {
       "deal_id": "62620904729",
@@ -2247,7 +2139,7 @@
       "close_date": "2027-03-26T20:14:37.514Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:49.780719"
+      "last_modified": "2026-12-17T04:04:52.484247"
     },
     "65361557134": {
       "deal_id": "65361557134",
@@ -2265,7 +2157,7 @@
       "close_date": "2027-03-31T00:00:00Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:49.812782"
+      "last_modified": "2026-12-17T04:04:52.506436"
     },
     "65548542806": {
       "deal_id": "65548542806",
@@ -2283,7 +2175,7 @@
       "close_date": "2027-03-31T00:00:00Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:49.844176"
+      "last_modified": "2026-12-17T04:04:52.529727"
     },
     "68874055540": {
       "deal_id": "68874055540",
@@ -2301,7 +2193,7 @@
       "close_date": "2027-03-31T00:00:00Z",
       "owner": "marsh@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:49.875610"
+      "last_modified": "2026-12-17T04:04:52.552726"
     },
     "65675002750": {
       "deal_id": "65675002750",
@@ -2319,7 +2211,7 @@
       "close_date": "2027-03-31T07:16:12.477Z",
       "owner": "marcel@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:49.907914"
+      "last_modified": "2026-12-17T04:04:52.575946"
     },
     "65798691955": {
       "deal_id": "65798691955",
@@ -2337,7 +2229,7 @@
       "close_date": "2027-03-31T07:58:54.433Z",
       "owner": "james.shannon@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:49.939667"
+      "last_modified": "2026-12-17T04:04:52.599646"
     },
     "60173271471": {
       "deal_id": "60173271471",
@@ -2355,7 +2247,7 @@
       "close_date": "2027-03-31T12:15:23.364Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:49.971343"
+      "last_modified": "2026-12-17T04:04:52.621855"
     },
     "64903790891": {
       "deal_id": "64903790891",
@@ -2373,7 +2265,7 @@
       "close_date": "2027-03-31T12:40:36.530Z",
       "owner": "marcel@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:50.002884"
+      "last_modified": "2026-12-17T04:04:52.645216"
     },
     "65244262258": {
       "deal_id": "65244262258",
@@ -2391,7 +2283,7 @@
       "close_date": "2027-03-31T13:36:22.074Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:50.034327"
+      "last_modified": "2026-12-17T04:04:52.667626"
     },
     "62843171852": {
       "deal_id": "62843171852",
@@ -2409,7 +2301,7 @@
       "close_date": "2027-03-31T14:29:52.016Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:50.066171"
+      "last_modified": "2026-12-17T04:04:52.689765"
     },
     "63676965456": {
       "deal_id": "63676965456",
@@ -2427,7 +2319,7 @@
       "close_date": "2027-03-31T15:18:32.571Z",
       "owner": "cary@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:50.097975"
+      "last_modified": "2026-12-17T04:04:52.712829"
     },
     "65568933699": {
       "deal_id": "65568933699",
@@ -2445,7 +2337,7 @@
       "close_date": "2027-03-31T16:48:21.060Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:50.129563"
+      "last_modified": "2026-12-17T04:04:52.736335"
     },
     "60182251329": {
       "deal_id": "60182251329",
@@ -2463,7 +2355,7 @@
       "close_date": "2027-03-31T17:00:00Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:50.161746"
+      "last_modified": "2026-12-17T04:04:52.759932"
     },
     "60665391542": {
       "deal_id": "60665391542",
@@ -2481,7 +2373,7 @@
       "close_date": "2027-03-31T18:53:13.171Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:50.193661"
+      "last_modified": "2026-12-17T04:04:52.783658"
     },
     "66896634634": {
       "deal_id": "66896634634",
@@ -2499,7 +2391,7 @@
       "close_date": "2027-04-01T00:04:49.674Z",
       "owner": "kris@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:50.225560"
+      "last_modified": "2026-12-17T04:04:52.806939"
     },
     "62725080086": {
       "deal_id": "62725080086",
@@ -2517,7 +2409,7 @@
       "close_date": "2027-04-13T13:43:55.296Z",
       "owner": "james.shannon@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:50.256958"
+      "last_modified": "2026-12-17T04:04:52.829625"
     },
     "64576781972": {
       "deal_id": "64576781972",
@@ -2535,7 +2427,7 @@
       "close_date": "2027-04-14T10:05:11.699Z",
       "owner": "james.shannon@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:50.288301"
+      "last_modified": "2026-12-17T04:04:52.853594"
     },
     "62115522605": {
       "deal_id": "62115522605",
@@ -2553,7 +2445,7 @@
       "close_date": "2027-04-14T13:53:24.098Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:50.319913"
+      "last_modified": "2026-12-17T04:04:52.877114"
     },
     "59812480590": {
       "deal_id": "59812480590",
@@ -2571,7 +2463,7 @@
       "close_date": "2027-04-15T13:38:01.007Z",
       "owner": "cary@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:50.351453"
+      "last_modified": "2026-12-17T04:04:52.900742"
     },
     "63562515584": {
       "deal_id": "63562515584",
@@ -2589,7 +2481,7 @@
       "close_date": "2027-04-16T20:14:29.897Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:50.383039"
+      "last_modified": "2026-12-17T04:04:52.923314"
     },
     "60853753009": {
       "deal_id": "60853753009",
@@ -2607,7 +2499,7 @@
       "close_date": "2027-04-21T15:33:41.659Z",
       "owner": "james.shannon@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:50.414618"
+      "last_modified": "2026-12-17T04:04:52.945503"
     },
     "59387794836": {
       "deal_id": "59387794836",
@@ -2625,7 +2517,7 @@
       "close_date": "2027-04-23T19:03:45.691Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:50.446151"
+      "last_modified": "2026-12-17T04:04:52.967682"
     },
     "50347229229": {
       "deal_id": "50347229229",
@@ -2643,7 +2535,7 @@
       "close_date": "2027-04-26T05:00:00Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:50.478972"
+      "last_modified": "2026-12-17T04:04:52.990028"
     },
     "53500422798": {
       "deal_id": "53500422798",
@@ -2661,7 +2553,7 @@
       "close_date": "2027-04-26T05:00:00Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:50.510748"
+      "last_modified": "2026-12-17T04:04:53.012339"
     },
     "55478324562": {
       "deal_id": "55478324562",
@@ -2679,7 +2571,7 @@
       "close_date": "2027-04-26T05:00:00Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:50.542525"
+      "last_modified": "2026-12-17T04:04:53.034382"
     },
     "60423886694": {
       "deal_id": "60423886694",
@@ -2697,7 +2589,7 @@
       "close_date": "2027-04-26T05:00:00Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:50.574085"
+      "last_modified": "2026-12-17T04:04:53.056615"
     },
     "60837964868": {
       "deal_id": "60837964868",
@@ -2715,7 +2607,7 @@
       "close_date": "2027-04-26T05:00:00Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:50.605521"
+      "last_modified": "2026-12-17T04:04:53.078722"
     },
     "61626656091": {
       "deal_id": "61626656091",
@@ -2733,7 +2625,43 @@
       "close_date": "2027-04-26T05:00:00Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:50.637058"
+      "last_modified": "2026-12-17T04:04:53.100994"
+    },
+    "60670278001": {
+      "deal_id": "60670278001",
+      "deal_name": "Zocdoc / Homegrown Replacement (Formerly Optimizely) / Liebenow",
+      "company_name": "Zocdoc",
+      "company_slug": "zocdoc",
+      "company_id": "55327182123",
+      "company_domain": "zocdoc.com",
+      "company_employee_count": 3000,
+      "segment": "Enterprise",
+      "segment_reason": null,
+      "pipeline": "default",
+      "stage": "qualifiedtobuy",
+      "arr": "250000",
+      "close_date": "2027-04-30T00:00:00Z",
+      "owner": "christian@growthbook.io",
+      "sdr_owner_email": null,
+      "last_modified": "2026-12-17T04:04:53.123034"
+    },
+    "69882154260": {
+      "deal_id": "69882154260",
+      "deal_name": "Vend - Snowflake-native experimentation (Amplitude replacement)",
+      "company_name": "Vend",
+      "company_slug": "vend",
+      "company_id": "57677676473",
+      "company_domain": "vend.com",
+      "company_employee_count": 3400,
+      "segment": "Enterprise",
+      "segment_reason": null,
+      "pipeline": "default",
+      "stage": "appointmentscheduled",
+      "arr": "200000",
+      "close_date": "2027-04-30T00:00:00Z",
+      "owner": "james.shannon@growthbook.io",
+      "sdr_owner_email": null,
+      "last_modified": "2026-12-17T04:04:53.145075"
     },
     "65965207891": {
       "deal_id": "65965207891",
@@ -2751,7 +2679,25 @@
       "close_date": "2027-04-30T04:00:00Z",
       "owner": "cary@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:50.668985"
+      "last_modified": "2026-12-17T04:04:53.167444"
+    },
+    "63064855552": {
+      "deal_id": "63064855552",
+      "deal_name": "Boldin - Demo Request",
+      "company_name": "Boldin",
+      "company_slug": "boldin",
+      "company_id": "56931003223",
+      "company_domain": "boldin.com",
+      "company_employee_count": 450000,
+      "segment": "Enterprise",
+      "segment_reason": null,
+      "pipeline": "default",
+      "stage": "appointmentscheduled",
+      "arr": "50000",
+      "close_date": "2027-04-30T13:07:34.194Z",
+      "owner": "scott.keller@growthbook.io",
+      "sdr_owner_email": "jake.stangl@growthbook.io",
+      "last_modified": "2026-12-17T04:04:53.190143"
     },
     "65211118869": {
       "deal_id": "65211118869",
@@ -2769,7 +2715,7 @@
       "close_date": "2027-04-30T14:22:44.654Z",
       "owner": "cary@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:50.700662"
+      "last_modified": "2026-12-17T04:04:53.212760"
     },
     "68479361933": {
       "deal_id": "68479361933",
@@ -2787,7 +2733,7 @@
       "close_date": "2027-04-30T15:29:53.637Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:50.737380"
+      "last_modified": "2026-12-17T04:04:53.235833"
     },
     "61103777792": {
       "deal_id": "61103777792",
@@ -2805,7 +2751,7 @@
       "close_date": "2027-04-30T15:43:00.539Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:50.769692"
+      "last_modified": "2026-12-17T04:04:53.258311"
     },
     "67098668717": {
       "deal_id": "67098668717",
@@ -2823,7 +2769,7 @@
       "close_date": "2027-04-30T18:56:28.507Z",
       "owner": "jake@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:50.801580"
+      "last_modified": "2026-12-17T04:04:53.280955"
     },
     "66950156424": {
       "deal_id": "66950156424",
@@ -2841,7 +2787,7 @@
       "close_date": "2027-04-30T19:25:40.306Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:50.833477"
+      "last_modified": "2026-12-17T04:04:53.310358"
     },
     "64986148611": {
       "deal_id": "64986148611",
@@ -2859,7 +2805,7 @@
       "close_date": "2027-04-30T20:01:26.975Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:50.865349"
+      "last_modified": "2026-12-17T04:04:53.333000"
     },
     "59680315298": {
       "deal_id": "59680315298",
@@ -2877,7 +2823,7 @@
       "close_date": "2027-04-30T20:39:52.421Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:50.896726"
+      "last_modified": "2026-12-17T04:04:53.355122"
     },
     "67100913769": {
       "deal_id": "67100913769",
@@ -2895,7 +2841,7 @@
       "close_date": "2027-04-30T21:25:28.275Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:50.928361"
+      "last_modified": "2026-12-17T04:04:53.377339"
     },
     "59369345948": {
       "deal_id": "59369345948",
@@ -2913,7 +2859,7 @@
       "close_date": "2027-05-12T08:31:11.583Z",
       "owner": "james.shannon@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:50.960515"
+      "last_modified": "2026-12-17T04:04:53.399497"
     },
     "63436694904": {
       "deal_id": "63436694904",
@@ -2931,7 +2877,7 @@
       "close_date": "2027-05-13T12:27:27.522Z",
       "owner": "james.shannon@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:50.992066"
+      "last_modified": "2026-12-17T04:04:53.421704"
     },
     "60643755396": {
       "deal_id": "60643755396",
@@ -2949,7 +2895,7 @@
       "close_date": "2027-05-14T20:13:52.079Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:51.023620"
+      "last_modified": "2026-12-17T04:04:53.443788"
     },
     "58208197272": {
       "deal_id": "58208197272",
@@ -2967,7 +2913,7 @@
       "close_date": "2027-05-19T12:23:26.710Z",
       "owner": "cary@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:51.055088"
+      "last_modified": "2026-12-17T04:04:53.465881"
     },
     "60644372558": {
       "deal_id": "60644372558",
@@ -2985,7 +2931,7 @@
       "close_date": "2027-05-19T15:26:01.147Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:51.086875"
+      "last_modified": "2026-12-17T04:04:53.488085"
     },
     "63712716454": {
       "deal_id": "63712716454",
@@ -3003,7 +2949,7 @@
       "close_date": "2027-05-19T16:22:17.973Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:51.118801"
+      "last_modified": "2026-12-17T04:04:53.510187"
     },
     "67884724535": {
       "deal_id": "67884724535",
@@ -3021,7 +2967,7 @@
       "close_date": "2027-05-21T13:07:26.801Z",
       "owner": "marcel@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:51.150690"
+      "last_modified": "2026-12-17T04:04:53.532133"
     },
     "60860413064": {
       "deal_id": "60860413064",
@@ -3039,7 +2985,7 @@
       "close_date": "2027-05-21T20:13:41.327Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:51.182640"
+      "last_modified": "2026-12-17T04:04:53.554334"
     },
     "68022715303": {
       "deal_id": "68022715303",
@@ -3057,7 +3003,7 @@
       "close_date": "2027-05-28T12:39:57.618Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:51.214250"
+      "last_modified": "2026-12-17T04:04:53.576465"
     },
     "61582382687": {
       "deal_id": "61582382687",
@@ -3075,7 +3021,7 @@
       "close_date": "2027-05-28T13:53:10.382Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:51.245883"
+      "last_modified": "2026-12-17T04:04:53.598628"
     },
     "66012485695": {
       "deal_id": "66012485695",
@@ -3093,7 +3039,7 @@
       "close_date": "2027-05-28T17:45:47.597Z",
       "owner": "jake@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:51.277297"
+      "last_modified": "2026-12-17T04:04:53.620555"
     },
     "68391664139": {
       "deal_id": "68391664139",
@@ -3111,7 +3057,7 @@
       "close_date": "2027-05-28T19:10:56.342Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:51.308662"
+      "last_modified": "2026-12-17T04:04:53.642701"
     },
     "60694377392": {
       "deal_id": "60694377392",
@@ -3129,7 +3075,7 @@
       "close_date": "2027-05-28T20:14:49.465Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:51.340311"
+      "last_modified": "2026-12-17T04:04:53.664802"
     },
     "65287340832": {
       "deal_id": "65287340832",
@@ -3147,7 +3093,7 @@
       "close_date": "2027-06-17T13:31:48.898Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:51.371746"
+      "last_modified": "2026-12-17T04:04:53.686984"
     },
     "62135862588": {
       "deal_id": "62135862588",
@@ -3165,7 +3111,7 @@
       "close_date": "2027-06-17T20:14:08.997Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:51.403121"
+      "last_modified": "2026-12-17T04:04:53.709200"
     },
     "63461193498": {
       "deal_id": "63461193498",
@@ -3183,7 +3129,7 @@
       "close_date": "2027-06-23T13:54:02.174Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:51.434776"
+      "last_modified": "2026-12-17T04:04:53.731658"
     },
     "62452805994": {
       "deal_id": "62452805994",
@@ -3201,7 +3147,7 @@
       "close_date": "2027-06-25T13:54:15.616Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:51.466706"
+      "last_modified": "2026-12-17T04:04:53.754376"
     },
     "66421699239": {
       "deal_id": "66421699239",
@@ -3219,7 +3165,7 @@
       "close_date": "2027-06-25T14:46:41.731Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:51.498285"
+      "last_modified": "2026-12-17T04:04:53.776812"
     },
     "62485423801": {
       "deal_id": "62485423801",
@@ -3237,7 +3183,7 @@
       "close_date": "2027-06-30T00:00:00Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:51.529730"
+      "last_modified": "2026-12-17T04:04:53.801851"
     },
     "69264517937": {
       "deal_id": "69264517937",
@@ -3255,7 +3201,7 @@
       "close_date": "2027-06-30T00:00:00Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:51.561263"
+      "last_modified": "2026-12-17T04:04:53.826274"
     },
     "64224249374": {
       "deal_id": "64224249374",
@@ -3273,7 +3219,7 @@
       "close_date": "2027-06-30T13:06:37.824Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:51.592868"
+      "last_modified": "2026-12-17T04:04:53.850053"
     },
     "60355556645": {
       "deal_id": "60355556645",
@@ -3291,7 +3237,7 @@
       "close_date": "2027-06-30T17:16:41.030Z",
       "owner": "cary@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:51.624490"
+      "last_modified": "2026-12-17T04:04:53.871972"
     },
     "64432701550": {
       "deal_id": "64432701550",
@@ -3309,7 +3255,7 @@
       "close_date": "2027-07-26T22:52:17.868Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:51.656227"
+      "last_modified": "2026-12-17T04:04:53.893966"
     },
     "69493418033": {
       "deal_id": "69493418033",
@@ -3327,7 +3273,7 @@
       "close_date": "2027-08-31T17:50:12.299Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:51.687797"
+      "last_modified": "2026-12-17T04:04:53.916202"
     },
     "64175366986": {
       "deal_id": "64175366986",
@@ -3345,7 +3291,7 @@
       "close_date": "2027-09-15T13:44:26.356Z",
       "owner": "james.shannon@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:51.720127"
+      "last_modified": "2026-12-17T04:04:53.938263"
     },
     "63087185423": {
       "deal_id": "63087185423",
@@ -3363,7 +3309,7 @@
       "close_date": "2027-10-29T16:00:00Z",
       "owner": "scott.keller@growthbook.io",
       "sdr_owner_email": "jake.stangl@growthbook.io",
-      "last_modified": "2026-12-16T10:42:51.752330"
+      "last_modified": "2026-12-17T04:04:53.960308"
     },
     "67886604084": {
       "deal_id": "67886604084",
@@ -3381,7 +3327,7 @@
       "close_date": "2027-12-31T17:00:00Z",
       "owner": "christian@growthbook.io",
       "sdr_owner_email": null,
-      "last_modified": "2026-12-16T10:42:51.784882"
+      "last_modified": "2026-12-17T04:04:53.982232"
     }
   }
 }
