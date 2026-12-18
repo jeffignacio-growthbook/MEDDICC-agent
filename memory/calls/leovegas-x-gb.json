@@ -1,7 +1,7 @@
 {
   "company": "LeoVegas x GB",
   "slug": "leovegas-x-gb",
-  "last_etl_date": "2026-11-20T07:53:33.048486",
+  "last_etl_date": "2026-12-18T06:00:49.210754",
   "calls": [
     {
       "id": "01M7AN1MSBH7P5RRQP499VD7N7",
@@ -10,6 +10,17 @@
       "date": "2026-11-19",
       "duration_minutes": 25.649999618530273,
       "summary": "# LeoVegas x GB: Program Sync\nDate: 2026-11-19 | Duration: 25.649999618530273m\n\n## Summary\nTraining planning focused on using Zoom Webinar because Google Meets cannot support the planned audience of 250 people; invitations will cover feature flagging and experimentation sessions, with guidance for product managers and engineers. Joanna Sarvanidis revised and socialized the experimentation process after feedback from Cris Dizon, Ashley, and Jeremy, while four product-related PRs were reported and some development had begun. Native-app experimentation is approaching launch at Leo Vegas, with AA testing technically ready once native exposure data is available. Assignments must work across active prior and current app versions, with aggregate analysis and version-level checks recommended; forced updates remain possible when urgency requires them. Multi-armed bandits, contextual bandits, and interleaving were identified as future advanced methods, and Data Science showed interest. Datadog latency and error metrics may provide experiment guardrails, but Cris Dizon will confirm integration details, data preparation needs, and experimentation coverage.\n\n## Keywords\nNative app experimentation, feature flagging, experimentation training, Datadog integration, power analysis, performance guardrails\n\n## Action Items\n**Cris Dizon**\n- Send invitations (00:41)\n- Ping Jeremy (06:11)\n- Verify Datadog integration (22:58)\n\n**Joanna Sarvanidis**\n- Post training announcement (03:18)\n- Review Datadog integration (22:19)",
+      "organizer": "cris@growthbook.io",
+      "participants": 5,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M9GK57CR5AMRNTXM56H45BBY",
+      "source": "fireflies",
+      "title": "LeoVegas x GB: Program Sync",
+      "date": "2026-12-17",
+      "duration_minutes": 33.29999923706055,
+      "summary": "# LeoVegas x GB: Program Sync\nDate: 2026-12-17 | Duration: 33.29999923706055m\n\n## Summary\nExperimentation adoption is established among trained teams, including Sportsbook and landing-page teams, with expansion planned across product, tech, app, and CMS workflows. CMS experimentation is targeted for late Q1 or Q2, subject to CMS configuration. Growth-marketing landing pages are being considered for a multi-armed bandit pilot, particularly where traffic is limited or traditional tests would take too long; contextual bandits may later use traffic source, device, or customer-segment data available in the warehouse. Monitor rollouts are planned as a lower-risk bridge to data-driven releases, while release validations may become experiments. Exposure timing is the main quality issue, and GitHub review rules now check flags, exposure, metrics, tracking, and arm conditions. A five-minute training video, developer education, and landing-page enablement are planned. Interleaving will be explored with data science for recommender, personalization, and search algorithms. Enterprise includes experimentation and feature capabilities, while high-volume session replay may incur separate costs.\n\n## Keywords\nMulti-armed bandits, Contextual personalisation, Monitor rollouts, Experiment tracking, Interleaving experiments, Session replay\n\n## Action Items\n**Joanna Sarvanidis**\nPlan monitor rollouts (07:00)\nApply experimentation tracking checks (10:54)\nInclude landing-page team in future session (18:10)\nContact head of design (22:22)\nEngage data science team (24:32)\n\n**Cris Dizon**\nCreate experimentation enablement material (14:23)\nSend bandit and interleaving resources (32:26)",
       "organizer": "cris@growthbook.io",
       "participants": 5,
       "summary_quality": "good"

@@ -1,0 +1,18 @@
+{
+  "company": "Diane / Ashley",
+  "slug": "diane-ashley",
+  "last_etl_date": "2026-12-18T06:00:49.198027",
+  "calls": [
+    {
+      "id": "01M9YNZ7DVF3E41Y0FFK54DH2M",
+      "source": "fireflies",
+      "title": "Diane / Ashley",
+      "date": "2026-12-17",
+      "duration_minutes": 15.210000038146973,
+      "summary": "# Diane / Ashley\nDate: 2026-12-17 | Duration: 15.210000038146973m\n\n## Summary\nThe discussion established Option A—AI’s effect on product development across product management, engineering, and design—as the planning direction, while retaining Option B, focused on A/B-testing practices, as an alternative. Option A was considered stronger for press traction and awareness, whereas Option B could better support technical buyers and demand generation. The study may target 400 externally sourced respondents, with 300 viewed as sufficient for credible drill-down analysis and Growth Book recruiting additional customers in parallel. The research will collect market opinions, practices, and views about the future, differentiating it from Optimizely’s analysis of its own product-user and operational data. Ronnie Kohabi may review the questions or interpret findings. Dimensional Research would provide the data, which belongs to Growth Book after delivery. Planning assumes seven weeks, including question design, fielding, and internal reminder outreach, with January 15 preferred as the start. Diane Hagglund will draft the proposal, while Ashley Stirrup will refine the topic and participant mix with Growth Book.\n\n## Keywords\nAI product development, A/B testing, Thought leadership research, Survey participants, Experimentation, GrowthBook\n\n## Action Items\n**Ashley Stirrup**\nAttempt to recruit additional respondents (06:31)\nFinalize study focus (13:49)\nConsult Ronny Kohavi (13:49)\n\n**Diane Hagglund**\nPrepare and send draft proposal (14:39)",
+      "organizer": "ashley@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    }
+  ]
+}

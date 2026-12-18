@@ -1,0 +1,18 @@
+{
+  "company": "Promotion Test Results",
+  "slug": "promotion-test-results",
+  "last_etl_date": "2026-12-18T06:00:49.211260",
+  "calls": [
+    {
+      "id": "01MA1ZARF8SSHVCW8A71367QA2",
+      "source": "fireflies",
+      "title": "Promotion Test Results and Next Steps",
+      "date": "2026-12-17",
+      "duration_minutes": 10.800000190734863,
+      "summary": "# Promotion Test Results and Next Steps\nDate: 2026-12-17 | Duration: 10.800000190734863m\n\n## Summary\nThe discussion covered a promotional A/B test comparing no promotion, 15% off, 25% off, and free shipping across 300,000 randomly split visitors. Success measures included revenue per user, purchase conversion, margin per visitor, discount cost, and order value. Promotional offers increased conversion: 15% off produced an 18% lift, 25% off a 23% lift, and free shipping a 17% lift. However, revenue per visitor declined, so conversion alone was insufficient; free shipping beat the alternatives, while margin per visitor served as a guardrail. Market-level analysis showed the Netherlands favored 25% off, while Dutchland showed regression. Product segmentation covered photo books, gifts, calendars, and wall decor, with custom warehouse-backed dimensions available. Traffic allocation and exposure were verified, and rollout could target selected percentages or promo-code audiences. Bandit testing identified free shipping from €40 as the revenue-per-user winner. Planned tests include Christmas promotions, seasonal offers, and hero banners, starting in one market.\n\n## Keywords\nA/B testing, Bandit testing, Promotional offers, Revenue per user, Guardrail metrics, Traffic allocation\n\n## Action Items\n**Unassigned**\n- Start experimentation rollout (09:48)",
+      "organizer": "remy@growthbook.io",
+      "participants": 1,
+      "summary_quality": "good"
+    }
+  ]
+}

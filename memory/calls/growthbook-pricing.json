@@ -1,0 +1,18 @@
+{
+  "company": "GrowthBook – Pricing",
+  "slug": "growthbook-pricing",
+  "last_etl_date": "2026-12-18T06:00:49.197826",
+  "calls": [
+    {
+      "id": "01M9YV5V0TEARQ9CVM7F74ANHN",
+      "source": "fireflies",
+      "title": "GrowthBook – Pricing and Commercial Discussion",
+      "date": "2026-12-18",
+      "duration_minutes": 15.3100004196167,
+      "summary": "# GrowthBook – Pricing and Commercial Discussion\nDate: 2026-12-18 | Duration: 15.3100004196167m\n\n## Summary\nThe GrowthBook platform demo was viewed positively, with a further technical session possible if needed. Enterprise pricing was explained as covering customer support, onboarding, training, private channel access, governance, infrastructure, and product development, with self-hosting positioned as a differentiator and no charges for events or experiments. The customer reduced its initial request from 25–30 seats to 10 because the 30,000 platform fee, discounted to approximately 24K, was difficult to justify for a small deployment. Finance and legal approval had initially been based on 30 licenses and a 30K total budget. The proposed structure became 10 admin users plus 10–15 read-only users, or potentially 20–25 seats, to support wider access and avoid restarting approval. The first quarter would validate operational performance and business value before expansion. Both teams aimed to close within December. Dan Wathne planned to seek further discount approval from the chief revenue officer and send the order form and customer agreement, while Jugal Kishore Joshi offered weekend support to accelerate completion.\n\n## Keywords\nGrowthBook pricing, Enterprise platform fee, User-seat expansion, Finance approval, Order form, Customer agreement\n\n## Action Items\n**Dan Wathne**\nDiscuss staged commercial structure (12:47)\nSpeak with GrowthBook chief revenue officer (12:47)\nPrepare order form (13:17)\nSend order form to BigBasket (13:17)\nPrepare customer agreement (13:17)\nSend customer agreement to BigBasket (13:17)\n\n**Jugal Kishore Joshi**\nWork with BigBasket stakeholders (13:48)",
+      "organizer": "dan@growthbook.io",
+      "participants": 7,
+      "summary_quality": "good"
+    }
+  ]
+}

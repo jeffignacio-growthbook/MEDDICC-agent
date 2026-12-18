@@ -1,0 +1,18 @@
+{
+  "company": "5.3 Scope and",
+  "slug": "5-3-scope-and",
+  "last_etl_date": "2026-12-18T06:00:49.208993",
+  "calls": [
+    {
+      "id": "01MA2JGDC3WGXKT8W2BD1RND08",
+      "source": "fireflies",
+      "title": "5.3 Scope and Ownership Planning",
+      "date": "2026-12-17",
+      "duration_minutes": 22.59000015258789,
+      "summary": "# 5.3 Scope and Ownership Planning\nDate: 2026-12-17 | Duration: 22.59000015258789m\n\n## Summary\nThe team reviewed Release 5.3 scope, ownership, workload distribution, open PRs, and unlogged Slack requests, with January 15 referenced as the expected timing. Power and experiment creation, led by Teresa Yung, appeared achievable, while switchbacks remained at risk because front-end work was still outstanding. Dimension Findings pipeline and UX were described as done, but its UI and configuration overhaul remained in progress with Michael. Approvals, revisions, ramp-ups, experiment setup, and deeper dimension analysis were identified as upcoming work. The Slack strategy focused on simplifying notifications, creating consistent metric subscriptions, clarifying the backend event model, and eventually supporting natural-language experiment work. Slack ownership remained undecided, with Lilia discussed as a potential fit. Luke Sonnet will triage PRs, clean and reorder the backlog, and add effort estimates, while Adriel Vieira will create a review thread. Holiday availability will limit coverage, including Teresa’s absence next week and Adriel’s absence Monday.\n\n## Keywords\n5.3 release planning, Dimension Findings, Experiment ramp-ups, Slack notifications, Results API, PR review coordination\n\n## Action Items\n**Luke Sonnet**\nTriage open pull requests (18:58)\nPost Slack message about open pull requests (18:58)\nClean up experimentation backlog (20:04)\nReprioritize experimentation backlog (20:04)\nAdd effort estimates to experimentation backlog (20:04)\nShare updated experimentation backlog (20:34)\n\n**Adriel Vieira**\nStart review thread for ready pull requests (19:18)\nPost review-ready pull requests in review thread (19:24)",
+      "organizer": "luke@growthbook.io",
+      "participants": 1,
+      "summary_quality": "good"
+    }
+  ]
+}

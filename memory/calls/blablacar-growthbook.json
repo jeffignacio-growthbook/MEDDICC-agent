@@ -1,7 +1,7 @@
 {
   "company": "BlaBlaCar & GrowthBook",
   "slug": "blablacar-growthbook",
-  "last_etl_date": "2026-12-15T19:55:50.438593",
+  "last_etl_date": "2026-12-18T06:00:49.210191",
   "calls": [
     {
       "id": "01M05TK8MEMKSQCJEH81W9XK08",
@@ -48,6 +48,17 @@
       "date": "2026-12-15",
       "duration_minutes": 87.05999755859375,
       "summary": "# BlaBlaCar & GrowthBook Experimentation Training 1\nDate: 2026-12-15 | Duration: 87.05999755859375m\n\n## Summary\nThe session explained how controlled experimentation isolates feature impact from broader conversion trends, noting that roughly one-third of shipped features help, one-third have no meaningful effect, and one-third harm the product. GrowthBook uses stable identifiers and deterministic hashing for consistent bucketing, while targeting, rollout settings, feature flags, redirects, and application logic determine exposure and behavior. Assignment events are combined with outcome data to calculate metrics, while dimensions and metric slices support different forms of segmentation. Health checks detect uneven exposure, multiple exposures, insufficient power, and pre-exposure bias. Results require attention to uncertainty: one example showed a 7% lift and 99% chance to win but a wide uncertainty range. Governance features include readiness checklists, templates, namespaces, release plans, projects, and audit history. Power planning estimates sample size and runtime, while bandits and contextual bandits support experiments with many variants or different user contexts. GrowthBook support access is currently routed through a limited internal group.\n\n## Keywords\nExperimentation, Feature flags, User bucketing, Holdout groups, Bayesian analysis, Contextual bandits\n\n## Action Items\n##### **Chris Sanders**\n\n- Provide data-science support (02:24)\n- Continue supporting BlaBlaCar GrowthBook questions (47:57)\n\n##### **Adrien LOISON**\n\n- Monitor meeting chat (03:29)\n\n##### **Unassigned**\n\n- Ensure consistent experiment IDs and unit IDs (08:06)\n- Configure user attributes (13:02)\n- Use rollout control (14:41)\n- Review GrowthBook release plan (24:28)\n- Inspect underlying GrowthBook queries (37:51)\n- Scope GrowthBook projects (40:57)\n- Route future GrowthBook questions (47:57)",
+      "organizer": "chris@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M9ENYF2KC0463NDE1KY8WTXZ",
+      "source": "fireflies",
+      "title": "BlaBlaCar & GrowthBook Experimentation Training 2",
+      "date": "2026-12-17",
+      "duration_minutes": 51.029998779296875,
+      "summary": "# BlaBlaCar & GrowthBook Experimentation Training 2\nDate: 2026-12-17 | Duration: 51.029998779296875m\n\n## Summary\nThe session delivered GrowthBook experimentation training for users, covering experimentation principles, the UI, analysis, bandits, projects, feature flags, and governance. Chris Sanders explained why controlled experiments are preferable to post-deployment observation, how deterministic hashing assigns variants, and how consistent unit IDs protect assignment integrity. Configuration topics included templates, holdouts, targeting, prerequisites, rollout controls, namespaces, and rule ordering. Results analysis combines assignment data with product metrics, dimensions, slices, health checks, and Bayesian or Frequentist views; interpretation should consider uncertainty, required lift, investment cost, and business context. Power planning showed that more variants require more users or longer runtimes, while bandits reduce exposure to weaker variants but introduce bias. Projects, roles, approvals, and audit trails support safer deployment. Teams were asked to align projects with SDK needs, use the shared Slack channel for questions, and review the recording and deck after distribution.\n\n## Keywords\nExperiment design, Feature flags, Deterministic hashing, Experiment analysis, Statistical power, Bandit testing\n\n## Action Items\n**Chris Sanders**\n- Share recording (03:42)\n- Share presentation deck (03:42)\n\n**Adrien LOISON**\n- Pass follow-up questions to GrowthBook (49:53)",
       "organizer": "chris@growthbook.io",
       "participants": 2,
       "summary_quality": "good"

@@ -1,7 +1,7 @@
 {
   "company": "Zoro + GrowthBook",
   "slug": "zoro-growthbook",
-  "last_etl_date": "2026-11-21T07:50:19.800750",
+  "last_etl_date": "2026-12-18T06:00:49.199742",
   "calls": [
     {
       "id": "01KVXF4DB3N44ZB5WM8AJ453WB",
@@ -157,6 +157,17 @@
       "date": "2026-11-20",
       "duration_minutes": 28.709999084472656,
       "summary": "# Zoro + GrowthBook\nDate: 2026-11-20 | Duration: 28.709999084472656m\n\n## Summary\nAnalytics blocking was isolated to initialization order, and Victor’s team removed the POC code; marketing analytics is expected to resume after the next release. GrowthBook initialization may still be slow or fail, so Init Sync is preferred, while CI-baked payloads, stable snapshots, or proxy-served payloads were considered. Zoro expects to use the proxy approach, which Victor will validate. Technical access was extended through November 30 for up to 25 seats to support evaluation. Commercial discussions focused on preserving negotiated pricing: a $125k platform-fee baseline, a 5% renewal cap, and read-only pricing of $75 per user for 100–199 users and $50 for 200-plus users. Full-user pricing remains under review. Christian and Jay are revising the order form, while Kim’s MSA work remains the main dependency; completion by the end of November is uncertain.\n\n## Keywords\nGrowthBook initialization, GTM analytics, Proxy implementation, Feature flags, Pricing cap, Contract negotiation\n\n## Action Items\n**Bryce Fitzsimons**\n- Review GrowthBook documentation and examples (05:57)\n\n**Victor Zhagui**\n- Connect with Jay Shell Larson (13:09)\n- Investigate proxy-based GrowthBook implementation (13:19)\n- Send technical follow-up questions to Bryce (13:19)\n\n**Christian Liebenow**\n- Verify full-user pricing (21:08)\n- Send revised pricing language to GrowthBook legal team (22:48)\n- Send revised order-form language to Kim (23:05)",
+      "organizer": "christian@growthbook.io",
+      "participants": 6,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M9XTFMVZAPTY5BS6BQ2WCWX7",
+      "source": "fireflies",
+      "title": "Zoro + GrowthBook",
+      "date": "2026-12-17",
+      "duration_minutes": 17.399999618530273,
+      "summary": "# Zoro + GrowthBook\nDate: 2026-12-17 | Duration: 17.399999618530273m\n\n## Summary\nZoro and GrowthBook reviewed GrowthBook’s security posture, JavaScript SDK, LaunchDarkly migration, contract language, and product fit. CVEs are handled by a dedicated platform and security team, with fixes typically merged within one day; services are behind a VPN, secrets are encrypted at rest, and penetration testing and code scanning are increasing. The JavaScript SDK has zero dependencies, is generally updated every month or two, and has not had a significant security CVE push. GrowthBook’s migration tool uses LaunchDarkly APIs to sync configuration, although legacy flag behavior and active experiments may require manual handling or cause user-bucketing changes. Zoro will draft critical-CVE notification language by end of day, while approval from Grainger remains the main contract dependency after approximately three months of MSA and order-form review. GrowthBook will email migration details. Zoro’s strongest product interest is warehouse-native functionality, while security concerns were described as largely addressed.\n\n## Keywords\nCVEs, Security posture, JavaScript SDK, LaunchDarkly migration, Warehouse-native analytics, Contract review\n\n## Action Items\n**Addhyan Pandey**\n- Draft wording for critical-vulnerability clause (13:34)\n- Send wording to GrowthBook (13:34)\n- Coordinate legal follow-up changes (13:34)\n\n**Jeremy Dorn**\n- Provide migration tool details (16:10)\n- Explain flag synchronisation process (16:10)\n\n**Christian Liebenow**\n- Send migration information to Addhyan and Zoro team (16:14)",
       "organizer": "christian@growthbook.io",
       "participants": 6,
       "summary_quality": "good"

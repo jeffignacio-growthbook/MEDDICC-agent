@@ -1,0 +1,18 @@
+{
+  "company": "GrowthBook + CarGurus",
+  "slug": "growthbook-cargurus",
+  "last_etl_date": "2026-12-18T06:00:49.208342",
+  "calls": [
+    {
+      "id": "01MA2M9PD4HDHGVW62G1VN1XQ5",
+      "source": "fireflies",
+      "title": "GrowthBook + CarGurus: POC setup (Remix SDK + Snowflake)",
+      "date": "2026-12-17",
+      "duration_minutes": 23,
+      "summary": "# GrowthBook + CarGurus: POC setup (Remix SDK + Snowflake)\nDate: 2026-12-17 | Duration: 23m\n\n## Summary\nThe team created a fresh GrowthBook Enterprise account instead of reusing the older CarGurus test organization, enabled Enterprise access, and extended the trial to align with the Q1 decision target; the account showed 42 days remaining. Invitations were sent to Eduardo Cancino-Zarate, Payal, Doug, and Max Kokorovets, with administrator access limited outside setup needs. The POC will validate consistent variation assignment, allocation, and user experience across multiple services and SDK languages, including sticky bucketing behavior. Planned technical work includes Remix SDK integration and a read-only Snowflake connection, while compatibility with the migration to React Router 7—possibly involving the home page during Q1 or February—remains under review. The Insights team expects to configure the POC largely independently, begin production experiments in January, and use documentation, email support, and weekly check-ins. Slack approval is pending, and a medium security rating is awaiting a response expected in early January. Projects, teams, tags, environments, and permissions can support team isolation.\n\n## Keywords\nGrowthBook POC, Remix SDK, Snowflake, Sticky bucketing, Experiment governance, React Router 7\n\n## Action Items\n**Hannah Duhaime**\nFollow up on Slack channel approval (04:36)\nCheck homepage migration timeline (17:25)\nFollow up on security assessment (19:07)\nShare GrowthBook contacts (21:54)\n\n**CarGurus Insights team**\nRun production experiments and flags (05:40)\nTest flags and experiments across services (08:30)\nConfigure Remix SDK and Snowflake connection (17:41)\n\n**Logan Bates**\nProvide sticky bucketing documentation (11:00)\nProvide governance documentation (20:18)\n\n**Scott Keller**\nCreate shared Slack channel (18:25)\nSet up weekly check-in (19:26)\n\n**Max Kokorovets**\nReview project and tag organisation options (20:18)",
+      "organizer": "scott.keller@growthbook.io",
+      "participants": 6,
+      "summary_quality": "good"
+    }
+  ]
+}

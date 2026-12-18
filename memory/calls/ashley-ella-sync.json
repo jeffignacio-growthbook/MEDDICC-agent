@@ -1,0 +1,18 @@
+{
+  "company": "Ashley/Ella Sync",
+  "slug": "ashley-ella-sync",
+  "last_etl_date": "2026-12-18T06:00:49.208473",
+  "calls": [
+    {
+      "id": "01M9VY95TH8N8WCF6S6W8WJ8J6",
+      "source": "fireflies",
+      "title": "Ashley/Ella Sync",
+      "date": "2026-12-17",
+      "duration_minutes": 30.93000030517578,
+      "summary": "# Ashley/Ella Sync\nDate: 2026-12-17 | Duration: 30.93000030517578m\n\n## Summary\nElla and Ashley reviewed outbound prospecting progress and tooling. Ella built and filtered approximately 120 Rio accounts by excluding current customers, active deal cycles, recent outreach, and accounts without relevant status, then loaded about 100 leads into Dripify after researching contacts through Sales Navigator. Symbol and Dripify were connected to Claude, although the custom connector uses Ella’s API access for other users. Nooks may eventually replace or consolidate Apollo and Dripify, but Ella’s trial access and the platform decision remain unresolved pending Ryan’s confirmation and trial feedback. Prioritization emphasized more than 1 million monthly web or mobile usage and potentially 1,000–10,000 employees, while Rio Account Briefs and the Daily Account Prioritizer were recommended for higher-value prospects. Messaging remains mostly standardized, and Dripify’s plan limitations prevented A/B testing, so Ella will share the cadence with Ashley for review before broader scaling.\n\n## Keywords\nNooks trial, Dripify sequences, MCP connectors, Rio account research, ICP prioritisation, Personalised outreach\n\n## Action Items\n**Ella Candage**\nAsk Ryan about Nooks trial eligibility (01:33)\nPlace outreach cadence in Google Doc (18:09)\nRun Rio Account Brief (24:32)\n\n**Ashley Stirrup**\nReview outreach cadence (18:09)\nAdd Ella to EMEA Weekly Sales Update channel (18:45)\nUpdate Daily Account Prioritizer (29:57)\nNotify Ella about prioritizer update (30:13)",
+      "organizer": "ashley@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    }
+  ]
+}

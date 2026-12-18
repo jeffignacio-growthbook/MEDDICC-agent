@@ -1,7 +1,7 @@
 {
-  "company": "GrowthBook Demo",
+  "company": "Growthbook Demo",
   "slug": "growthbook-demo",
-  "last_etl_date": "2026-12-17T06:46:14.512688",
+  "last_etl_date": "2026-12-18T06:00:49.198818",
   "calls": [
     {
       "id": "01M3M308HG24101SPP8RQ16PS2",
@@ -15,12 +15,12 @@
       "summary_quality": "good"
     },
     {
-      "id": "01MA0VP82CR3F5EPV4HERPQVF4",
+      "id": "01MA304S6EN6M6QM646H4CTQ23",
       "source": "fireflies",
-      "title": "GrowthBook Demo",
+      "title": "Growthbook Demo",
       "date": "2026-12-17",
-      "duration_minutes": 7,
-      "summary": "# GrowthBook Demo\nDate: 2026-12-17 | Duration: 7m\n\n## Summary\nNo summary available",
+      "duration_minutes": 35,
+      "summary": "# Growthbook Demo\nDate: 2026-12-17 | Duration: 35m\n\n## Summary\nThe discussion covered Aviva’s release-management practices and its evaluation of GrowthBook. Feature flags gate significant functionality, with testing in lower and integration environments, production previews, enablement and rollback validation, and prerequisite controls; bug fixes are generally excluded. Experimentation remains largely manual, while GrowthBook could support incremental rollouts, targeting, scheduling, guardrail metrics, automatic rollback, notifications, controlled traffic, and Boolean, string, or JSON variations. Unlimited SDK connections suit Aviva’s microservice architecture, where LaunchDarkly’s connection-based pricing creates cost pressure. A seat-based model appears strongest for approximately 10 current users, while experiment-based pricing could support broader access. GrowthBook’s warehouse-native analytics connect experiments to outcomes through Snowflake, Redshift, BigQuery, or Databricks. Self-hosting in customer AWS, Azure, or on-premise environments is important, and build-versus-buy remains undecided. A follow-up is expected to demonstrate Snowflake metric integration and Aviva-specific business use cases, tentatively in late January or February.\n\n## Keywords\nFeature flags, Experimentation, LaunchDarkly, Self-hosting, Snowflake, Product analytics\n\n## Action Items\n**Scott Keller**\nSend meeting recording (08:01)\nSend meeting recap (30:03)\nPrepare Snowflake metrics walkthrough (31:05)\nInclude self-hosting information in recap (33:21)\n\n**Douglas Kane**\nShare meeting recap internally (30:03)\nGather internal GrowthBook feedback (32:08)\n\n**Unassigned**\nSchedule follow-up session (31:05)",
       "organizer": "scott.keller@growthbook.io",
       "participants": 3,
       "summary_quality": "good"

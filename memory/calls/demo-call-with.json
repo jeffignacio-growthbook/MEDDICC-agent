@@ -1,7 +1,7 @@
 {
   "company": "Demo Call with",
   "slug": "demo-call-with",
-  "last_etl_date": "2026-12-17T06:46:14.517272",
+  "last_etl_date": "2026-12-18T06:00:49.203573",
   "calls": [
     {
       "id": "01KVQXF41EXDVS8JGZYMQR0H74",
@@ -1466,6 +1466,28 @@
       "duration_minutes": 36.369998931884766,
       "summary": "# Demo Call with Bill Sowa from Krispy Kreme\nDate: 2026-12-16 | Duration: 36.369998931884766m\n\n## Summary\nThe discussion focused on replacing LaunchDarkly because its cost is viewed as excessive, with feature flags mainly supporting risky releases, permanent flags, and contractor development. Experimentation has been limited to 12–15 tests over the past year and approximately five this year, with purchase metric as the primary measure. Requirements include using Snowflake for warehouse-native measurement, a SQL-backed metrics catalog, guardrail monitoring, automatic rollback, development environments, Boolean and JSON flags, rollout targeting, identity stitching from guest to known users, secondary identifiers, and sticky bucketing documentation. GrowthBook was presented as a flexible, open-source option with advanced targeting, configuration inheritance, revision rollback, deeper Bayesian or frequentist analysis, funnel and segment breakdowns, and API-based flag migration. LaunchDarkly costs more than $100,000, while the preferred spend is $50,000 or less; GrowthBook was estimated at approximately $65,000 annually, including a $50,000 platform fee and $1,000 per user for 10–15 users. Pricing and technical materials will support gradual stakeholder review before an end-January follow-up and the April renewal milestone.\n\n## Keywords\nFeature flagging, Experimentation, LaunchDarkly, Warehouse-native analytics, Snowflake, Sticky bucketing\n\n## Action Items\n**Logan Bates**\nSend identity documentation (26:41)\n\n**Kris Washburn**\nProvide pricing information (33:54)\nFollow up with Bill Sowa (35:07)\n\n**Bill Sowa**\nCompare capabilities and pricing (34:22)\nShare evaluation with stakeholders (34:22)\nShare identity documentation (34:58)",
       "organizer": "kris@growthbook.io",
+      "participants": 3,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01MA039XDADNB4C3GSY7H9N5P0",
+      "source": "fireflies",
+      "title": "Demo Call with Erik Peterson from Come Near",
+      "date": "2026-12-17",
+      "duration_minutes": 17.959999084472656,
+      "summary": "# Demo Call with Erik Peterson from Come Near\nDate: 2026-12-17 | Duration: 17.959999084472656m\n\n## Summary\nGrowthBook’s enterprise fit has strengthened as workflow-management needs have grown, with SSO, audit trails, approval flows, and governance identified as priorities for controlled experimentation. Approval workflows would help prevent unintended feature-flag changes, replacing unrestricted activation with multi-person approval while current teams rely on code reviews. Enterprise pricing combines a platform fee with $1,000 per year per full-access seat, private Slack support, and read-only seats at about half the list price. The expected initial rollout is approximately 10–15 seats, mainly across product and engineering, with options to start at five seats, commit toward 30, ramp payments, add seats in groups of five, or use prorated additions. Traffic planning remains open because Super Bowl advertising and other tent-pole events may create spikes; Erik will review historical volumes against the stated 10-million monthly CDN allowance. The upgrade should preserve the existing setup, with GrowthBook assisting with SSO and optional onboarding. January signing is preferred because December is impractical due to busy season and a company shutdown. Dan will send the recap and prior email chain, while Erik will provide traffic details.\n\n## Keywords\nEnterprise licensing, Approval workflows, Single sign-on, Experimentation platform, CDN traffic, Feature flag governance\n\n## Action Items\n**Erik Peterson**\nReview historical traffic data (09:23)\nConfirm expected seats (11:06)\nPrepare enterprise licensing numbers (12:42)\n\n**Dan Wathne**\nForward earlier email thread (15:46)\nSend meeting recap (16:38)",
+      "organizer": "dan@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M9Z3YRZY1X3VFDXKX7Q23TQA",
+      "source": "fireflies",
+      "title": "Demo Call with Izah Bloemhof from Wovar",
+      "date": "2026-12-17",
+      "duration_minutes": 45.11000061035156,
+      "summary": "# Demo Call with Izah Bloemhof from Wovar\nDate: 2026-12-17 | Duration: 45.11000061035156m\n\n## Summary\nVovar is transitioning experimentation and development in-house as its Convert agency relationship ends by January. The company needs one platform supporting current client-side and future server-side testing, with low flicker, limited site-speed impact, minimal development effort, and straightforward expansion across country domains, starting with the Netherlands. GrowthBook was presented as a warehouse-native platform with customer-owned data, SDK-based data selection, feature flags, percentage rollouts, guardrail-triggered rollback, multiple variations, bandits, contextual bandits, holdouts, product analytics, a visual editor, and AI-assisted learnings. Pro includes client- and server-side functionality, unlimited experiments as stated, three projects, and starts at $40 monthly per seat without traffic-based platform charges. Enterprise starts around $20,000 yearly and includes ten seats, SSO, SAML, implementation, training, and Slack access. CDN bandwidth and request costs are separate. Cloud hosting is preferred but requires developer alignment. A technical proof of concept, documentation, case studies, and a follow-up review are planned to support February in-house testing.\n\n## Keywords\nGrowthBook, A/B testing, Feature flagging, Server-side experimentation, E-commerce analytics, CDN pricing\n\n## Action Items\n**Marcel Geldner**\nSend GrowthBook case studies (24:27)\nSend GrowthBook documentation (25:45)\nInvestigate page-speed impact (40:05)\nEstimate CDN cost (43:27)\n\n**Izah Bloemhof**\nDecide experimentation platform (25:24)\nAlign cloud-hosting requirements (27:22)\nReview GrowthBook materials (43:48)",
+      "organizer": "marcel@growthbook.io",
       "participants": 3,
       "summary_quality": "good"
     }

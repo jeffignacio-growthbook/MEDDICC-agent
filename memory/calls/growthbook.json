@@ -1,7 +1,7 @@
 {
-  "company": "Growthbook",
+  "company": "GrowthBook",
   "slug": "growthbook",
-  "last_etl_date": "2026-12-11T15:57:02.410188",
+  "last_etl_date": "2026-12-18T06:00:49.211872",
   "calls": [
     {
       "id": "01KGHY46Z2XRQ494JJYXYSJ57B",
@@ -308,6 +308,17 @@
       "summary": "# Growthbook - Jacco Storio\nDate: 2026-12-11 | Duration: 38.689998626708984m\n\n## Summary\nThe discussion defined dashboard priorities including revenue by product category, control-versus-variant comparisons, RPV driver identification, market and device comparisons, and article-category breakdowns. The funnel explorer should show control and variant views across all steps, including results-page comparisons. GrowthBook’s AI assistant is enabled for testing with store-group settings, OpenAI technology, and anonymous aggregate experiment data, but variant analysis is blocked because variant data is held in fact tables and exposure events alone are insufficient. A possible solution is to join exposure results containing variant ID, visitor ID, and experiment ID with the order fact table and article-category data, subject to data-science review. Funnel logic should count any details-page visit, regardless of visit order, without a session restriction or conversion time limit; timestamps may be needed because the current boolean-style structure may limit analysis. Follow-ups include sharing dashboard screenshots and summaries, providing funnel data examples, approving data-engineer access, and having Rémy escalate feasibility and implementation options.\n\n## Keywords\nGrowthBook dashboards, A/B testing, Variant dimensions, Funnel analysis, Fact table joins, Revenue by product category\n\n## Action Items\n**Rémy Marin**\n- Ask data engineer colleague (17:00)\n- Grant organisation access (17:00)\n- Investigate dashboard implementation (21:19)\n- Review funnel event representation (31:58)\n\n**Jacco Sijnesael**\n- Provide external dashboard screenshots (21:54)\n- Send dashboard requirements summary (21:54)\n- Provide funnel data examples (31:37)\n- Send consolidated requirements list (37:54)",
       "organizer": "remy@growthbook.io",
       "participants": 2,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01MA0K7QRG63FQTB1PKQYR8WN0",
+      "source": "fireflies",
+      "title": "GrowthBook - A/A experiment readiness",
+      "date": "2026-12-17",
+      "duration_minutes": 63.630001068115234,
+      "summary": "# GrowthBook - A/A experiment readiness\nDate: 2026-12-17 | Duration: 63.630001068115234m\n\n## Summary\nThe discussion focused on preparing a production experiment for launch. Two experiments currently share a feature flag—Constant’s internal test and Yako’s draft experiment—so one must be selected. The production experiment should be duplicated fresh, excluding internal data, while the existing experiment is stopped. The title-generated experiment key requires correction to follow the CRO convention, and Abdiaziz is updating the configuration. Metrics can be adjusted after launch and backdated using warehouse data; AOV can be added later. Production migration to Snowflake is complete for orders, exposures, and production events, but validation remains pending, including event-flow checks, metric calculations, Snowflake queries, and refresh validation for updated exposure data. Checkout events were excluded, leaving funnel metrics unavailable while orders metrics remain usable. LaunchDarkly is configured for 100% traffic with an even 50/50 variant split and no targeting rules, but the team must approve the launch. Afterward, QA will verify assignment, variant overlap, and production results. A shared project, governance checklist, and expanded permissions support cross-application operation.\n\n## Keywords\nGrowthBook, A/A experiment, Snowflake production data, Feature flags, Experiment metrics, LaunchDarkly\n\n## Action Items\n**Abdiaziz Farah**\nVerify experiment key (06:46)\nUpdate Snowflake source (17:53)\nValidate production metrics (25:31)\nChange experiment key (46:56)\n\n**Rémy Marin**\nVerify production data source (07:03)\nCopy approved metrics (20:40)\nProvide webhook documentation (51:08)\n\n**Unassigned**\nDuplicate production experiment (40:26)\nStart production experiment (52:55)\n\n**Constant Zomer**\nChange LaunchDarkly flag (41:40)\n\n**Greig Niven**\nValidate production rollout (42:31)\nEstablish naming conventions (57:17)\n\n**Shaaz Adiraja**\nConfirm experiment start timing (01:02:35)\nPost meeting summary (01:02:35)",
+      "organizer": "remy@growthbook.io",
+      "participants": 5,
       "summary_quality": "good"
     }
   ]

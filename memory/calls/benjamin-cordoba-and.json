@@ -1,0 +1,18 @@
+{
+  "company": "Benjamin Cordoba and",
+  "slug": "benjamin-cordoba-and",
+  "last_etl_date": "2026-12-18T06:00:49.210896",
+  "calls": [
+    {
+      "id": "01M9XCPBGYHKRZVK641W1R3QEQ",
+      "source": "fireflies",
+      "title": "Benjamin Cordoba and James Shannon",
+      "date": "2026-12-17",
+      "duration_minutes": 27.229999542236328,
+      "summary": "# Benjamin Cordoba and James Shannon\nDate: 2026-12-17 | Duration: 27.229999542236328m\n\n## Summary\nPuma Priest is evaluating GrowthBook to improve feature delivery and experimentation across its mobile and backend products, serving markets including Panama, Nicaragua, Guatemala, and Argentina. GrowthBook is the only active vendor under evaluation after LaunchDarkly and Optimizely were considered, and management has approved the concept pending a quote, payment processing, and KYC. A cloud-hosted enterprise deployment is targeted for mid-to-late January, initially supporting ten users and approximately 500,000 monthly active users, with potential growth to 1.5 million. The preferred monthly budget is $2,000–$5,000, below the $10,000 monthly threshold Benjamin Cordoba wants to avoid, with enterprise support included. Kotlin and Swift SDKs can evaluate cached flags locally, including offline fallback behavior, while Argentina requires additional delivery review. Experiment analysis will use Databricks, preferably through existing batch pipelines, although direct event forwarding remains an alternative with separate pricing. James Shannon will provide the proposal and technical documentation.\n\n## Keywords\nGrowthBook Enterprise, Feature flagging, Mobile SDKs, Experimentation, Databricks, CDN delivery\n\n## Action Items\n**James Shannon**\n- Send technical documentation (13:29)\n- Provide event-forwarder information (21:01)\n- Include event-forwarder pricing (21:08)\n- Arrange follow-up meeting (26:34)\n- Send proposal and technical information (26:45)\n- Prepare Enterprise proposal (24:59)\n\n**Benjamin Cordoba**\n- Attend follow-up meeting (26:34)\n- Review proposal and supporting materials (26:45)",
+      "organizer": "james.shannon@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    }
+  ]
+}

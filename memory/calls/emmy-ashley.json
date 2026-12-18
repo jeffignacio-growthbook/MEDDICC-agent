@@ -1,7 +1,7 @@
 {
   "company": "Emmy/Ashley",
   "slug": "emmy-ashley",
-  "last_etl_date": "2026-11-13T07:28:57.904472",
+  "last_etl_date": "2026-12-18T06:00:49.200693",
   "calls": [
     {
       "id": "01KT4VEV3XMA0DK2CNSR6RA773",
@@ -69,6 +69,17 @@
       "date": "2026-11-12",
       "duration_minutes": 37.470001220703125,
       "summary": "# Emmy/Ashley\nDate: 2026-11-12 | Duration: 37.470001220703125m\n\n## Summary\nThe discussion covered several product and growth priorities. Games are live on the website, with Resources favored for navigation while two-column or wider-menu layouts remain under review. The newsletter was approved for launch, but promotion timing, channels, audience, and onboarding placement still need decisions; Lindsay will be consulted. Emmy presented a prototype that combines Slack, Fireflies, email, and other sources into task lists, follow-ups, and Today’s Focus, with lightweight Slack summaries suggested to avoid adding another burdensome tool. Ashley reviewed Self Serve Pro analytics: the May cohort had 851 organizations, median time to first feature flag was 2.2 hours versus a 9.3-day average, about one quarter created none, and 34% created at least 10. Activation and retention metrics still need to be finalized. Emmy is also considering G2 outreach to regularly active customers after 90 days, potentially reaching about 100 recipients monthly while coordinating with Jaclyn.\n\n## Keywords\nSelf-Serve Pro analytics, Feature-flag activation, Newsletter promotion, Task management, Customer retention, G2 review outreach\n\n## Action Items\n**Emmy Sharp**\nSend longer list of potential game questions to Ashley (02:31)\nPrepare product updates post (03:03)\nPrepare website games announcement (03:28)\nAdd games to website (04:43)\nPublish newsletter draft (06:38)\nConsult Lindsay about newsletter promotion (07:43)\nAdd newsletter to onboarding emails (08:31)\nTest task-management tool (11:29)\nShare task-management tool with team (16:18)\nInvestigate G2 outreach criteria (35:19)\nCheck G2 outreach list with Jaclyn (35:35)\n\n**Ashley Stirrup**\nReview Resources navigation options (05:48)\nDiscuss activation metric and Self-Serve Pro findings with Jeremy (21:46)\nAdd median feature-flag analysis (23:55)\nSelect primary Self-Serve Pro metric (33:34)\nDefine G2 outreach criteria (35:45)",
+      "organizer": "ashley@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M9GG2T4QZ5EN5121XGRH5SZ8",
+      "source": "fireflies",
+      "title": "Emmy/Ashley",
+      "date": "2026-12-17",
+      "duration_minutes": 30.420000076293945,
+      "summary": "# Emmy/Ashley\nDate: 2026-12-17 | Duration: 30.420000076293945m\n\n## Summary\nAshley and Emmy reviewed Command Center task ownership, overdue-looking items, personal task filtering, and incomplete weekly reporting. Ashley planned to confirm a HubSpot-related task with Chris and add ownership notes, while Emmy suggested adding goals and current-work context before rerunning the system. Command Center triage runs at 8:30 and 2:30, with Slack requests supported through Ashley’s Command Center channel. They also discussed Demandy’s proposal for a Graham mini-podcast with two polished episodes per month, primarily for LinkedIn and connected to Experimentation Edge. Potential guests include employees, industry relationships, and customers, while improved studio-style production was considered valuable. Distribution requires coordination with Fame across LinkedIn, Instagram, X, the website, and possibly newsletters. Ashley will connect Emmy with Dave at Demandy to clarify production sources and workflow integration. Additional logistics included a car rental from the 19th through the 22nd and Katie’s possible arrival on the 22nd.\n\n## Keywords\nCommand centre, Podcast content, Graham series, Fame workflow, Social publishing, Newsletter automation\n\n## Action Items\n**Emmy Sharp**\nContact Tanner (01:06)\nImplement Ashley’s feedback (01:57)\nReview command centre setup (10:17)\nDiscuss Graham’s content with Fame (25:47)\nVerify newsletter generation (28:48)\n\n**Ashley Stirrup**\nRequest Chris’s confirmation (04:22)\nTest Slack integration (08:02)\nConnect Emmy with Dave (27:48)\nBring credit card (29:32)",
       "organizer": "ashley@growthbook.io",
       "participants": 2,
       "summary_quality": "good"

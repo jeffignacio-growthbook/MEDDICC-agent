@@ -1,7 +1,7 @@
 {
   "company": "Growthbook/Focus Lab PM",
   "slug": "growthbook-focus-lab-pm",
-  "last_etl_date": "2026-12-11T15:57:02.412277",
+  "last_etl_date": "2026-12-18T06:00:49.208095",
   "calls": [
     {
       "id": "01M78Y8EFFVQ21XC7S33BVN5V6",
@@ -32,6 +32,17 @@
       "date": "2026-12-10",
       "duration_minutes": 3.319999933242798,
       "summary": "# Growthbook/Focus Lab PM Check-in\nDate: 2026-12-10 | Duration: 3.319999933242798m\n\n## Summary\nThe team defined the round-one feedback process, with delivery planned by the end of next week and Ashley’s feedback needed before her absence from the fourth through the seventh. Work can continue while Ashley is away if her feedback is submitted in advance and incorporated into the group’s collective review. Brand direction is expected to become clearer through the second or third review round, while late January remains a flexible target dependent on limited pushback and revisions. Mason will send the invitation for the voice workshop scheduled at 10:00 AM PT. Rebranded swag ordering should be paused because potential changes to colors or the logo could cause rework; Lyndsie will coordinate timing with Jennifer, who may need advance notice for orders requiring lead time. Branding work should also account for the February 21st offsite without forcing completion if the work is not ready.\n\n## Keywords\nBrand refresh, Round-one feedback, Voice workshop, Swag ordering, GrowthBook off-site, Project scheduling\n\n## Action Items\n**Ashley Stirrup**\nProvide round-one feedback (00:31)\n\n**Mason Hawkins**\nRecord Ashley’s planned absence (01:02)\nSend voice workshop invitation (01:14)\n\n**Lyndsie Berens - GrowthBook**\nInform Jennifer about branding timeline (02:26)",
+      "organizer": "ashley@growthbook.io",
+      "participants": 4,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M9HAAAPDRENB42JFPDSW4V01",
+      "source": "fireflies",
+      "title": "Growthbook/Focus Lab PM Check-in",
+      "date": "2026-12-17",
+      "duration_minutes": 8.34000015258789,
+      "summary": "# Growthbook/Focus Lab PM Check-in\nDate: 2026-12-17 | Duration: 8.34000015258789m\n\n## Summary\nFocus Lab is prioritizing the foundational brand direction before conducting broader mascot exploration. Ashley Stirrup viewed the existing mascot as the closest fit among the reviewed options, although no final direction was selected, and simpler concepts did not feel sufficiently aligned. Future mascot concepts may include more detail and will remain open while the broader brand work progresses. Alvaro completed most of the current design round before a family emergency, so Stetson assumed responsibility for completing and delivering it; Mason Hawkins said the work was in good shape. Focus Lab is targeting delivery by the end of the day or early the following day. Ashley added responses to the requested feedback questions in the document, while Lyndsie Berens had shared the materials internally but had not yet reviewed the submitted feedback. Lyndsie expects Ashley’s feedback to support the January 4 call, which Ashley will not attend. Focus Lab will be out of office for two weeks and returns January 4, with async coordination available through Mason if needed.\n\n## Keywords\nBrand foundation, Mascot direction, Design deliverable, Feedback review, Holiday out-of-office, January 4 planning\n\n## Action Items\n**Mason Hawkins**\n- Resume mascot exploration (04:51)\n- Coordinate design round delivery (06:19)\n\n**Lyndsie Berens**\n- Review Anna’s deliverable (06:42)\n- Prepare feedback for January 4 call (06:42)\n- Consolidate Ashley’s feedback (07:38)",
       "organizer": "ashley@growthbook.io",
       "participants": 4,
       "summary_quality": "good"

@@ -1,0 +1,18 @@
+{
+  "company": "NBCUniversal and GrowthBook",
+  "slug": "nbcuniversal-and-growthbook",
+  "last_etl_date": "2026-12-18T06:00:49.200295",
+  "calls": [
+    {
+      "id": "01M9XPHBJR7QS29712DTQ0BEQ5",
+      "source": "fireflies",
+      "title": "NBCUniversal and GrowthBook",
+      "date": "2026-12-17",
+      "duration_minutes": 41.56999969482422,
+      "summary": "# NBCUniversal and GrowthBook\nDate: 2026-12-17 | Duration: 41.56999969482422m\n\n## Summary\nNBCU is conducting an early-stage technology-stack audit as its Growth organization evaluates ways to improve GenAI readiness and reduce recurring technology costs. The innovation team, initially focused on Peacock and expanding into channel brands, is assessing GrowthBook alongside other vendors. Product managers currently configure experiments across client- and server-side platforms, while targeting is limited and reporting is often inaccurate or untrusted. Experimentation data flows through mParticle, AWS S3, and Databricks, although future CDP and warehouse architecture remains undecided. GrowthBook proposed warehouse-native experimentation using Databricks as the source of truth, read-only access, transparent SQL, feature flags, scheduled activation, gradual rollouts, targeting, guardrails, and automatic rollback. Its AI capabilities include flag creation, experiment recommendations, cleanup, product analytics, and historical learning. NBCU requested documentation, video, connector details, agent information, analytics materials, and case studies. Jake will compile the materials, while a hands-on trial remains possible.\n\n## Keywords\nFeature flagging, Warehouse-native experimentation, Databricks analytics, AI agent workflows, Product analytics, CDP evaluation\n\n## Action Items\n**Jake Heier**\nSend NBCUniversal recap (39:34)\nProvide meeting recording to NBCUniversal (39:34)\nSend AI prompting documentation (39:34)\nSend AI-powered learnings documentation (39:34)\nSend analytics documentation (39:34)\nSend relevant customer case studies (39:34)",
+      "organizer": "jake.stangl@growthbook.io",
+      "participants": 4,
+      "summary_quality": "good"
+    }
+  ]
+}

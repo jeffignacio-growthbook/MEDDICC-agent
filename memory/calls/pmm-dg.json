@@ -1,0 +1,18 @@
+{
+  "company": "PMM <> DG",
+  "slug": "pmm-dg",
+  "last_etl_date": "2026-12-18T06:00:49.209694",
+  "calls": [
+    {
+      "id": "01M9HAAAP0GE8Y32WY796R5ZCS",
+      "source": "fireflies",
+      "title": "PMM <> DG Weekly Sync",
+      "date": "2026-12-17",
+      "duration_minutes": 71,
+      "summary": "# PMM <> DG Weekly Sync\nDate: 2026-12-17 | Duration: 71m\n\n## Summary\nThe discussion focused on coordinating product marketing and demand generation through weekly or biweekly syncs, with H1 priorities and dependencies to be shared in early January. Product marketing priorities include the January 5:3 release with Pro packaging changes, AI-native and MCP page launches, an interactive Jeremy demo, moving paid advertising in-house, and improving feature-flag promotion. Growth priorities include a customer advisory board, customer marketing, MCP and AI adoption, product analytics, and lifecycle programs such as emails, webinars, and office hours. Campaign planning will shift toward persona-led pain-point messaging, while self-hosting and data-trust themes will remain separate. Reporting work includes a unified scorecard, corrected HubSpot data, shared definitions, controlled dashboard access, and preserved quarterly pipeline snapshots. Demand-generation planning also requires clearer funnel inputs and an agreed definition of product activation.\n\n## Keywords\nProduct marketing, Demand generation, Customer advisory board, Product adoption, Pain-point campaigns, Marketing analytics\n\n## Action Items\n**Jacqueline Thomson**\nLead advertising programme (02:14)\n\n**Elyse Fox**\nAdd free feature-flag promotion to website task board (03:22)\nPrepare Product Marketing plan (06:59)\nProvide Product Marketing requirements to Demand Generation (07:24)\nInclude Lyndsie Berens and Jacqueline Thomson in expansion-account discussion (09:43)\nDocument customer advisory board plan (10:21)\nRefine persona documentation (16:25)\nRefine Q1 self-hosting messaging (35:34)\n\n**Lyndsie Berens**\nResume HubSpot field work (06:11)\nCorrect HubSpot reporting fields and reports (42:46)\nBuild top KPI reports in HubSpot (49:17)\nCreate Demand Generation funnel reports (55:34)\n\n**Scott Bailey**\nMeet with Carrie, Ryan, and Marsh (09:11)\nCreate Product Analytics video content (14:28)\nCreate dashboard snapshots (50:22)\nDefine shared KPI scorecard structure (55:53)\n\n**Ashley Stirrup**\nDefine top-level KPIs and leading marketing metrics (55:11)",
+      "organizer": "lyndsie@growthbook.io",
+      "participants": 5,
+      "summary_quality": "good"
+    }
+  ]
+}

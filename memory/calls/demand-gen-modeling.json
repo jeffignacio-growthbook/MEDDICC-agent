@@ -1,0 +1,18 @@
+{
+  "company": "Demand Gen Modeling",
+  "slug": "demand-gen-modeling",
+  "last_etl_date": "2026-12-18T06:00:49.198157",
+  "calls": [
+    {
+      "id": "01M9Y63B3T2XHRSXFM2RDVED8X",
+      "source": "fireflies",
+      "title": "Demand Gen Modeling Working Session",
+      "date": "2026-12-17",
+      "duration_minutes": 24.809999465942383,
+      "summary": "# Demand Gen Modeling Working Session\nDate: 2026-12-17 | Duration: 24.809999465942383m\n\n## Summary\nThe discussion reviewed Pro growth, with the target under consideration moving from roughly $3 million to $5–6 million, while $10 million was viewed as unsuitable and $6 million as aggressive. Growth ownership remains unresolved; Lyndsie offered to lead it with dedicated support for demand generation, HubSpot, nurtures, and upgrades. The group planned to improve 2027 measurement by standardizing MQL definitions, touch tracking, activation, meeting outcomes, and weekly pipeline snapshots, while cleaning HubSpot fields and fiscal-year reporting. Q1 demo and pipeline goals will be grounded in historical sales, segment mix, and clearer distinctions between starting-quarter and in-quarter pipeline. Funnel quality remains difficult to assess because many meeting outcomes are missing; since August, 195 demos were cited, with 107 moving to discovery. Sales execution topics included consistent outreach tools, rep-level Apollo activity differences, and early Nooks traction, including three demos booked by Christian in one week.\n\n## Keywords\nDemand generation, Product-led growth, MQL measurement, Pipeline forecasting, HubSpot analytics, Sales outreach\n\n## Action Items\n**Lyndsie Berens**\nAdd GrowthBook Pro goal (01:08)\nShare demand generation model (04:04)\nAnalyse mid-market and enterprise demo volume (13:33)\nRecord meeting outcomes in HubSpot (18:45)\n\n**Unassigned**\nClarify growth ownership (03:47)\nOrganise metrics-alignment discussion (06:29)\nDefine pipeline snapshot reporting (07:21)\nEstablish Q1 demo and pipeline targets (10:52)\nSeparate entering-quarter pipeline (14:48)",
+      "organizer": "lyndsie@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    }
+  ]
+}

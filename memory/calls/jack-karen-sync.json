@@ -1,0 +1,18 @@
+{
+  "company": "jack/karen sync",
+  "slug": "jack-karen-sync",
+  "last_etl_date": "2026-12-18T06:00:49.199098",
+  "calls": [
+    {
+      "id": "01MA0G2C2CQRGE95F541CQ0PXQ",
+      "source": "fireflies",
+      "title": "jack/karen sync",
+      "date": "2026-12-17",
+      "duration_minutes": 29.229999542236328,
+      "summary": "# jack/karen sync\nDate: 2026-12-17 | Duration: 29.229999542236328m\n\n## Summary\nThe discussion defined critical issues as those causing user impairment, high issues as urgent and important, and medium issues as important but nonurgent, while noting that quick wins need boundaries to avoid overload. Weekly landing-page support was requested, with shared headers, footers, and structures alongside custom-coded sections for different audiences and goals, including a developer-focused agent page. Success measures should clarify audience and outcomes, while free-account conversions, app interactions, agent adoption, and demo pathways should be tracked separately. Because a homepage experiment removed the request-demo option from the tour, a prominent demo pathway should be restored. Site continuity also needs improvement through consistent icons, colors, and existing CSS guardrails while rebrand work remains pending. Finally, landing pages should link to related content, underperforming articles should be consolidated around keywords, outdated URLs redirected, and remaining guidance finalized tomorrow.\n\n## Keywords\nLanding pages, Conversion tracking, Content consolidation, SEO redirects, Brand consistency, GrowthBook\n\n## Action Items\n**Jack Virag**\nUnpublish outdated test landing page (03:58)\nDefine GrowthBook conversion tracking (10:07)\nFlag missing request-demo path (17:52)\nCorrect inconsistent icons (18:22)\nRedirect redundant content pages (27:24)\nCalculate content consolidation opportunities (28:18)\nFinalise landing-page proposals (28:44)\n\n**Karen Henke**\nProvide landing-page proposal feedback (18:43)\nReview landing-page planning document (28:29)",
+      "organizer": "jack@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    }
+  ]
+}

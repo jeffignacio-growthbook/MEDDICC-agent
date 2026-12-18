@@ -1,7 +1,7 @@
 {
   "company": "INTERNAL",
   "slug": "internal",
-  "last_etl_date": "2026-11-19T08:09:43.865557",
+  "last_etl_date": "2026-12-18T06:00:49.209402",
   "calls": [
     {
       "id": "01KH4BJW4TDHX5QDHRGKPFGF86",
@@ -77,6 +77,17 @@
       "summary": "# INTERNAL - Datasite Prep\nDate: 2026-11-18 | Duration: 0.18333333730697632m\n\n## Summary\nNo summary available",
       "organizer": "christian@growthbook.io",
       "participants": 2,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01MA2991V15V8AVQJX1D8S034F",
+      "source": "fireflies",
+      "title": "INTERNAL - Zoro Security Prep",
+      "date": "2026-12-17",
+      "duration_minutes": 18.260000228881836,
+      "summary": "# INTERNAL - Zoro Security Prep\nDate: 2026-12-17 | Duration: 18.260000228881836m\n\n## Summary\nThe team discussed the $291K Zoro opportunity, which is at final buyer validation after technical fit was proven approximately 12 weeks earlier, with a preferred signing before Christmas. Adyen, Zoro’s VP of AI, is expected to assess security posture and customer incident handling, making buyer confidence a potential path to signature. The security story should emphasize operational controls: code scanning on every change using Cursor, Claude, and Grep Tiles; weekly automated penetration testing; human-and-AI testing; dedicated security engineers; and rapid remediation of high-rated findings, with no critical findings reported in the latest test. SDK risk is reduced through open-source scanning, customer version pinning, and a 72-hour delay before adopting new dependencies. SOC 2 was described as administratively delayed but nearing completion, with an updated report expected within two weeks. A Staff Security Engineer is targeted for January to oversee security and SOC 2. The team also discussed self-hosting, vendor consolidation, migration from HashiCorp and Terraform Cloud toward AWS, and Zoro’s use of BigQuery.\n\n## Keywords\nSOC 2, Penetration testing, SDK security, Supply-chain security, Vendor consolidation, BigQuery\n\n## Action Items\n**Christian Liebenow**\nPrepare security talk track (01:42)\nPresent security posture (02:15)\n\n**Jeremy Dorn**\nHire security professional (14:41)\nComplete SOC 2 report (14:48)",
+      "organizer": "christian@growthbook.io",
+      "participants": 3,
       "summary_quality": "good"
     }
   ]

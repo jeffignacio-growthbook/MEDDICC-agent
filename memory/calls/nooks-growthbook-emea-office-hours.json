@@ -1,0 +1,18 @@
+{
+  "company": "Nooks + GrowthBook EMEA Office Hours",
+  "slug": "nooks-growthbook-emea-office-hours",
+  "last_etl_date": "2026-12-18T06:00:49.210457",
+  "calls": [
+    {
+      "id": "01MA0FKZGTTSTNDJXK9E1RQ7PK",
+      "source": "fireflies",
+      "title": "Nooks + GrowthBook EMEA Office Hours - Sequencer",
+      "date": "2026-12-17",
+      "duration_minutes": 28,
+      "summary": "# Nooks + GrowthBook EMEA Office Hours - Sequencer\nDate: 2026-12-17 | Duration: 28m\n\n## Summary\nThe team discussed migrating Apollo workflows into Nooks because Apollo sequences require call tasks, while Nooks provides the needed dialer workflow. Contacts were recommended for movement into Nooks, with Christian’s sequence available for reuse or cloning so activity can be tracked separately. Six HubSpot prospects were added through the Nooks Chrome extension, and tasks were organized by channel, including email and LinkedIn. Christian built an email agent, Claude refined its messaging prompt, and multiple agents provided short and longer email options with live editing support. Calls require dispositions and logging, while Nooks can filter call tasks by sequence. Reachability was a constraint: an Apollo list contained 150 contacts, but only 45 were callable, and mobile enrichment was blocked by a need for credits, with Lauren supporting access. Marcel and Scott began testing Nooks, while others were asked to test sequencing, LinkedIn messages, and generated emails before Christmas.\n\n## Keywords\nNooks sequencer, Apollo dialer, HubSpot integration, AI email agents, Sales Navigator enrichment, Call dispositions\n\n## Action Items\n**Jake Heier**\nCreate Apollo call tasks (02:11)\nSelect HubSpot contacts (06:56)\nBegin sequence activities (07:28)\nUpdate sequence prompt (27:43)\n\n**James Shannon**\nLog Apollo calls (13:57)\nSelect call dispositions (14:30)\nEnrich Sales Navigator leads (19:32)\nAdd matched leads to sequence (20:29)\nReview AI-generated messages (21:21)\nSend approved messages (24:19)\nSwitch dialer to Nooks tasks (25:19)\n\n**GrowthBook team**\nAdd contacts to shared sequence (15:48)\nWork through Nooks tasks (18:10)\nSend test messages (26:42)",
+      "organizer": "marcel@growthbook.io",
+      "participants": 6,
+      "summary_quality": "good"
+    }
+  ]
+}

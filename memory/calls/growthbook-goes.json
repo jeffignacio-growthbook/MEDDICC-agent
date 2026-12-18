@@ -1,7 +1,7 @@
 {
   "company": "Growthbook <> GOES",
   "slug": "growthbook-goes",
-  "last_etl_date": "2026-12-11T15:57:02.411938",
+  "last_etl_date": "2026-12-18T06:00:49.208810",
   "calls": [
     {
       "id": "01M82HQWNRK1KB234JQABEGQQ5",
@@ -23,6 +23,17 @@
       "summary": "# Growthbook <> GOES - Demo\nDate: 2026-12-10 | Duration: 15.289999961853027m\n\n## Summary\nThe session was planned as a product demonstration, with English delivery accepted and Spanish translation support discussed. Noel raised concerns about the team’s English comprehension and suggested using Spanish questions in chat, a recording, or translated presentation materials. The product walkthrough did not proceed because Josue’s attendance was considered important and additional team members were still expected; Noel had contacted Josue but had not received confirmation. Dan agreed to reschedule the demo for the following day or the following week, depending on participant availability, and committed to emailing a booking link so everyone could coordinate schedules. Noel also requested materials explaining the product’s focus and operation, and Dan agreed to send those artifacts by email before the next session.\n\n## Keywords\nProduct demo, GrowthBook, GOES, Rescheduling, Spanish translation, Product materials\n\n## Action Items\n**Noel Evelio Mena Amaya**\nCoordinate participant availability (13:54)\nArrange rescheduled product demo (13:54)\nShare confirmed meeting time (13:54)\n\n**Dan Wathne**\nProvide demo booking link (13:54)\nCoordinate selected meeting time (13:54)\nCompile product information (14:31)\nEmail product materials (14:31)",
       "organizer": "dan@growthbook.io",
       "participants": 8,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M9XG96VN8TV8KS047V8KQH7H",
+      "source": "fireflies",
+      "title": "Growthbook <> GOES - Pricing Sync",
+      "date": "2026-12-17",
+      "duration_minutes": 18.350000381469727,
+      "summary": "# Growthbook <> GOES - Pricing Sync\nDate: 2026-12-17 | Duration: 18.350000381469727m\n\n## Summary\nThe discussion favored GrowthBook’s managed SaaS model over self-hosting because it avoids seat restrictions and supports feature flags, experiments, governance, security, enterprise support, and direct connections to Josue’s warehouse ecosystem. The proposed platform fee is $50,000 annually, with experimentation priced separately. A 120-experiment plan totals $92,000 annually at $350 per experiment, while higher commitments reduce the per-experiment rate: 200 experiments by approximately $75 and 300 by approximately $125. Josue indicated that 200 experiments may be insufficient and that 300 would be the preferred higher-volume option. A 60-experiment starting commitment is also available, with overage pricing for additional use; unused capacity would not carry forward. Josue will prepare an internal proposal, confirm the partner payment route, and provide a volume decision and partner contact, hopefully by Monday. January contracting and a February launch are targeted, with 60-day payment terms acceptable and a trial available during the holiday period.\n\n## Keywords\nGrowthBook, Managed service, Experiment pricing, Feature flags, Self-hosting, Partner payment terms\n\n## Action Items\n**Josue Rodolfo Cuevas Juarez**\nReview pricing options (15:24)\nConfirm payment terms (15:24)\nConfirm partner participation (16:56)\nChoose experiment commitment (16:56)\n\n**Dan Wathne**\nAdjust pricing proposal (11:40)\nSend pricing information and meeting recap (17:30)",
+      "organizer": "dan@growthbook.io",
+      "participants": 2,
       "summary_quality": "good"
     }
   ]
