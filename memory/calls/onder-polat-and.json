@@ -1,0 +1,18 @@
+{
+  "company": "Onder Polat and",
+  "slug": "onder-polat-and",
+  "last_etl_date": "2026-12-19T05:49:46.317974",
+  "calls": [
+    {
+      "id": "01M9HAAAP6YN7Z53FSHN787H4N",
+      "source": "fireflies",
+      "title": "Onder Polat and Logan Bates + Kris Washburn",
+      "date": "2026-12-18",
+      "duration_minutes": 46.380001068115234,
+      "summary": "# Onder Polat and Logan Bates + Kris Washburn\nDate: 2026-12-18 | Duration: 46.380001068115234m\n\n## Summary\nGlean wants experimentation to become faster, more accessible, and less dependent on data and engineering teams. Its current stack uses BigQuery, DBT, and Python, but maintaining metric definitions, logging, data models, governance, and standardized results remains difficult as the product evolves. Product managers and engineering managers often need support from John Pentakalos, while experiment reviews and launch-to-results cycles can take several days. GrowthBook presented BigQuery connectivity, reusable metrics, dashboards, feature flags, AI-assisted workflows, APIs, self-hosting, and modular adoption. Glean was particularly interested in metric authoring but wants to preserve DBT as the trusted source of truth, along with peer review, CI checks, lineage, monitoring, backfills, debugging, and audit controls. Self-hosting could keep the platform within Glean’s environment. Glean will complete January planning, compare internal priorities with GrowthBook’s capabilities, and potentially reconnect in mid-February; no POC or adoption commitment was made.\n\n## Keywords\nA/B testing, metric authoring, DBT governance, feature flagging, warehouse-native analytics, AI experimentation\n\n## Action Items\n**John Pentakalos**\nLead Glean’s planning process (43:05)\n\n**Kris Washburn**\nReconnect with Glean (44:13)\n\n**Glean team**\nFinalise Glean’s A/B testing platform plans (44:20)",
+      "organizer": "logan.bates@growthbook.io",
+      "participants": 7,
+      "summary_quality": "good"
+    }
+  ]
+}

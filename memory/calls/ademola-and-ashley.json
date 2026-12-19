@@ -1,0 +1,18 @@
+{
+  "company": "Ademola and Ashley",
+  "slug": "ademola-and-ashley",
+  "last_etl_date": "2026-12-19T05:49:46.317130",
+  "calls": [
+    {
+      "id": "01MA17S0JNQNCZSVVPKYA5S45D",
+      "source": "fireflies",
+      "title": "Ademola and Ashley Stirrup",
+      "date": "2026-12-18",
+      "duration_minutes": 10.40999984741211,
+      "summary": "# Ademola and Ashley Stirrup\nDate: 2026-12-18 | Duration: 10.40999984741211m\n\n## Summary\nThe call focused on clarifying whether the discussion should address Ashley Stirrup’s website perspective or Reddit. Ademola asked to understand Ashley Stirrup’s website from Ashley Stirrup’s perspective, while Ashley Stirrup believed the meeting was expected to focus on Reddit. Poor audio prevented effective communication: Ashley Stirrup had difficulty hearing Ademola, repeated clarification attempts did not resolve the issue, and Ademola attributed the problem to Wi-Fi. Ashley Stirrup suggested using the chat, but verbal communication remained unclear. Because the connectivity problem blocked substantive discussion, Ashley Stirrup concluded that continuing the call was not viable. Ashley Stirrup asked Ademola to follow up by email so a new plan could be developed. Ademola acknowledged the proposed next step, and the call ended without agreement on the website or Reddit discussion.\n\n## Keywords\nWebsite, Reddit, Audio quality, Wi-Fi, Email follow-up, Rescheduling\n\n## Action Items\n**Ademola**\n- Email Ashley Stirrup (02:55)\n- Propose new time (02:55)\n- Confirm discussion focus (02:55)",
+      "organizer": "ashley@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    }
+  ]
+}

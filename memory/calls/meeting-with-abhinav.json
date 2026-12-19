@@ -1,0 +1,18 @@
+{
+  "company": "Meeting with Abhinav",
+  "slug": "meeting-with-abhinav",
+  "last_etl_date": "2026-12-19T05:49:46.318340",
+  "calls": [
+    {
+      "id": "01MA0336KKD4GPT6ZYYXWQ8C0T",
+      "source": "fireflies",
+      "title": "Meeting with Abhinav Mehla",
+      "date": "2026-12-18",
+      "duration_minutes": 30,
+      "summary": "# Meeting with Abhinav Mehla\nDate: 2026-12-18 | Duration: 30m\n\n## Summary\nGrowth Book described its open-source experimentation platform, which now includes feature flags and product analytics, with 5,000 production deployments and customers such as Anthropic, Dropbox, Discord, and Sony. Its warehouse-native architecture supports customer databases including ClickHouse, and 50% of new signups use ClickHouse’s managed warehouse. The companies discussed a broader product story combining safe feature rollout, Langfuse traces, AI observability, experimentation, performance monitoring, and business-impact measurement. Growth Book can recommend ClickHouse for large-scale workloads, while ClickHouse’s enterprise, FSI, and international expansion create potential go-to-market opportunities. Both sides favored starting with co-selling, shared customer proof points, blogs, tutorials, and ecosystem playbooks before pursuing larger integrations. Next steps include identifying shared ClickHouse customers and active opportunities, completing partner paperwork, and coordinating sales and marketing teams.\n\n## Keywords\nClickHouse, GrowthBook, Product experimentation, Feature flags, Langfuse, AI observability\n\n## Action Items\n**Nikhil Kothari**\nIdentify GrowthBook customers (17:08)\n\n**Abhinav Mehla**\nCheck ClickHouse sales opportunities (17:41)\nCreate partnership Slack channel (19:19)\nSend partner paperwork (19:36)\n\n**Ryan McGurk**\nShare GrowthBook sales opportunities (18:36)\nReturn completed partner paperwork (19:49)",
+      "organizer": "ryan.mcgurk@growthbook.io",
+      "participants": 5,
+      "summary_quality": "good"
+    }
+  ]
+}

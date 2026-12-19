@@ -1,0 +1,18 @@
+{
+  "company": "Demand Gen Planning",
+  "slug": "demand-gen-planning",
+  "last_etl_date": "2026-12-19T05:49:46.318404",
+  "calls": [
+    {
+      "id": "01M9EKPNXG5Z3ZJMH6VMB0HCN2",
+      "source": "fireflies",
+      "title": "Demand Gen Planning for 2027",
+      "date": "2026-12-18",
+      "duration_minutes": 76,
+      "summary": "# Demand Gen Planning for 2027\nDate: 2026-12-18 | Duration: 76m\n\n## Summary\nThe discussion reviewed FY27 performance and planned marketing priorities for FY28 growth. The business aims to double by FY28, requiring demand generation ahead of 19 planned sales hires and stronger RevOps infrastructure. Marketing contributed approximately 70% of new-business pipeline, 82% of meetings set, and 76% of ARR in FY27. Executive dinners performed best, returning 3.7x overall and approximately 11x individually, while trade-show follow-up, webinar conversion, SMB routing, mid-market demand, and MQL tracking need improvement. Paid media will move in-house, with narrower persona- and pain-point-based campaigns across LinkedIn, Google, Reddit, and selected sponsorships, supported by improved creative and HubSpot-based measurement. Webinars will run every six to eight weeks, organized by funnel stage, with stronger sales participation and repurposed content. The team also discussed owned events, partner programs, PLG infrastructure, Pro conversion, usage milestones, pricing, research-led campaigns, customer-specific marketing, personalized landing pages, and H1 prioritization based on impact, effort, and capacity.\n\n## Keywords\nDemand generation, Product-led growth, Paid advertising, Webinar strategy, Event marketing, Marketing operations\n\n## Action Items\n**Ashley Stirrup**\nMeet with revenue-operations candidate (13:41)\nSend Reddit discussion recordings (22:21)\nCommission original research provider (47:33)\nIntroduce team to Vercel contact (50:57)\n\n**Jacqueline Thomson**\nReview Google Tag Manager tags (23:51)\nDevelop advertising strategy (33:26)\nDevelop webinar strategy (33:26)\n\n**Chris Newton**\nIdentify partner webinar opportunities (33:34)\n\n**Lyndsie Berens**\nUpdate event page (35:20)\nFollow up with Vercel contact (50:40)\nConsolidate Mural brainstorming ideas (01:03:15)\nPrioritise demand generation initiatives (01:03:45)\nBuild first-half demand generation strategy (01:03:45)\nShare planning document (01:04:52)",
+      "organizer": "lyndsie@growthbook.io",
+      "participants": 5,
+      "summary_quality": "good"
+    }
+  ]
+}

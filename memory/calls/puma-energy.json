@@ -1,0 +1,18 @@
+{
+  "company": "Puma Energy &",
+  "slug": "puma-energy",
+  "last_etl_date": "2026-12-19T05:49:46.318525",
+  "calls": [
+    {
+      "id": "01MA26GB4Z3MF1AFS94MHAF6CS",
+      "source": "fireflies",
+      "title": "Puma Energy & GrowthBook Proposal",
+      "date": "2026-12-18",
+      "duration_minutes": 10.40999984741211,
+      "summary": "# Puma Energy & GrowthBook Proposal\nDate: 2026-12-18 | Duration: 10.40999984741211m\n\n## Summary\nJames Shannon presented an enterprise package including 10 seats, unlimited feature flags and experiments, DataBricks connectivity, a global Fastly CDN, approvals, audit logs, SSO, CSIM, a 99.9% uptime SLA, and one-hour outage response. Pricing was set at a $70,000 annual base license plus $1,000 per seat, totaling $80,000 per year for 10 seats, or approximately $6,600 per month. Seat-based pricing covers up to 1.5 million active users, while an optional event forwarder costs $30 per 1 million events. The architecture supports offline operation and DataBricks-centered experiment data without requiring a third-party cloud. Onboarding includes engineering, product, and growth participation, two or three training sessions, direct Slack support, and implementation by Benjamin Cordoba’s engineering team. Benjamin considered the proposal potentially viable, requested an email for senior management, and will assess event-forwarder usage and implementation. Availability resumes in the first week of January, with a follow-up planned for Tuesday the 6th.\n\n## Keywords\nDatabricks, Feature flags, Experimentation, Global CDN, Enterprise pricing, Event forwarder\n\n## Action Items\n**Benjamin Cordoba**\nShare GrowthBook proposal (05:59)\nProvide next steps (05:59)\n\n**James Shannon**\nSchedule follow-up discussion (06:36)\nSend Benjamin GrowthBook enterprise proposal (07:03)",
+      "organizer": "james.shannon@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    }
+  ]
+}

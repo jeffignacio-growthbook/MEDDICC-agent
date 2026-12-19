@@ -1,0 +1,18 @@
+{
+  "company": "James <> Brent",
+  "slug": "james-brent",
+  "last_etl_date": "2026-12-19T05:49:46.318271",
+  "calls": [
+    {
+      "id": "01MA2NHX0BTWH5MYYH1KD0T0NJ",
+      "source": "fireflies",
+      "title": "James <> Brent catch-up",
+      "date": "2026-12-18",
+      "duration_minutes": 41.65999984741211,
+      "summary": "# James <> Brent catch-up\nDate: 2026-12-18 | Duration: 41.65999984741211m\n\n## Summary\nThe team approved one additional EMEA seller and favored Nordic coverage across Sweden, Norway, Denmark, and Finland, with an expected quota of approximately $1 million after ramp. Germany remains the strongest new-logo market, while the UK has high opportunity volume but lower conversion; France is preferred over Spain. CRM cleanup on April 6 affected historical velocity views, and approximately $400,000 of EMEA business was closed by US representatives, highlighting the need for stronger regional ownership. Analysis showed the best efficiency among companies with more than 5 million monthly visitors and EMEA companies with 500 to 1,000 employees, while smaller accounts dilute selling efficiency. The team proposed coordinated calling, LinkedIn, and email outreach, including targeting companies with multiple open-source implementations. GrowthBook supports the Nordic hiring case, but MCP access and shared-chat visibility require resolution. The company expects to finish the year around $17–18 million and is targeting approximately the mid-$30 millions next year.\n\n## Keywords\nEMEA headcount, Nordic territory planning, GrowthBook analytics, Massive MCP, Website-traffic segmentation, Outbound sales strategy\n\n## Action Items\n**James Shannon**\nValidate EMEA headcount request (01:25)\nUse GrowthBook insights (32:13)\nRequest Massive access (33:18)\nSend Ryan supporting rationale (34:04)\n\n**Brent Holloway**\nMaintain James's reporting access (12:19)\nInvestigate chat visibility issue (34:23)",
+      "organizer": "james.shannon@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    }
+  ]
+}

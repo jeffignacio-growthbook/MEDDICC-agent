@@ -1,0 +1,18 @@
+{
+  "company": "Bruno Vilan and",
+  "slug": "bruno-vilan-and",
+  "last_etl_date": "2026-12-19T05:49:46.323068",
+  "calls": [
+    {
+      "id": "01M9ZAFXNZF92TBV6HSGEXSVQT",
+      "source": "fireflies",
+      "title": "Bruno Vilan and James Shannon",
+      "date": "2026-12-18",
+      "duration_minutes": 32.709999084472656,
+      "summary": "# Bruno Vilan and James Shannon\nDate: 2026-12-18 | Duration: 32.709999084472656m\n\n## Summary\nBruno and James discussed an experimentation program targeting 60 experiments annually, or about five per month, with quality prioritized over volume. Around 75–80% of tests run on the complex, Angular-based booking engine, while others cover the flight app, core site, and landing pages. Front-end implementation and product backlogs can delay successful tests for months, so rollouts are used temporarily, although multiple rollouts may create bugs. They explored MCP and Claude for generating experiment ideas and code, with product and development teams reviewing implementations. GrowthBook’s suitability remains exploratory because the booking experience contains multiple engines, funnels, and exclusions that require validation. Bruno’s organization currently uses Wingify/VWO, and its agreement was recently renewed. They also discussed warehouse-native experimentation, Breeze Airways’ current testing volume, a January 25 webinar, connecting Bruno with Merit, an email deliverability issue, and a follow-up meeting next month.\n\n## Keywords\nExperimentation, CRO, Airline booking engine, GrowthBook, MCP, Warehouse-native analytics\n\n## Action Items\n**Bruno Vilan**\nListen to Breeze Airways webinar (11:49)\nBegin using MCP server (22:35)\nContinue discussion in follow-up meeting (31:33)\n\n**James Shannon**\nSend Bruno webinar link (12:34)\nVerify Breeze Airways experiment volume (18:45)\nInvestigate email delivery issue (32:02)",
+      "organizer": "james.shannon@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    }
+  ]
+}

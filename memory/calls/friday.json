@@ -1,7 +1,7 @@
 {
   "company": "Friday",
   "slug": "friday",
-  "last_etl_date": "2026-12-16T11:59:20.562892",
+  "last_etl_date": "2026-12-19T05:49:46.317638",
   "calls": [
     {
       "id": "01M509E060V0SHK6BQ3MPXPFXE",
@@ -98,6 +98,17 @@
       "date": "2026-12-15",
       "duration_minutes": 21.5,
       "summary": "# Jake <> Brent weekly 1:1 (Friday)\nDate: 2026-12-15 | Duration: 21.5m\n\n## Summary\nCard closed at a $15K platform fee for five users after an initial $20K proposal for 20 users, while Vast closed at $60K for two instances after the initial $50K fee was reduced to $30K per instance; both deals included future seat-expansion opportunities. Jake handed the accounts to account managers at Ryan’s request, with Vast also requiring Singapore-related legal and export considerations. Ryan confirmed that Jake receives a 6% bonus on top of OTE because he completed both sales cycles, with the experience supporting a future AE path. Since the deals left no active pipeline, Jake will focus on outbound prospecting. Targeting will combine Rio and Hex data, beginning with accounts above 10 seats and prioritizing companies with 100–250 employees, plus smaller companies with especially high website traffic, particularly in technology, fintech, and e-commerce. Jake exported a HubSpot account CSV, Brent demonstrated enrichment through Airscale or Clay, and Brent committed to return an Excel file today. Territory ownership between Jake and Ella remained undecided, with Ella expected to start at the beginning of January.\n\n## Keywords\nPipeline rebuilding, Outbound prospecting, Deal negotiation, Commission structure, Account enrichment, Website traffic\n\n## Action Items\n**Brent Holloway**\nEnrich prospect list (10:31)\nReturn enriched prospect data (20:39)\n\n**Jake Stangl**\nExport prospect list (10:46)\nBuild prioritized target-account list (20:39)",
+      "organizer": "jake.stangl@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M9KCNP0JY37R7Q4BZ1F4SRMA",
+      "source": "fireflies",
+      "title": "Jake <> Brent weekly 1:1 (Friday)",
+      "date": "2026-12-18",
+      "duration_minutes": 30.780000686645508,
+      "summary": "# Jake <> Brent weekly 1:1 (Friday)\nDate: 2026-12-18 | Duration: 30.780000686645508m\n\n## Summary\nThe team reviewed a strong January pipeline despite a seasonal slowdown, with several prospect meetings already scheduled. They planned to A/B test Ronnie’s book as a no-strings-attached thought-leadership offer across cold prospects and leads, using Apollo and Dripify, while Jake reports results in Slack. Closed-lost re-engagement remains active across 57 HubSpot opportunities. The team also focused on validating Enterprise value, especially the business impact of Card’s holdout testing, through follow-ups with Jesse and Card contacts, including written responses where needed. Four Dripify sequences are active, and a 160-contact campaign is expected to finish around Wednesday or Thursday of the following week. Mastiff analysis showed strong performance from larger accounts, including companies with more than 5 million website visits, which represented 50% of dollars. The California AI campaign will be relaunched separately, potentially expanded nationwide, while paused sequences will restart after the current priority campaign finishes.\n\n## Keywords\nBook outreach, A/B testing, Dripify, HubSpot integration, Closed-lost re-engagement, Sales segmentation\n\n## Action Items\n**Jake Stangl**\nRun A/B test (04:49)\nTest call-gated book offer (05:33)\nAsk customer champions about Enterprise value (06:46)\nInvestigate holdout business impact (07:20)\nSend value-quantification questions (08:08)\nComplete high-priority Dripify campaign (09:50)\nCreate fresh Dripify campaign (12:47)\nPost outreach-testing update (28:53)\n\n**Brent Holloway**\nFix Mastiff privacy bug (17:06)\nShare outreach approach with Jake (29:17)\nRemove Christmas Day calendar item (30:16)",
       "organizer": "jake.stangl@growthbook.io",
       "participants": 2,
       "summary_quality": "good"

@@ -1,7 +1,7 @@
 {
-  "company": "Storio × GrowthBook",
+  "company": "Storio & GrowthBook",
   "slug": "storio-growthbook",
-  "last_etl_date": "2026-11-13T07:28:57.908631",
+  "last_etl_date": "2026-12-19T05:49:46.318620",
   "calls": [
     {
       "id": "01M6ZR5TQ0TZ97999E3FQZYZC1",
@@ -23,6 +23,17 @@
       "summary": "# Storio × GrowthBook – Integration design review\nDate: 2026-11-12 | Duration: 57.2400016784668m\n\n## Summary\nThe Express Pay pilot was approved for mobile checkout with 50/50 allocation and an AA test before AB testing. For AA option A, GrowthBook selects the variant, checkout writes the cookie, and Adobe tracking remains unchanged to preserve a trusted comparison baseline. Adobe data will feed GrowthBook through Snowflake hits, orders, and Adobe visitor identifiers, while anonymous, device, and account identifiers are supported. Historical experiments can be imported using experiment and variation IDs. The Snowflake connection succeeded with read-only access, although real datasets and assets are still needed. Warehouse fact tables will drive configurable metrics using user IDs, timestamps, and event names, including revenue per visitor, regular conversion, physical conversion, and AB funnel analysis. AB exposure events are planned through Tealium into Snowflake, with multiple identifiers captured and existing analytics retained. Consent remains a constraint in France and Germany, so the pilot will follow the existing consent pattern, potentially reducing analyzable users. Next steps are to prepare sample data, configure the AA test, review datasets, and use sticky bucketing for stable assignments.\n\n## Keywords\nGrowthBook, Snowflake, Express Pay, Experimentation, Sticky bucketing, Consent management\n\n## Action Items\n**Luuk Scholten**\n- Create updated diagram (04:42)\n\n**Rémy Marin**\n- Provide query guidance (37:48)\n\n**Christopher Taylor-Davies**\n- Confirm consent approach (41:30)\n\n**Shaaz Adiraja**\n- Consolidate integration requirements (52:47)\n- Schedule configuration meeting (52:47)",
       "organizer": "remy@growthbook.io",
       "participants": 4,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M9JA617WTX9RJ8XN8PB0CJQF",
+      "source": "fireflies",
+      "title": "Storio & GrowthBook",
+      "date": "2026-12-18",
+      "duration_minutes": 83.55999755859375,
+      "summary": "# Storio & GrowthBook\nDate: 2026-12-18 | Duration: 83.55999755859375m\n\n## Summary\nStorio and GrowthBook discussed using GrowthBook as a full-stack experimentation layer for pricing, promotions, offers, discounts, and customer-facing product experiences. List-price testing is the priority for 2027, with longer-term goals of parallel experimentation, greater scale, and agent-assisted testing. The proposed architecture uses server-side SDK decisioning connected to Storio’s pricing service or catalogue, while Snowflake remains the analytical source of truth; existing checkout integration may reduce implementation effort. A practical first test would apply percentage adjustments to existing list prices and avoid product-model or catalogue redesign. Key operating issues include coordinating search, CRM, and on-site promotions; maintaining consistent treatment across authenticated and anonymous journeys; handling price continuity during extended product creation; and reviewing consent and GDPR constraints. Experiments could use controlled rollouts, revenue, conversion, order value, discount cost, margin, refunds, and checkout-error guardrails, alongside global holdouts or bandits. Storio will consolidate feedback, define open dependencies, and plan a marketing and commercial requirements session.\n\n## Keywords\nPricing experimentation, Promotion optimisation, List-price testing, A/B testing, Snowflake analytics, Feature flagging\n\n## Action Items\n**Adam Bailin**\nGather requirements for first marketing and commercial experiment (01:19:20)\nIdentify customer-platform changes (01:19:20)\nGather follow-up questions (01:22:32)\nCoordinate next steps with GrowthBook (01:22:32)\n\n**Kai Schindler**\nRegroup with Storio team (01:20:21)\nCollect feedback and open questions (01:20:21)\nDocument implementation concerns (01:20:21)",
+      "organizer": "james.shannon@growthbook.io",
+      "participants": 19,
       "summary_quality": "good"
     }
   ]

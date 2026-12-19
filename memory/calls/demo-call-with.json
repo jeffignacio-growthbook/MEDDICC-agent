@@ -1,7 +1,7 @@
 {
   "company": "Demo Call with",
   "slug": "demo-call-with",
-  "last_etl_date": "2026-12-18T06:00:49.203573",
+  "last_etl_date": "2026-12-19T05:49:46.320438",
   "calls": [
     {
       "id": "01KVQXF41EXDVS8JGZYMQR0H74",
@@ -1489,6 +1489,28 @@
       "summary": "# Demo Call with Izah Bloemhof from Wovar\nDate: 2026-12-17 | Duration: 45.11000061035156m\n\n## Summary\nVovar is transitioning experimentation and development in-house as its Convert agency relationship ends by January. The company needs one platform supporting current client-side and future server-side testing, with low flicker, limited site-speed impact, minimal development effort, and straightforward expansion across country domains, starting with the Netherlands. GrowthBook was presented as a warehouse-native platform with customer-owned data, SDK-based data selection, feature flags, percentage rollouts, guardrail-triggered rollback, multiple variations, bandits, contextual bandits, holdouts, product analytics, a visual editor, and AI-assisted learnings. Pro includes client- and server-side functionality, unlimited experiments as stated, three projects, and starts at $40 monthly per seat without traffic-based platform charges. Enterprise starts around $20,000 yearly and includes ten seats, SSO, SAML, implementation, training, and Slack access. CDN bandwidth and request costs are separate. Cloud hosting is preferred but requires developer alignment. A technical proof of concept, documentation, case studies, and a follow-up review are planned to support February in-house testing.\n\n## Keywords\nGrowthBook, A/B testing, Feature flagging, Server-side experimentation, E-commerce analytics, CDN pricing\n\n## Action Items\n**Marcel Geldner**\nSend GrowthBook case studies (24:27)\nSend GrowthBook documentation (25:45)\nInvestigate page-speed impact (40:05)\nEstimate CDN cost (43:27)\n\n**Izah Bloemhof**\nDecide experimentation platform (25:24)\nAlign cloud-hosting requirements (27:22)\nReview GrowthBook materials (43:48)",
       "organizer": "marcel@growthbook.io",
       "participants": 3,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01MA4Q4J932A0AY4FH7NE8MBW1",
+      "source": "fireflies",
+      "title": "Demo Call with Avi Zacherman from OTG Management",
+      "date": "2026-12-18",
+      "duration_minutes": 34,
+      "summary": "# Demo Call with Avi Zacherman from OTG Management\nDate: 2026-12-18 | Duration: 34m\n\n## Summary\nThe discussion evaluated GrowthBook as a way to address the absence of an experimentation program across airport-concessions ordering channels. The immediate opportunity was kiosk beverage uplift: orders average 0.81 drinks, and each additional 0.01 drinks reportedly represents approximately $400,000 in margin. Rapid, designer-supported testing was preferred before committing engineering resources, given developer capacity constraints. GrowthBook was described as compatible with Next.js, AWS, EKS, server-side evaluation, Redshift, and Datadog, while GA4 connectivity would require BigQuery export and data readiness validation. The likely starting point was cloud deployment, with self-hosting available later. Enterprise pricing was quoted at $50,000 annually plus $100 per user monthly, with approximately eight to ten seats expected. Internal review, pricing clarification, data validation, and a deeper technical session remained pending, with no purchase or pilot commitment made.\n\n## Keywords\nExperimentation, Kiosk optimisation, Next.js, Redshift, MCP integrations, Datadog observability\n\n## Action Items\n**Scott Keller**\n- Send follow-up resources (14:11)\n- Provide enterprise pricing details (28:56)\n- Send cloud deployment pricing (30:24)\n\n**Avi Zacherman**\n- Verify kiosk data flow (20:26)\n- Review GrowthBook proposal (32:28)",
+      "organizer": "scott.keller@growthbook.io",
+      "participants": 4,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01MA1P422Q4MYRWNT7CWT36B5X",
+      "source": "fireflies",
+      "title": "Demo Call with Sanda Loncar from KURIER Medienhaus",
+      "date": "2026-12-18",
+      "duration_minutes": 24.739999771118164,
+      "summary": "# Demo Call with Sanda Loncar from KURIER Medienhaus\nDate: 2026-12-18 | Duration: 24.739999771118164m\n\n## Summary\nThe discussion focused on establishing an experimentation culture, since paywall testing is currently limited and Piano is used as the paywall tool. Initial priorities are product feature and template testing, followed by conversion efforts centered on digital subscription purchases and registration. Activation and retention were discussed as later priorities, with offer usage affecting activation and retention following growth. GrowthBook offers guided experimentation, product manager training, experiment setup support, cohort-based access, internal training, governance features such as single sign-on and approval workflows, and a visual editor for testing website fonts and colors. BigQuery and Google Analytics are already in place, with warehouse-native analysis proposed so the customer retains its data and receives results back. Personal data would be excluded, and SDK details are required. The platform supports website and mobile experiments, although the visual editor is website-only. Approximately ten initial users were estimated, with Pro and Enterprise pricing, enterprise support, BigQuery optimization, and no traffic or impression charges. A brief quote was requested by Monday or Tuesday, with a decision targeted for January or February and experiments planned by quarter-end. January customer discussions, program materials, package differences, and setup details were also planned.\n\n## Keywords\nExperimentation platform, Digital subscriptions, Conversion optimisation, Activation and retention, BigQuery analytics, Feature flags\n\n## Action Items\n**Marcel Geldner**\nShare GrowthBook documentation (07:16)\nCompare Pro and Enterprise plans (19:02)\nSend Pro plan quote (19:55)\nSend Enterprise plan quote (19:55)\nAdjust experimentation-culture programme (21:00)\n\n**Sanda Loncar**\nConnect with Gunnar and Funke team (17:45)\nInclude pricing information in project list (19:55)\nContinue evaluation with Marcel (20:12)",
+      "organizer": "marcel@growthbook.io",
+      "participants": 2,
       "summary_quality": "good"
     }
   ]
