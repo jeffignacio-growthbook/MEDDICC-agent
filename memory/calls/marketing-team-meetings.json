@@ -1,7 +1,7 @@
 {
   "company": "Marketing Team Meetings",
   "slug": "marketing-team-meetings",
-  "last_etl_date": "2026-12-15T19:55:50.440020",
+  "last_etl_date": "2026-12-22T07:10:19.928643",
   "calls": [
     {
       "id": "01KGAQX200F3FCHJMSYE898TZD",
@@ -500,6 +500,17 @@
       "date": "2026-12-14",
       "duration_minutes": 61.08000183105469,
       "summary": "# Marketing Team Meetings\nDate: 2026-12-14 | Duration: 61.08000183105469m\n\n## Summary\nThe team proposed shifting reporting and prioritization toward async pre-reads, with meetings focused on blockers, decisions, help requests, and major bets. Content planning centered on a flexible Notion calendar, visibility into major human-focused assets, priority scoring from 1 to 3, and a Tier 1–3 distribution playbook; approximately 20 recent blogs will be reassessed for renewed promotion. Demand generation needs stronger funnel modeling because traffic growth has not produced proportional gains in signups or demo requests, while MQL data and product-led activation assumptions remain uncertain. Experiment velocity emerged as the leading campaign theme, supported by webinars, anchor assets, videos, ads, and customer stories. Product marketing will emphasize customer marketing, the 5.3 and tag launches, Customer Advisory Board development, and adoption of AI and product analytics. The team also discussed Anthropic case-study and podcast opportunities, security content, holiday coverage, operational redundancy, social ownership, and structured January planning.\n\n## Keywords\nContent operations, Demand generation, Experiment velocity, Product analytics, MCP adoption, Customer marketing\n\n## Action Items\n**Ashley Stirrup**\nAdd top-priority-only pre-read process (02:04)\nSchedule structured planning sessions (01:00:19)\nFollow up with Carrie about Anthropic video case study (44:20)\nFollow up with Carrie about Anthropic podcast guest (51:59)\n\n**Emmy Sharp**\nCreate readable content database (10:44)\n\n**Jack Virag**\nBuild Command Center source (13:22)\nClose communication loop on content visibility (13:22)\n\n**Lyndsie Berens**\nIdentify gaps in content coverage (13:47)\nReview recent blog content for campaign planning (43:42)\n\n**Scott Bailey**\nStandardise sales-call recording on Fireflies (23:23)\nReview outdated sales decks and materials (25:24)\nHelp Lyndsie access Apollo call data (26:37)\nPlan customer marketing work (40:13)\nDefine product adoption initiatives (40:49)\nDevelop product analytics messaging and education plan (41:57)\nReview Anthropic performance-improvement article (49:02)\nFollow up on Anthropic tracker data sources (49:42)\nObtain deployment access for demo environment (58:35)\nEstablish operational redundancy for demo environment (59:25)\n\n**Jacqueline Thomson**\nReview recent blog content for social and campaign relevance (43:42)",
+      "organizer": "ashley@growthbook.io",
+      "participants": 9,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M9VY95TGCFTVEMGBTGY5JTKN",
+      "source": "fireflies",
+      "title": "Marketing Team Meetings",
+      "date": "2026-12-21",
+      "duration_minutes": 60.15999984741211,
+      "summary": "# Marketing Team Meetings\nDate: 2026-12-21 | Duration: 60.15999984741211m\n\n## Summary\nThe discussion focused on defining next-quarter strategic priorities and separating major cross-functional initiatives from secondary projects. Self-serve growth and product analytics emerged as the leading priorities, while Local Flags remained lower in the ranking. Self-serve work will distinguish free-user engagement from later Free-to-Pro conversion and may include onboarding, retention, product signals, pricing, and a potential sales or customer-success hire. Enterprise growth was reframed around MQLs and MQAs, requiring coordination across demand generation, product marketing, website messaging, sales follow-up, account-based marketing, and expansion within accounts such as Sony and Dropbox. Partner growth involving Snowflake, AWS, ClickHouse, co-selling, and co-marketing was considered strategic, while events were seen as cross-functional support for demand generation, customers, partners, and brand visibility. Brand concepts included Step By Step, Field Notes, and Blueprint, with Step By Step receiving the strongest immediate response. Open issues include product analytics adoption, HubSpot and routing infrastructure, pricing timing, enterprise content alignment, and broader brand feedback.\n\n## Keywords\nProduct analytics, Self-serve growth, Enterprise pipeline, Demand generation, Partner ecosystem, Brand strategy\n\n## Action Items\n**Unassigned**\nDefine local-flags measurement (03:21)\nCreate local-flags comparison content (03:58)\nDevelop demand-focused content (12:24)\nClarify customer journey (28:17)\nPrioritise strategic-project list (29:29)\n\n**Ashley Stirrup**\nContinue onboarding meetings (15:43)\nClarify product analytics positioning (31:25)\nIncrease internal product analytics use (34:49)\n\n**Chris Newton**\nComplete Snowflake programme approvals (20:01)\n\n**Lyndsie Berens**\nGather brand-direction feedback (59:08)\nOrganise branding discussion (59:08)",
       "organizer": "ashley@growthbook.io",
       "participants": 9,
       "summary_quality": "good"

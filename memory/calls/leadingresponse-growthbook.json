@@ -1,0 +1,18 @@
+{
+  "company": "LeadingResponse + GrowthBook",
+  "slug": "leadingresponse-growthbook",
+  "last_etl_date": "2026-12-22T07:10:19.927404",
+  "calls": [
+    {
+      "id": "01MA8EFYFNBRB2PP1MM6KV9YMJ",
+      "source": "fireflies",
+      "title": "LeadingResponse + GrowthBook",
+      "date": "2026-12-21",
+      "duration_minutes": 32.34000015258789,
+      "summary": "# LeadingResponse + GrowthBook\nDate: 2026-12-21 | Duration: 32.34000015258789m\n\n## Summary\nThe team is evaluating alternatives to Convertize to improve signup testing across redesigned consumer-facing sites and landing pages. Convertize has struggled with Google Ads traffic splitting, URL-based configuration errors, weak split-test performance, and limited support. GrowthBook presented visual-editor experiments, redirect testing, feature flags, product analytics, targeting through user attributes and ad identifiers, and support for multiple websites within projects. The Pro plan was described as costing $40 per full user monthly, while Enterprise can support as few as five seats, although its list price may be materially higher than Convertize. The team does not need a free product and is assessing the value of stronger support. Technical integration requires an SDK or script tag for web experiments, while feature flags require code integration. IT has the technical capability, but deployment effort and available bandwidth are the primary risks. Next steps include reviewing documentation, sharing use cases and visual examples, and testing a trial account around the first of the year.\n\n## Keywords\nGrowthBook, Experimentation, Feature flags, Visual editor, Google Ads targeting, A/B testing\n\n## Action Items\n**Eric Moseley**\nPrepare experiment flows (29:33)\n\n**Christian Liebenow**\nSend GrowthBook documentation (31:05)\n\n**Michelle Rainbow**\nProvide next steps (32:06)",
+      "organizer": "christian@growthbook.io",
+      "participants": 5,
+      "summary_quality": "good"
+    }
+  ]
+}

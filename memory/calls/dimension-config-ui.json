@@ -1,0 +1,18 @@
+{
+  "company": "Dimension Config UI",
+  "slug": "dimension-config-ui",
+  "last_etl_date": "2026-12-22T07:10:19.931230",
+  "calls": [
+    {
+      "id": "01MA7ZNG8BBQSB4V985G63G02H",
+      "source": "fireflies",
+      "title": "Dimension Config UI Review",
+      "date": "2026-12-21",
+      "duration_minutes": 26.770000457763672,
+      "summary": "# Dimension Config UI Review\nDate: 2026-12-21 | Duration: 26.770000457763672m\n\n## Summary\nThe discussion refined the list page and dimension-management experience. List descriptions were reduced to one line, assignment-query links were removed, and one table was retained provisionally, while an SQL detail page stub was planned. SQL detail data remains limited, editing experiences are inconsistent, and future settings may unify them; SQL detail editing also needs the right context. Precompute remains a kebab action rather than a promoted secondary button because cross-EAQ states are complex, with a project-level solution preferred. Values can be edited from both surfaces, although cross-dimension values need further exploration, an existing modal may be extended, and top-value selection was deferred. SQL dimension creation remains deferred, SQL dimensions appear in the unavailable list, long lists require truncation, and a list-view alternative remains low priority. Sources include the noted discussion points at 00:02, 03:29, 04:22, 12:51, 19:16, 19:24, and 25:04–25:38.\n\n## Keywords\nDimension configuration, SQL dimensions, Exposure dimensions, Pre-computation, Post-stratification, Cross-dimension values\n\n## Action Items\n**Michael Samper**\n- Create SQL-dimension detail page (15:20)\n\n**Gabe Melean**\n- Explore cross-dimension value updates (25:22)",
+      "organizer": "gabe@growthbook.io",
+      "participants": 3,
+      "summary_quality": "good"
+    }
+  ]
+}

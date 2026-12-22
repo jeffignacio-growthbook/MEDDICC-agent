@@ -1,7 +1,7 @@
 {
   "company": "Karen Henke and",
   "slug": "karen-henke-and",
-  "last_etl_date": "2026-10-31T06:27:44.697444",
+  "last_etl_date": "2026-12-22T07:10:19.925988",
   "calls": [
     {
       "id": "01KFVY3WGYK2N8TMKCFYPKWWN9",
@@ -138,6 +138,17 @@
       "date": "2026-10-30",
       "duration_minutes": 46.58000183105469,
       "summary": "# Karen Henke and Ashley Stirrup\nDate: 2026-10-30 | Duration: 46.58000183105469m\n\n## Summary\nThe discussion repositioned the GrowthBook Visual Editor page for existing GrowthBook users, especially marketers seeking self-service, no-code A/B testing. Messaging should focus on creating variants for headlines, CTAs, images, and layouts, then launching experiments, reviewing results, identifying winners, and selecting winning variants. Proposed conversion changes include a “Watch how” video CTA and a possible 30-day Pro trial, pending Ashley’s confirmation with Jeremy and Graham. FAQs should clarify Visual Editor pricing, the $40-per-seat Pro package, GrowthBook seat requirements, and testing website changes. Karen will prepare revised copy, FAQs, designs, and a SourceForge recommendation spreadsheet, coordinating with Chris and Ashley. Supporting content may include relevant customer examples, documentation, blog links, and marketer-focused FAQs. SourceForge messaging will be compared with listings such as Flagsmith and Elastic. On YouTube, Kohavi webinar title testing showed a 6.4x Vidiq score versus the channel average, while Essentials playlist selections and video title updates remain under review.\n\n## Keywords\nVisual editor, A/B testing, Landing-page messaging, SourceForge listing, YouTube optimisation, GrowthBook\n\n## Action Items\n**Karen Henke**\n- Add FAQ content for visual editor pricing (08:26)\n- Add FAQ content for visual editor seat requirements (08:26)\n- Create landing-page design specification (13:37)\n- Review blog resources for landing page (33:37)\n- Draft landing-page mock-up (34:12)\n- Implement landing-page updates with Chris (34:26)\n- Inventory SourceForge listing (34:57)\n- Benchmark SourceForge listings (36:20)\n- Test YouTube webinar titles (37:05)\n- Review high-performing YouTube videos (39:52)\n- Update relevant YouTube titles with MCP server (44:21)\n- Rename GrowthBook in five minutes (44:58)\n\n**Ashley Stirrup**\n- Confirm 30-day free trial availability (08:38)\n- Review landing-page direction (34:12)\n- Review SourceForge recommendations (34:57)\n\n**Chris**\n- Implement landing-page updates with Karen (34:26)\n\n**Alyssa**\n- Review YouTube and website content edits (44:28)",
+      "organizer": "ashley@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01MA8GFVQ32QRR4ST2TJQW7CDH",
+      "source": "fireflies",
+      "title": "Karen Henke and Ashley Stirrup",
+      "date": "2026-12-22",
+      "duration_minutes": 27.979999542236328,
+      "summary": "# Karen Henke and Ashley Stirrup\nDate: 2026-12-22 | Duration: 27.979999542236328m\n\n## Summary\nThe discussion covered Rio outreach, nurture strategy, the agency program, partner recruitment, analytics, and content cleanup. Telemetry and Slack alerts have made Rio scoring more complex, while competitor LinkedIn reactions can exaggerate account activity and cold-email response rates were cited at 1%–2%. De-anonymized contacts may improve targeting, but the treatment of enriched accounts remains undecided. MQL scoring and post-nurture steps are still undefined; Karen Henke suggested combining Aaron’s direct outreach with longer nurture focused on GrowthBook and relevant pain points. Ashley Stirrup and Karen identified tailored experimentation content for publication companies. The agency program will use agency-specific positioning, but Slack support, multi-customer access, permissions, data separation, and portability require confirmation. Recruitment may expand through customer-list research, introductions, and newsletter promotion. Analytics enhancements now show entry and conversion pages, support content testing, and identify conversion trends. Karen also continued advocating removal of low-traffic and duplicate pages so stronger messaging can receive more attention.\n\n## Keywords\nRio enrichment, Telemetry scoring, MQL nurturing, Agency partnerships, Conversion analytics, Content consolidation\n\n## Action Items\n**Ashley Stirrup**\nDecide Rio outreach approach (13:48)\nSend Our Digital Marketing Inc. billing contact to Karen (21:17)\n\n**Karen Henke**\nConfirm agency Slack support access (16:27)\nVerify multi-project agency login access (17:14)\nClarify agency setup transfer process (18:07)\nCreate agency page (18:16)\nReview customer list for agency accounts (18:52)\nContact potential agency accounts (19:31)\nFollow up with Experiencia contacts (20:37)\nSend Ashley’s scheduling availability (20:44)\nRemind Jack about website content cleanup (26:13)",
       "organizer": "ashley@growthbook.io",
       "participants": 2,
       "summary_quality": "good"

@@ -1,0 +1,18 @@
+{
+  "company": "Legal Email",
+  "slug": "legal-email",
+  "last_etl_date": "2026-12-22T07:10:19.930472",
+  "calls": [
+    {
+      "id": "01MA5T73F9CH1GJKYJFJ0PAE95",
+      "source": "fireflies",
+      "title": "Legal Email",
+      "date": "2026-12-21",
+      "duration_minutes": 27,
+      "summary": "# Legal Email\nDate: 2026-12-21 | Duration: 27m\n\n## Summary\nThe team reviewed billing reconciliation using combined Orb and Stripe data for Enterprise and Pro customers with invoices from November 1 through yesterday. The Pro population was narrowed to 1,311 records from a broader 1,346, while 17 annual-plan customers were identified for additional coverage. Inconsistent Stripe fields, outdated emails, plan changes, missing HubSpot associations, absent GrowthBook organization IDs, and duplicate records require manual Retool checks. Billing data should be refreshed before outreach on January 4 to include new Pro and annual-plan customers. Event speaker outreach will lead with speaking nominations, clarify that travel support is available only when needed, and have Ben screen candidates for a balanced mix. Lyndsie will revise the messaging for Ashley’s review. A Nooks demo is scheduled for tomorrow at 10:00am Pacific to assess dialing, lead scoring, contact-data quality, and AI coaching.\n\n## Keywords\nBilling reconciliation, Stripe, HubSpot, GrowthBook organisation IDs, Speaker outreach, Nooks\n\n## Action Items\n**Ashley Stirrup**\nComplete billing reconciliation spreadsheet (01:20)\nShare billing reconciliation spreadsheet (14:35)\n\n**Lyndsie Berens**\nInvestigate missing Pro accounts (06:17)\nVerify missing GrowthBook organisation IDs (07:35)\nCross-check duplicate accounts (10:29)\nResolve billing discrepancies (12:46)\nSend billing-address email test (13:04)\nRefresh Pro customer list (13:16)\nRevise speaker outreach message (15:34)\nRecord Nooks call (16:00)\nResearch Nooks capabilities (16:24)",
+      "organizer": "lyndsie@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    }
+  ]
+}

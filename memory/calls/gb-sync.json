@@ -1,7 +1,7 @@
 {
-  "company": "GB sync",
+  "company": "GB Sync",
   "slug": "gb-sync",
-  "last_etl_date": "2026-12-05T08:37:40.042328",
+  "last_etl_date": "2026-12-22T07:10:19.931620",
   "calls": [
     {
       "id": "01M7SWJR9VCX10VDYAD05FCM7A",
@@ -23,6 +23,17 @@
       "summary": "# GB sync\nDate: 2026-12-04 | Duration: 51.29999923706055m\n\n## Summary\nThe session focused on immediate execution and next-week priorities, with attendance limited to relevant contributors. Jacco had transitioned from conversion specialist to product analyst on December 1. The checkout AA test targets December 15, but consent remains unresolved because of DPO concerns about device access, exposure storage, analytics separation, and Fastly data sharing. Proposed options include local or session storage, cookies after consent, and exposure logging through a dedicated experimentation pipeline, pending DPO approval. Experiment data showed a 14.6% desktop decrease and nearly 14% mobile increase between tables because Adobe and internal device definitions differ. Exposure-table changes improved visitor, revenue, and RPV alignment, but approximately 20k orders remain missing. Funnel metrics require event fact tables using checkout events, timestamps, and user identifiers; planned steps are basket, details, review, and order complete. The pricing test awaits pilot scope and requires product price input in the SDK. Adam will create funnel tables, GDPR options will be summarized, and a wider consent review will precede the DPO session.\n\n## Keywords\nConsent management, A/A testing, GrowthBook, Revenue per visitor, Funnel metrics, Exposure data\n\n## Action Items\n**Shaaz Adiraja**\nSchedule GDPR session (10:46)\nProvide pilot scope (43:10)\nSummarize consent discussion (48:29)\n\n**Rémy Marin**\nVerify Fastly consent requests (12:16)\nExplain GDPR options (48:02)\n\n**Jacco Sijnesael**\nInvestigate device definitions (16:03)\nReview exposure-table changes (28:10)\nConfirm funnel requirements (40:22)\n\n**Adam Borlase**\nInvestigate missing orders (28:10)\nCreate funnel fact tables (45:59)",
       "organizer": "remy@growthbook.io",
       "participants": 5,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01M9X7CFX2WR5317X2240ZFYAZ",
+      "source": "fireflies",
+      "title": "GB Sync",
+      "date": "2026-12-21",
+      "duration_minutes": 52.279998779296875,
+      "summary": "# GB Sync\nDate: 2026-12-21 | Duration: 52.279998779296875m\n\n## Summary\nExperiment results remained stable, with order rate at −0.2 and RPV at +0.15; differences were far from significant. A desktop file-type change was observed after three-and-a-half days without major concern, while 260 multiple exposures remained below the 1% threshold. Sticky bucketing preserves users’ first variant when traffic changes, though the exposure delta needs confirmation. The team requested reusable dashboards with quick key metrics, expandable secondary metrics, combined dimensions, category revenue analysis, and variation support. Funnel analysis needs richer product, editor, and page-progression dimensions, while Adobe product-category mappings remain unclear. A semantic event layer and Tealium payload review may help. Historical experiment testing through manual export-import was proposed to compare GrowthBook outputs. Post-launch funnel changes, reusable templates, checklists, and AI-assisted setup are supported. GrowthBook feature flagging is being planned as a LaunchDarkly replacement, with an end-of-January target, an available importer, and access setup still under review.\n\n## Keywords\nGrowthBook, A/B testing, Adobe Analytics, Funnel analysis, Feature flags, Data warehouse\n\n## Action Items\n**Rémy Marin**\nInvestigate balance discrepancy (03:31)\nVerify GrowthBook flow analysis (28:12)\nPrepare meeting summary (50:27)\n\n**Jacco Sijnesael**\nIdentify validation experiment (36:16)\nCompare historical experiment results (37:53)\n\n**Shaaz Adiraja**\nConfirm migration approval (48:56)\nAdd teams to support channel (49:46)\n\n**Shaaz Adiraja and Jacco Sijnesael**\nConfirm source-data properties (22:50)\nReview historical data gaps (44:29)",
+      "organizer": "remy@growthbook.io",
+      "participants": 7,
       "summary_quality": "good"
     }
   ]
