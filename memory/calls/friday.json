@@ -1,7 +1,7 @@
 {
   "company": "Friday",
   "slug": "friday",
-  "last_etl_date": "2026-12-19T05:49:46.317638",
+  "last_etl_date": "2026-12-23T06:44:43.241968",
   "calls": [
     {
       "id": "01M509E060V0SHK6BQ3MPXPFXE",
@@ -109,6 +109,17 @@
       "date": "2026-12-18",
       "duration_minutes": 30.780000686645508,
       "summary": "# Jake <> Brent weekly 1:1 (Friday)\nDate: 2026-12-18 | Duration: 30.780000686645508m\n\n## Summary\nThe team reviewed a strong January pipeline despite a seasonal slowdown, with several prospect meetings already scheduled. They planned to A/B test Ronnie’s book as a no-strings-attached thought-leadership offer across cold prospects and leads, using Apollo and Dripify, while Jake reports results in Slack. Closed-lost re-engagement remains active across 57 HubSpot opportunities. The team also focused on validating Enterprise value, especially the business impact of Card’s holdout testing, through follow-ups with Jesse and Card contacts, including written responses where needed. Four Dripify sequences are active, and a 160-contact campaign is expected to finish around Wednesday or Thursday of the following week. Mastiff analysis showed strong performance from larger accounts, including companies with more than 5 million website visits, which represented 50% of dollars. The California AI campaign will be relaunched separately, potentially expanded nationwide, while paused sequences will restart after the current priority campaign finishes.\n\n## Keywords\nBook outreach, A/B testing, Dripify, HubSpot integration, Closed-lost re-engagement, Sales segmentation\n\n## Action Items\n**Jake Stangl**\nRun A/B test (04:49)\nTest call-gated book offer (05:33)\nAsk customer champions about Enterprise value (06:46)\nInvestigate holdout business impact (07:20)\nSend value-quantification questions (08:08)\nComplete high-priority Dripify campaign (09:50)\nCreate fresh Dripify campaign (12:47)\nPost outreach-testing update (28:53)\n\n**Brent Holloway**\nFix Mastiff privacy bug (17:06)\nShare outreach approach with Jake (29:17)\nRemove Christmas Day calendar item (30:16)",
+      "organizer": "jake.stangl@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01MAB42ZNAJQK7S4GMH0K9Q3X5",
+      "source": "fireflies",
+      "title": "Jake <> Brent weekly 1:1 (Friday)",
+      "date": "2026-12-22",
+      "duration_minutes": 30.209999084472656,
+      "summary": "# Jake <> Brent weekly 1:1 (Friday)\nDate: 2026-12-22 | Duration: 30.209999084472656m\n\n## Summary\nJake is considering a hybrid closing quota with Ryan for the new year, with closing work currently taking roughly 20% of his time. Jake proposed a $150k annual quota, while Brent viewed that as light compared with SMB benchmarks of approximately $700k–$800k and enterprise quotas of about $1.2 million after ramp. Compensation remains open: Jake currently receives a 6% closing bonus on top of OTE, and options include retaining the bonus or increasing OTE. Brent also wants strong Enterprise results maintained while keeping at least five active opportunities above $20k. For open-source prospecting, Jake has one Apollo sequence, needs to activate Dripify outreach, and has a cleaned list of roughly 74–75 companies with 50–250 employees. Sales Navigator produced about 233 potential contacts across selected regions and functions, requiring manual quality control. Messaging should focus on open-source customer pain, possible enterprise capabilities and support, and discovery meetings, while any commercial offer requires Ryan’s approval.\n\n## Keywords\nOpen-source accounts, Hybrid sales quota, Dripify campaigns, Sales Navigator, Enterprise pipeline, Self-hosting\n\n## Action Items\n**Brent Holloway**\nModel hybrid quota and compensation structures (05:43)\nBenchmark compensation and quota expectations (05:43)\n\n**Jake Stangl**\nIncrease outbound activity (06:30)\nCreate Dripify campaign (07:57)\nUse Sales Navigator (11:42)\nRestart enterprise Dripify sequence (14:28)\nCreate OSS sub-250 account and lead list (24:33)\nRemove Merck (29:04)\nReview outlier accounts (29:04)\nProspect refined contact list (29:57)",
       "organizer": "jake.stangl@growthbook.io",
       "participants": 2,
       "summary_quality": "good"

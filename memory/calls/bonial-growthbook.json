@@ -1,7 +1,7 @@
 {
   "company": "Bonial & GrowthBook",
   "slug": "bonial-growthbook",
-  "last_etl_date": "2026-12-01T16:49:33.703310",
+  "last_etl_date": "2026-12-23T06:44:43.243939",
   "calls": [
     {
       "id": "01M3KGWWGARD21EFTAZRTQ04G0",
@@ -76,6 +76,17 @@
       "date": "2026-12-01",
       "duration_minutes": 36.31999969482422,
       "summary": "# Bonial & GrowthBook | POC Read-out\nDate: 2026-12-01 | Duration: 36.31999969482422m\n\n## Summary\nMobile SDK integration for iOS and Android was successful, with caching requiring follow-up, while web integration completed smoothly using an MCP connector and tested feature variations. Data integration is largely functional, with events reaching the data warehouse, although pipeline alignment remains. The solution has no major blockers, but one stakeholder remains skeptical. Technical priorities include stable exposure IDs, consent handling, event-tracking alignment, and standardized production and staging environments with shared IDs. Training is requested for product managers, engineers, and data analysts, with twenty seats planned and topics covering targeting, rollouts, exposure results, and testing. Event forwarder pricing, legal review, and procurement clarification remain open. Ireland is planned for usage, while the United States supported the PoC. Deal closure is targeted this year, with a possible mid-January start, post-sales implementation support, and a planned progression toward a data-led experimentation culture.\n\n## Keywords\nGrowthBook SDK integration, Experimentation culture, Event forwarding, Consent management, Feature flags, A/B testing\n\n## Action Items\n**Rémy Marin**\nDiscuss training needs (09:47)\nReview POC configuration (25:19)\n\n**Fevzi Kahraman**\nOutline product-manager training (11:19)\nSignal procurement continuation (24:41)\n\n**Marcel Geldner**\nConfirm Event Forwarder pricing (16:33)\nPrepare experimentation presentation (27:11)\nClarify POC open topics (34:20)",
+      "organizer": "marcel@growthbook.io",
+      "participants": 3,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01MA570CPH9KMR1HTVJBS2PTAY",
+      "source": "fireflies",
+      "title": "Bonial & GrowthBook | Session Planning",
+      "date": "2026-12-22",
+      "duration_minutes": 28.520000457763672,
+      "summary": "# Bonial & GrowthBook | Session Planning\nDate: 2026-12-22 | Duration: 28.520000457763672m\n\n## Summary\nThe rollout plan is to stop new optimized experiments on February 17, complete the optimization transition by the end of February, and reach full GrowthBook production by the end of March. Integration completion is targeted for mid-February, although data integration remains uncertain. Enablement will begin with developer sessions, followed by PM sessions after integration is complete; additional engineers may also join training. Key risks include pending legal approval for screen text and the need for deeper identifier-alignment review. Coordination includes a Chris alignment meeting on January 6, a project kickoff planned for January 13, weekly progress check-ins, Fevzi sharing the project plan, Chris joining the kickoff, and Remy sending the plan to Chris.\n\n## Keywords\nGrowthBook integration, Optimise shutdown, Project kickoff, Experimentation enablement, SDK identifiers, Release readiness\n\n## Action Items\n**Fevzi Kahraman**\nConfirm Beatrice availability (18:12)\nInvite Chris to kickoff (20:04)\nProvide GrowthBook project plan (25:12)\nRemind recipient about Marcel’s email (27:27)\n\n**Marcel Geldner**\nCoordinate internal kickoff (20:34)\nSend project context follow-up (26:25)\n\n**Rémy Marin**\nSend project information to Chris (28:07)",
       "organizer": "marcel@growthbook.io",
       "participants": 3,
       "summary_quality": "good"

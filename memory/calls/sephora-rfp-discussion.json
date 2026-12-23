@@ -1,0 +1,18 @@
+{
+  "company": "Sephora RFP Discussion",
+  "slug": "sephora-rfp-discussion",
+  "last_etl_date": "2026-12-23T06:44:43.242456",
+  "calls": [
+    {
+      "id": "01MADJHQAA72EWVNXF725Y9V10",
+      "source": "fireflies",
+      "title": "Sephora RFP Discussion with GrowthBook",
+      "date": "2026-12-22",
+      "duration_minutes": 30.540000915527344,
+      "summary": "# Sephora RFP Discussion with GrowthBook\nDate: 2026-12-22 | Duration: 30.540000915527344m\n\n## Summary\nSephora is evaluating a replacement for Adobe Target, which has been used for ten to twelve years, with AI capabilities as a priority. The scope covers desktop and mobile web plus iOS and Android apps, targeting at least 300 tests annually while improving revenue, RPV, testing velocity, and hypothesis maturity. Key technical needs include automated test launches, AI-generated hypotheses, segmentation of ChatGPT and Gemini traffic, crawler-specific experiences, and elimination of server-side flicker. Guardrail monitoring is currently manual, while Adobe Analytics integration remains required for confidence and lift calculations. A warehouse-native deployment, including possible Databricks integration, is being considered for shared data, guardrails, and flexible audience segmentation. The NDA gates the RFP, with requirements planned for the 24th and responses expected around mid-January. A year-end Adobe transition is targeted, with six-to-eight-month implementation timing and a $700,000–$900,000 budget range. Product management will own the tool, with cross-functional evaluation from product, engineering, reporting, and business teams.\n\n## Keywords\nGrowthBook, Adobe Target, A/B testing, Warehouse-native experimentation, AI-assisted testing, Experimentation guardrails\n\n## Action Items\n**Praharsha Ankem**\nSend NDA follow-up email (09:56)\nAdd NDA contact to thread (27:04)\n\n**Kris Washburn**\nPrepare RFP response (10:28)\nCoordinate NDA signature (29:41)",
+      "organizer": "kris@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    }
+  ]
+}

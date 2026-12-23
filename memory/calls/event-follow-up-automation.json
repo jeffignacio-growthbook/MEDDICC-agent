@@ -1,0 +1,18 @@
+{
+  "company": "Event Follow-Up Automation",
+  "slug": "event-follow-up-automation",
+  "last_etl_date": "2026-12-23T06:44:43.242652",
+  "calls": [
+    {
+      "id": "01MAFEPWNTMYKMJAF1XH2T8KED",
+      "source": "fireflies",
+      "title": "Event Follow-Up Automation and Enrichment Testing",
+      "date": "2026-12-22",
+      "duration_minutes": 22.780000686645508,
+      "summary": "# Event Follow-Up Automation and Enrichment Testing\nDate: 2026-12-22 | Duration: 22.780000686645508m\n\n## Summary\nThe discussion focused on improving event conversion, outbound execution, and data quality. Prospects who express demo interest often stop engaging after events, while delayed follow-up and the lack of a calling touchpoint remain gaps. LinkedIn messages are not visible in current tracking, limiting measurement of touch counts and channel effectiveness. Lead scoring is targeted for launch by the end of the year or January, but sales and marketing feedback remains weak. Nooks could use HubSpot triggers to route event attendees, add prospects to sequences, draft messages, send Slack alerts, and support human review. Its role would be to execute existing signals, including those from Rio, rather than replace them. An enrichment comparison with Apollo will test 200 accounts, prioritizing email, phone, company size, and headquarters accuracy, including EMEA coverage. Risks include inaccurate account ownership, an emerging MQL process, unclear Rio integration, and uncertain website traffic data. Lauren will investigate Rio and provide marketing materials, while Lyndsie will coordinate testing with Christian and Ashley.\n\n## Keywords\nLead scoring, Event follow-up, CRM automation, Contact enrichment, Apollo comparison, Rio signals\n\n## Action Items\n**Lauren Zernov**\nConfirm Nooks traffic data (13:46)\nInvestigate Rio integration (20:22)\nInvestigate Vector integration (20:22)\nSend marketing documentation (22:24)\nSend Nooks-Apollo comparison material (22:24)\n\n**Lyndsie Berens**\nShare meeting recording (22:04)\nConsult Christian (22:14)\nSelect enrichment test accounts (22:14)",
+      "organizer": "lyndsie@growthbook.io",
+      "participants": 1,
+      "summary_quality": "good"
+    }
+  ]
+}
