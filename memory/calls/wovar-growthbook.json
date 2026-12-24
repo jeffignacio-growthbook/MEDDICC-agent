@@ -1,0 +1,18 @@
+{
+  "company": "Wovar & GrowthBook",
+  "slug": "wovar-growthbook",
+  "last_etl_date": "2026-12-24T06:54:26.933394",
+  "calls": [
+    {
+      "id": "01MAF3ZE6K9MBH9Q356EAAYRTE",
+      "source": "fireflies",
+      "title": "Wovar & GrowthBook | Implementation Discussion",
+      "date": "2026-12-23",
+      "duration_minutes": 33,
+      "summary": "# Wovar & GrowthBook | Implementation Discussion\nDate: 2026-12-23 | Duration: 33m\n\n## Summary\nGrowthBook is currently favored, with Wovar planning to begin on the Pro plan and defer Enterprise until a demonstrated need emerges. Pro supports three projects, multiple tests per project, multiple domains, and unrestricted experiment volume, while project organization can be based on domains, campaigns, or countries. Development and production environments can run simultaneously, with feature experiments, reusable experiments, and client- or server-side implementation supported. Guardrail metrics can automatically stop tests when thresholds are breached, including low checkout performance. Setup documentation covers accounts, experiments, and feature flags, and a free account is recommended for initial evaluation. Pro support is primarily self-service through documentation, a global support channel, and community guidance. Authoring options include a visual editor, CLI, AI assistant, and MCP. AI capabilities require further demonstration; Marcel will seek supporting material. Marketing questions will be shared, and reconnection is planned for the first week of January.\n\n## Keywords\nGrowthBook Pro plan, A/B testing, Feature flags, Guardrail metrics, MCP and AI experimentation, Marketing follow-up\n\n## Action Items\n**Marcel Geldner**\n- Find demonstration video (11:36)\n- Share supporting materials (11:36)\n\n**Izah Bloemhof**\n- Consult marketing team (22:45)\n- Collect marketing questions (22:45)\n- Send questions to GrowthBook (22:45)",
+      "organizer": "marcel@growthbook.io",
+      "participants": 4,
+      "summary_quality": "good"
+    }
+  ]
+}
