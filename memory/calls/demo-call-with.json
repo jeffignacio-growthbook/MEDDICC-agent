@@ -1,7 +1,7 @@
 {
   "company": "Demo Call with",
   "slug": "demo-call-with",
-  "last_etl_date": "2026-12-19T05:49:46.320438",
+  "last_etl_date": "2026-12-29T07:48:46.670921",
   "calls": [
     {
       "id": "01KVQXF41EXDVS8JGZYMQR0H74",
@@ -1510,6 +1510,17 @@
       "duration_minutes": 24.739999771118164,
       "summary": "# Demo Call with Sanda Loncar from KURIER Medienhaus\nDate: 2026-12-18 | Duration: 24.739999771118164m\n\n## Summary\nThe discussion focused on establishing an experimentation culture, since paywall testing is currently limited and Piano is used as the paywall tool. Initial priorities are product feature and template testing, followed by conversion efforts centered on digital subscription purchases and registration. Activation and retention were discussed as later priorities, with offer usage affecting activation and retention following growth. GrowthBook offers guided experimentation, product manager training, experiment setup support, cohort-based access, internal training, governance features such as single sign-on and approval workflows, and a visual editor for testing website fonts and colors. BigQuery and Google Analytics are already in place, with warehouse-native analysis proposed so the customer retains its data and receives results back. Personal data would be excluded, and SDK details are required. The platform supports website and mobile experiments, although the visual editor is website-only. Approximately ten initial users were estimated, with Pro and Enterprise pricing, enterprise support, BigQuery optimization, and no traffic or impression charges. A brief quote was requested by Monday or Tuesday, with a decision targeted for January or February and experiments planned by quarter-end. January customer discussions, program materials, package differences, and setup details were also planned.\n\n## Keywords\nExperimentation platform, Digital subscriptions, Conversion optimisation, Activation and retention, BigQuery analytics, Feature flags\n\n## Action Items\n**Marcel Geldner**\nShare GrowthBook documentation (07:16)\nCompare Pro and Enterprise plans (19:02)\nSend Pro plan quote (19:55)\nSend Enterprise plan quote (19:55)\nAdjust experimentation-culture programme (21:00)\n\n**Sanda Loncar**\nConnect with Gunnar and Funke team (17:45)\nInclude pricing information in project list (19:55)\nContinue evaluation with Marcel (20:12)",
       "organizer": "marcel@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01MAT3HB66HZM3EFSGC3GDCG15",
+      "source": "fireflies",
+      "title": "Demo Call with Samuel Olla from NativePath",
+      "date": "2026-12-28",
+      "duration_minutes": 26.959999084472656,
+      "summary": "# Demo Call with Samuel Olla from NativePath\nDate: 2026-12-28 | Duration: 26.959999084472656m\n\n## Summary\nThe Shopify migration is reshaping the CRO process because the previous split-testing approach is outdated and backend decision data is now required, making BI integration a priority. GrowthBook was discussed as an open-source, warehouse-native testing platform with more than 4,000 customers, transparent generated code, guardrail metrics, feature flags, APIs, Slack integration, and enterprise support. Guardrails can assess outcomes beyond conversion, including profit per order, refunds, and support impact, while automatic rollback can respond to negative effects. Pro pricing was discussed at $40 per user monthly, while enterprise pricing starts at approximately $50,000 annually and includes support, training, and possible roadmap acceleration; the internal budget remains undefined. Instapage integration is expected to be straightforward, with Shopify hosting and HTML implementation still under consideration. Samuel will test the platform, use its AI assistant and visual editor, and build an initial proof of concept. Kris will send a five-minute demo video.\n\n## Keywords\nGrowthBook, CRO experimentation, Shopify, Feature flags, Warehouse-native analytics, AI-assisted testing\n\n## Action Items\n**Samuel Olla**\nRun initial GrowthBook experiment (26:03)\nTest GrowthBook visual editor (26:03)\n\n**Kris Washburn**\nSend GrowthBook demo video (26:13)",
+      "organizer": "kris@growthbook.io",
       "participants": 2,
       "summary_quality": "good"
     }
