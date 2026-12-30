@@ -1,0 +1,18 @@
+{
+  "company": "Environment Cards and",
+  "slug": "environment-cards-and",
+  "last_etl_date": "2026-12-30T07:29:01.989552",
+  "calls": [
+    {
+      "id": "01MB23R9J83RCCRVWGHEC2PJ28",
+      "source": "fireflies",
+      "title": "Environment Cards and Rules Review",
+      "date": "2026-12-29",
+      "duration_minutes": 21.969999313354492,
+      "summary": "# Environment Cards and Rules Review\nDate: 2026-12-29 | Duration: 21.969999313354492m\n\n## Summary\nThe discussion covered updates to environment cards, prerequisites, rules, diagnostics, and review approval. Default values were moved outside environment cards, and the duplicate rules layer was removed. Top-level prerequisites were noted as affecting 2–3% of features; the kebab add flow was retained, a divider between multiple rows was proposed, and same-level gate treatment was accepted. New rules will append at the bottom, while a sticky header will retain the “New Rule” action. Position selectors were approved, although rule placement still needs design exploration. Static values will be revisited after diagnostics, the popover audit value was questioned, and the environment review will follow diagnostics. A divider and final pass were planned. Review approval discussion was deferred until tomorrow; notes will be shared beforehand, async screenshots remain possible, and further polish requires design-context review. Sources: timestamps 01:44–20:49.\n\n## Keywords\nPrerequisites, Environment cards, Feature diagnostics, Rule insertion, Sticky header, Design review\n\n## Action Items\n**Bryce Fitzsimons**\n- Add prerequisite divider (18:40)\n- Complete design pass (18:40)\n- Merge environment changes (18:40)\n- Review design notes (21:26)\n\n**Gabe Melean**\n- Review environment cards (18:40)\n- Share review notes (20:07)",
+      "organizer": "gabe@growthbook.io",
+      "participants": 1,
+      "summary_quality": "good"
+    }
+  ]
+}

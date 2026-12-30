@@ -1,0 +1,18 @@
+{
+  "company": "Loewe & GrowthBook",
+  "slug": "loewe-growthbook",
+  "last_etl_date": "2026-12-30T07:29:01.989801",
+  "calls": [
+    {
+      "id": "01MB0B6H9EEAZ76J1PYMC2VSMK",
+      "source": "fireflies",
+      "title": "Loewe & GrowthBook | Erstgespräch",
+      "date": "2026-12-29",
+      "duration_minutes": 28.6299991607666,
+      "summary": "# Loewe & GrowthBook | Erstgespräch\nDate: 2026-12-29 | Duration: 28.6299991607666m\n\n## Summary\nFeature Flex combines feature flagging, experimentation, and product analytics in one platform. Its feature controls include on/off toggles and simple feature management, while its analytics warehouse layer integrates with Snowflake, BigQuery, and Redshift. Experimentation capabilities cover A/B testing, experimentation notation, feature testing, automatic approval workflows, release monitoring, rollout-size monitoring, and hypothesis health checks for positive signals. Analytics features include anonymous website-user identification, precise experiment analysis, daily active account tracking, and AI assistance for checking current experiments. The data model uses a native warehouse layer with aggregated data points, Google Analytics data, and warehouse data, supported by centralized documentation and a single warehouse source. Enterprise packaging includes single sign-on, security controls, self-hosting options, and subscription and self-serve models. LaunchDarkly and Eppo are referenced for platform comparisons and warehouse connectivity.\n\n## Keywords\nFeature experimentation, Feature flags, Product analytics, Data warehouses, Experiment monitoring, Enterprise self-hosting\n\n## Action Items\n**Marcel Geldner**\n- Contact B H / Loewe Motors (28:20)",
+      "organizer": "marcel@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    }
+  ]
+}
