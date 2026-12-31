@@ -1,0 +1,18 @@
+{
+  "company": "Telefónica & GrowthBook",
+  "slug": "telef-nica-growthbook",
+  "last_etl_date": "2026-12-31T07:32:55.679617",
+  "calls": [
+    {
+      "id": "01MAWB9H2DW3BK0HFDH521VKG3",
+      "source": "fireflies",
+      "title": "Telefónica & GrowthBook | First Call",
+      "date": "2026-12-30",
+      "duration_minutes": 54,
+      "summary": "# Telefónica & GrowthBook | First Call\nDate: 2026-12-30 | Duration: 54m\n\n## Summary\nGrowthBook functionality is being evaluated through testing of flags, custom fields, SSO, security, multiple client interfaces, and MCP across GrowthDay hosting scenarios, though free-account limits restrict technical testing. The team is comparing GrowthBook with an existing internal application, and full replacement remains undecided. The evaluation is partly driven by deployment interruptions caused when new rules require redeployment, routing changes disrupt flow, and SDK rules are fetched externally. BigQuery, Snowflake, or Databricks remain the data warehouse source of truth, while GrowthBook receives read-only access; SDK hashing supports exposure events and aggregated analysis, with no PII storage stated. Self-hosted and managed cloud options are available. Nontechnical users can create flags without JSON or MCP, while enterprise roles, templates, configurable splits, guardrail-based pausing, holdouts, and approval workflows support controlled experimentation. Documentation and recording will be shared, and an enterprise proof of concept involving one or two experiments, product manager participation, security review, and a possible January 5 follow-up were proposed.\n\n## Keywords\nGrowthBook Enterprise, Feature flags, Experimentation, SDK hashing, Guardrail metrics, Visual Editor\n\n## Action Items\n**Marcel Geldner**\nSend transcript and recording (00:56)\nSend Visual Editor video (32:53)\nSend recap and materials (40:00)\nSend calendar placeholder (42:12)\nInvite solution engineer (42:12)\n\n**Marci Hiromi**\nShare GrowthBook materials (40:50)\nEvaluate proof of concept (40:50)\nConfirm follow-up meeting (43:14)",
+      "organizer": "marcel@growthbook.io",
+      "participants": 4,
+      "summary_quality": "good"
+    }
+  ]
+}

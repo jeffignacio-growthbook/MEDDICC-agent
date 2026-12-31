@@ -1,7 +1,7 @@
 {
   "company": "Jake <> Brent",
   "slug": "jake-brent",
-  "last_etl_date": "2026-11-13T07:28:57.903278",
+  "last_etl_date": "2026-12-31T07:32:55.678735",
   "calls": [
     {
       "id": "01KG325ZD2GJE3VH7WZ9SNNVDP",
@@ -366,6 +366,17 @@
       "date": "2026-11-12",
       "duration_minutes": 31.420000076293945,
       "summary": "# Jake <> Brent weekly 1:1 Thursday this week\nDate: 2026-11-12 | Duration: 31.420000076293945m\n\n## Summary\nEnterprise outreach remains focused on Rio OSS, Tesla, and companies with more than 1,000 employees, while Tesla is prioritized over SpaceX because multiple developers were active. Rio’s employee report is missing companies below 250 employees, so Jake will escalate the issue to Rio customer success and copy Brent. January 2027 pipeline includes $405,000 in scoping-stage value, with High Pages and Creative Fabrica entering scoping. The Washington Post opportunity needs a stage update, and guidance is still unclear on disqualified versus closed-loss outcomes. Dripify generated three San Francisco dinner attendees, but follow-up meetings are unconfirmed. Card has re-engaged as a qualified opportunity for enterprise self-hosted holdouts; Jake will seek Ryan’s guidance on platform and user fees before discussing pricing. Consumption pricing remains under leadership review.\n\n## Keywords\nRio OSS outreach, Enterprise prospecting, Tesla account strategy, Dripify dinner sourcing, Card holdout experiments, GrowthBook pricing model\n\n## Action Items\n**Jake Stangl**\n- Continue tracking unresolved demo request decline (03:03)\n- Follow up with Ryan or Jeff (03:03)\n- Keep issue on tracking list (03:03)\n- Follow up with Toast contact (04:14)\n- Coordinate Toast meeting (04:14)\n- Revise Tesla messaging (05:26)\n- Add related-company value proposition (05:26)\n- Review Rio OSS segment or report configuration (07:06)\n- Identify missing companies (07:06)\n- Contact Rio customer-success representative (10:08)\n- Include Brent in communication (10:08)\n- Locate Jeff’s message (12:18)\n- Review proposed opportunity definitions (12:18)\n- Send guidance to Brent (12:18)\n- Raise Washington Post stage discrepancy with Scott (13:33)\n- Ask Scott for discovery support feedback (13:33)\n- Identify appropriate AE for each dinner attendee (16:24)\n- Check AE calendars (16:24)\n- Coordinate follow-up meetings (16:24)\n- Check existing opportunities for Dripify contacts (17:06)\n- Create missing opportunities (17:06)\n- Request BDR owner attribution (17:06)\n- Prioritize outbound prospecting (21:33)\n- Develop Card opportunity (21:33)\n- Connect with Ryan about Card pricing (27:13)\n- Clarify platform and user pricing (27:13)\n- Use pricing guidance in Card conversation",
+      "organizer": "jake.stangl@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01MB1HD0X2MQVQADHWNXYS229A",
+      "source": "fireflies",
+      "title": "Jake <> Brent catchup",
+      "date": "2026-12-30",
+      "duration_minutes": 19.899999618530273,
+      "summary": "# Jake <> Brent catchup\nDate: 2026-12-30 | Duration: 19.899999618530273m\n\n## Summary\nThe discussion evaluated Nooks beyond its initial dialer trial by adding sequencing after Ryan and Marketing requested full workflow testing. Nooks was considered more efficient than Apollo because of hot-number prioritization, regional caller IDs, and minimal pickup delay, but its AI messaging remained unvalidated and its $65,000 annual quote for approximately 11 people was materially higher than Apollo and Dripify. December was expected to finish with 11 or 12 meetings, while Jake’s pipeline included a $75,000 deal, $275,000 in January scoping, and $180,000 negotiating. Jake prioritized Open Source and Pro outreach to companies under 250 employees, allocating about 20% of his time and launching sequences Monday, January 4. Self-hosted accounts such as Vast and Card may move from Open Source to Enterprise, so early identification is important. Jake also committed to supporting Ella’s onboarding, while future growth and weekly coordination were discussed.\n\n## Keywords\nNooks evaluation, AI messaging, Sales pipeline, Outbound sequencing, Self-hosted customers, Revenue performance\n\n## Action Items\n**Jake Stangl**\nEvaluate Nooks value (06:03)\nTest Nooks sequencing functionality (06:56)\nBegin Pro sequence outreach (14:42)\nBegin open-source sequence outreach (14:42)\nDedicate time to Pro and open-source outreach (14:42)\nAsk engineering or Graham about self-hosting data (17:00)\nSupport Ella’s ramp-up (18:57)",
       "organizer": "jake.stangl@growthbook.io",
       "participants": 2,
       "summary_quality": "good"
