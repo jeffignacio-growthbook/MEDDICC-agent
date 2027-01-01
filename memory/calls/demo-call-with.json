@@ -1,7 +1,7 @@
 {
   "company": "Demo Call with",
   "slug": "demo-call-with",
-  "last_etl_date": "2026-12-29T07:48:46.670921",
+  "last_etl_date": "2027-01-01T07:45:53.490368",
   "calls": [
     {
       "id": "01KVQXF41EXDVS8JGZYMQR0H74",
@@ -1521,6 +1521,17 @@
       "duration_minutes": 26.959999084472656,
       "summary": "# Demo Call with Samuel Olla from NativePath\nDate: 2026-12-28 | Duration: 26.959999084472656m\n\n## Summary\nThe Shopify migration is reshaping the CRO process because the previous split-testing approach is outdated and backend decision data is now required, making BI integration a priority. GrowthBook was discussed as an open-source, warehouse-native testing platform with more than 4,000 customers, transparent generated code, guardrail metrics, feature flags, APIs, Slack integration, and enterprise support. Guardrails can assess outcomes beyond conversion, including profit per order, refunds, and support impact, while automatic rollback can respond to negative effects. Pro pricing was discussed at $40 per user monthly, while enterprise pricing starts at approximately $50,000 annually and includes support, training, and possible roadmap acceleration; the internal budget remains undefined. Instapage integration is expected to be straightforward, with Shopify hosting and HTML implementation still under consideration. Samuel will test the platform, use its AI assistant and visual editor, and build an initial proof of concept. Kris will send a five-minute demo video.\n\n## Keywords\nGrowthBook, CRO experimentation, Shopify, Feature flags, Warehouse-native analytics, AI-assisted testing\n\n## Action Items\n**Samuel Olla**\nRun initial GrowthBook experiment (26:03)\nTest GrowthBook visual editor (26:03)\n\n**Kris Washburn**\nSend GrowthBook demo video (26:13)",
       "organizer": "kris@growthbook.io",
+      "participants": 2,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01MB62SZG9NPC8KXWTKZZK1EFJ",
+      "source": "fireflies",
+      "title": "Demo Call with Vladyslav Bilotserkovskyi from Comfy Test",
+      "date": "2026-12-31",
+      "duration_minutes": 32,
+      "summary": "# Demo Call with Vladyslav Bilotserkovskyi from Comfy Test\nDate: 2026-12-31 | Duration: 32m\n\n## Summary\nComfy is building a Ukrainian e-commerce marketplace and aims to become one of Ukraine’s top three marketplaces by the end of next year. The team evaluated GrowthBook and LaunchDarkly, with GrowthBook viewed favorably for self-hosting, warehouse-native analytics, flexible data sources, product-manager access, enterprise controls, and a combined feature-flag, experimentation, analytics, and AI platform. Comfy discussed a structure of 15 users with write access and 10 with read access, plus the importance of custom roles, audit logs, security, and support. Indicative pricing was approximately $100,000 annually for cloud enterprise and $75,000 for self-hosted enterprise, with fixed pricing described as predictable. Further technical review, real-data setup, an enterprise demonstration, pricing discussions, and stakeholder evaluation are required before a final decision. A technical deep dive is planned before the January 19 stakeholder session, with the decision targeted around January 2022.\n\n## Keywords\nFeature flags, Experimentation, Self-hosting, Warehouse-native analytics, Enterprise pricing, LaunchDarkly evaluation\n\n## Action Items\n**Scott Keller**\nEnable GrowthBook Enterprise evaluation environment (24:05)\nArrange Enterprise kickoff and onboarding (25:30)\nCoordinate solution-engineer support (25:30)\nInvite Logan Bates to technical deep-dive session (27:19)\nSend invitation for broader evaluation session (29:40)\nPrepare technical deep-dive agenda (29:40)\nSend presentation slides and evaluation resources (30:55)\n\n**Vladyslav Bilotserkovskyi**\nPrepare Comfy team for Enterprise evaluation (24:41)\nCoordinate Comfy data-source setup (24:41)\nPrepare technical integration questions (26:52)\nInvite incoming CPO and product stakeholders (29:40)",
+      "organizer": "scott.keller@growthbook.io",
       "participants": 2,
       "summary_quality": "good"
     }

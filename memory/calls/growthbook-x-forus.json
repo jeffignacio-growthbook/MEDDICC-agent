@@ -1,7 +1,7 @@
 {
   "company": "GrowthBook x Forus",
   "slug": "growthbook-x-forus",
-  "last_etl_date": "2026-11-12T07:51:48.373366",
+  "last_etl_date": "2027-01-01T07:45:53.487922",
   "calls": [
     {
       "id": "01M75Q2PCBMEW26KHJEFTXJ4FP",
@@ -12,6 +12,17 @@
       "summary": "# GrowthBook x Forus: Pilot Kickoff\nDate: 2026-11-11 | Duration: 33m\n\n## Summary\nThe team confirmed that a fully signed BAA completed the contracting phase and cleared the pilot path. Pilot planning covered success criteria, technical setup, testing duration, metrics, and analysis, with Scott responsible for circulating a living project plan. The team favored running two experiments, using experiment-specific tables without PHI to simplify setup and clarity. Fleming preferred self-hosted deployment, with Docker or Kubernetes options, while BigQuery access would begin with tightly scoped service-role permissions. Exposure data could be captured through a customer-managed callback or GrowthBook’s event forwarder, balancing control, implementation simplicity, destination-table behavior, and additional cost. The team planned to establish the self-hosted instance, license, service account, API host, BigQuery connection, and SDK integration during the first one to two weeks, launch experiments in week two, and request a six-week POC so each experiment could receive at least four weeks of data. Slack support and weekly or biweekly working sessions were available.\n\n## Keywords\nBigQuery, Self-hosting, Painted-door experiments, Experiment exposure events, Metrics catalogue, SDK integration\n\n## Action Items\n**Scott Keller**\nSet up shared Slack channel (09:29)\nProvide self-hosted pricing information (10:26)\nRequest proof-of-concept approval (11:55)\nSend updated pilot timeline (12:23)\nSend self-hosted licence key and instructions (15:52)\n\n**Fleming (Wooster, 2)**\nConnect GrowthBook to BigQuery data source (18:37)\nCreate scoped BigQuery schema (19:56)\nPrepare experiment input and assignment tables (23:01)\nSet up self-hosted GrowthBook deployment (27:55)\nLaunch pilot experiments (29:47)\n\n**Logan Bates**\nProvide self-hosting and SDK documentation (13:34)\nCheck FullStory exposure-event tracking (28:43)\n\n**Diedra Rater**\nConfigure self-hosted SDK (26:54)",
       "organizer": "scott.keller@growthbook.io",
       "participants": 8,
+      "summary_quality": "good"
+    },
+    {
+      "id": "01MB6D4BG1S13ABTTEE3G181RM",
+      "source": "fireflies",
+      "title": "GrowthBook x Forus: Finalize Agreement",
+      "date": "2026-12-31",
+      "duration_minutes": 12,
+      "summary": "# GrowthBook x Forus: Finalize Agreement\nDate: 2026-12-31 | Duration: 12m\n\n## Summary\nThe parties reviewed five redline points targeted for resolution today, with remaining items viewed as ordinary rather than substantive blockers. Forest Inc. was accepted as the contracting entity, and order-form and billing-email details were ready for finance. Key open issues included equivalent treatment of mutual indemnities, a flat 100,000 provision, a 30-day reference identified as a typo, and pricing-protection wording covering renewal, acquisition, and product-renaming scenarios. Scott Keller sent proposed pricing language to legal and was to confirm indemnity treatment. Fri Lavey’s lawyers were reviewing the flagged language and pricing caveats. Legal review on both sides was the only material remaining dependency, with both parties targeting contract lock-in today after receiving responses.\n\n## Keywords\nContract negotiation, Legal review, Pricing protection, Indemnities, Order form, Billing setup\n\n## Action Items\n**Fri Lavey**\nHave legal team review redlined agreement (07:48)\nReview pricing-protection wording (08:52)\nProvide order form information to finance team (10:46)\nProvide billing email information to finance team (10:46)\n\n**Scott Keller**\nConfirm indemnity treatment with GrowthBook legal team (08:15)\nObtain responses on outstanding agreement issues (10:13)\nResolve remaining contract points (10:13)",
+      "organizer": "scott.keller@growthbook.io",
+      "participants": 2,
       "summary_quality": "good"
     }
   ]
